@@ -2,7 +2,3 @@ title: 0xL1me
 url: "https://0xl1me.github.io"
 baseurl: ""
 permalink: /writeups/:title/
-# Categories always shown in the writeups filter, even before a post uses one.
-# Any tag added to a post's front matter (tags: [ ... ]) becomes a chip on its own.
-writeups_categories:
-  - "AI/LLM Security"
