@@ -218,6 +218,9 @@ html[data-mode="light"] .cover-num{-webkit-text-stroke:1.4px rgba(109,40,217,.24
 .row-meta{font:12px var(--mono);color:var(--muted);white-space:nowrap;text-align:right}
 .row-meta .org{display:block;color:var(--text);font-family:var(--font);font-size:.92rem;font-weight:600;margin-bottom:2px}
 
+/* merged about + experience */
+.subhead{font:600 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:36px 0 0}
+
 /* about */
 .about{
   display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:start;
