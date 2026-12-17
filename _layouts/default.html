@@ -36,10 +36,12 @@
       <span class="brand-name">0xL1me<span class="brand-cursor">_</span></span>
     </a>
     <nav class="nav" aria-label="Main navigation">
-      <a href="/" {% if page.url == "/" %}class="on" aria-current="page"{% endif %}>Home</a>
-      <a href="/writeups.html" {% if page.url == "/writeups.html" %}class="on" aria-current="page"{% endif %}>Writeups</a>
-      <a href="/#about">About</a>
-      <a href="/#contact">Contact</a>
+      <a href="/" {% if page.nav == "home" %}class="on" aria-current="page"{% endif %}>Home</a>
+      <a href="/writeups/" {% if page.nav == "writeups" %}class="on" aria-current="page"{% endif %}>Writeups</a>
+      <a href="/projects/" {% if page.nav == "projects" %}class="on" aria-current="page"{% endif %}>Projects</a>
+      <a href="/experience/" {% if page.nav == "experience" %}class="on" aria-current="page"{% endif %}>Experience</a>
+      <a href="/about/" {% if page.nav == "about" %}class="on" aria-current="page"{% endif %}>About</a>
+      <a href="/contact/" {% if page.nav == "contact" %}class="on" aria-current="page"{% endif %}>Contact</a>
     </nav>
     <div class="header-tools">
       <button class="search-trigger" type="button" aria-label="Search the site">
@@ -56,9 +58,11 @@
   </div>
   <div class="mobile-nav" id="mobileNav">
     <a href="/">Home</a>
-    <a href="/writeups.html">Writeups</a>
-    <a href="/#about">About</a>
-    <a href="/#contact">Contact</a>
+    <a href="/writeups/">Writeups</a>
+    <a href="/projects/">Projects</a>
+    <a href="/experience/">Experience</a>
+    <a href="/about/">About</a>
+    <a href="/contact/">Contact</a>
   </div>
 </header>
 
@@ -94,17 +98,18 @@
       </div>
       <div class="footer-col">
         <h3>Read</h3>
-        <a href="/writeups.html">All writeups</a>
+        <a href="/writeups/">All writeups</a>
         <a href="/writeups/welcome/">Latest writeup</a>
       </div>
       <div class="footer-col">
         <h3>Work</h3>
-          <a href="/#about">Experience</a>
+        <a href="/projects/">Projects</a>
+        <a href="/experience/">Experience</a>
       </div>
       <div class="footer-col">
         <h3>About</h3>
-        <a href="/#about">About me</a>
-        <a href="/#contact">Contact</a>
+        <a href="/about/">About me</a>
+        <a href="/contact/">Contact</a>
         <a href="https://medium.com/@0xl1me">Medium</a>
         <a href="https://github.com/0xL1me">GitHub</a>
       </div>
@@ -131,9 +136,11 @@
 (function(){
   var items = [
     {% for p in site.posts %}{t:{{ p.title | jsonify }},s:{{ p.description | default: "" | jsonify }},u:{{ p.url | jsonify }},k:"writeup"},
-    {% endfor %}{t:"Experience",s:"Teaching roles and internships",u:"/#about",k:"section"},
-    {t:"About",s:"Who I am",u:"/#about",k:"section"},
-    {t:"Contact",s:"Email, GitHub, LinkedIn",u:"/#contact",k:"section"}
+    {% endfor %}{t:"Projects",s:"Security and networking projects",u:"/projects/",k:"section"},
+    {t:"Toolkit",s:"Tools and skills I work with",u:"/projects/#skills",k:"section"},
+    {t:"Experience",s:"Teaching roles, internships and training",u:"/experience/",k:"section"},
+    {t:"About",s:"Who I am",u:"/about/",k:"section"},
+    {t:"Contact",s:"Email, GitHub, LinkedIn",u:"/contact/",k:"section"}
   ];
   var d=document.querySelector('dialog.search'), q=document.getElementById('q'), out=document.getElementById('results');
   function render(){
