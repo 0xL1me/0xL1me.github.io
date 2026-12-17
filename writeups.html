@@ -1,43 +1,20 @@
 ---
-layout: default
-title: Writeups
+layout: null
 permalink: /writeups.html
-description: "Notes and writeups on penetration testing, red teaming and AI security."
 ---
-<section class="page-head">
-  <div class="shell">
-    <p class="kicker">Notes</p>
-    <h1>Writeups</h1>
-    <p>Lab notes and writeups on penetration testing, red teaming and AI security. Everything here was done in labs or on systems I was authorized to test.</p>
-  </div>
-</section>
-
-<section class="section">
-  <div class="shell">
-    {% if site.posts.size == 0 %}
-    <p style="color:var(--muted)">No writeups yet.</p>
-    {% else %}
-    <div class="grid-3">
-      {% for post in site.posts %}
-      <article class="card">
-        <a class="cover" href="{{ post.url }}">
-          <div class="cover-top"><span>&gt; 0xL1me_</span><span>{{ post.categories | first | default: "Notes" }}</span></div>
-          <div class="cover-body">
-            <div class="cover-part">{{ post.date | date: "%b %d, %Y" }}</div>
-            <div class="cover-title">{{ post.title }}</div>
-          </div>
-          <div class="cover-num">{{ forloop.index | prepend: "0" }}</div>
-          <div class="cover-foot"><span>Ahmed Elkaliny</span><span class="rule"></span><span>{{ post.categories | first | default: "Notes" }}</span></div>
-        </a>
-        <div class="card-body">
-          <div class="card-label">{{ post.categories | first | default: "Notes" }}</div>
-          <h3 class="card-title"><a href="{{ post.url }}">{{ post.title }}</a></h3>
-          <p class="card-desc">{{ post.description | default: post.excerpt | strip_html | truncate: 120 }}</p>
-          <div class="card-meta"><span>{{ post.date | date: "%b %d, %Y" }}</span><span class="dot"></span><span>{{ post.content | number_of_words | divided_by: 200 | at_least: 1 }} min read</span></div>
-        </div>
-      </article>
-      {% endfor %}
-    </div>
-    {% endif %}
-  </div>
-</section>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writeups | 0xL1me</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://0xl1me.github.io/writeups/">
+<meta http-equiv="refresh" content="0; url=/writeups/">
+<style>body{margin:0;background:#08080b;color:#a78bfa;font:15px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;display:grid;place-items:center;min-height:100vh;text-align:center}a{color:#a78bfa}</style>
+</head>
+<body>
+<p>Writeups moved to <a href="/writeups/">/writeups/</a>.</p>
+<script>location.replace('/writeups/');</script>
+</body>
+</html>
