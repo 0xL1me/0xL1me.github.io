@@ -37,9 +37,7 @@
     </a>
     <nav class="nav" aria-label="Main navigation">
       <a href="/" {% if page.url == "/" %}class="on" aria-current="page"{% endif %}>Home</a>
-      <a href="/#projects">Projects</a>
       <a href="/writeups.html" {% if page.url == "/writeups.html" %}class="on" aria-current="page"{% endif %}>Writeups</a>
-      <a href="/#experience">Experience</a>
       <a href="/#about">About</a>
       <a href="/#contact">Contact</a>
     </nav>
@@ -58,9 +56,7 @@
   </div>
   <div class="mobile-nav" id="mobileNav">
     <a href="/">Home</a>
-    <a href="/#projects">Projects</a>
     <a href="/writeups.html">Writeups</a>
-    <a href="/#experience">Experience</a>
     <a href="/#about">About</a>
     <a href="/#contact">Contact</a>
   </div>
@@ -100,13 +96,10 @@
         <h3>Read</h3>
         <a href="/writeups.html">All writeups</a>
         <a href="/writeups/welcome/">Latest writeup</a>
-        <a href="/#projects">Projects</a>
       </div>
       <div class="footer-col">
         <h3>Work</h3>
-        <a href="/#experience">Experience</a>
-        <a href="/#skills">Toolkit</a>
-        <a href="/#certificates">Certificates</a>
+          <a href="/#about">Experience</a>
       </div>
       <div class="footer-col">
         <h3>About</h3>
@@ -138,10 +131,7 @@
 (function(){
   var items = [
     {% for p in site.posts %}{t:{{ p.title | jsonify }},s:{{ p.description | default: "" | jsonify }},u:{{ p.url | jsonify }},k:"writeup"},
-    {% endfor %}{t:"Projects",s:"What I build",u:"/#projects",k:"section"},
-    {t:"Toolkit",s:"Languages, tools and platforms I work with",u:"/#skills",k:"section"},
-    {t:"Experience",s:"Teaching roles and internships",u:"/#experience",k:"section"},
-    {t:"Certificates",s:"NTI, IT Gate Academy, Network+",u:"/#certificates",k:"section"},
+    {% endfor %}{t:"Experience",s:"Teaching roles and internships",u:"/#about",k:"section"},
     {t:"About",s:"Who I am",u:"/#about",k:"section"},
     {t:"Contact",s:"Email, GitHub, LinkedIn",u:"/#contact",k:"section"}
   ];
