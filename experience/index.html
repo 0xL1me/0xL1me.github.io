@@ -1,0 +1,33 @@
+---
+layout: default
+title: Experience
+nav: experience
+description: "Ahmed Elkaliny's experience: teaching at eYouth and iSchool, NTI/EG-CERT penetration testing training, the IT Gate Academy cybersecurity diploma, an NTI Network+ internship and a Computer Science degree at Tanta University."
+---
+<section class="page-head">
+  <div class="shell">
+    <p class="kicker">Work</p>
+    <h1>Experience</h1>
+    <p>Teaching, internships and training in security and networking, alongside a Computer Science degree at Tanta University.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <div class="section-head">
+      <h2 class="section-title">Roles and training</h2>
+      <a class="section-link" href="https://www.linkedin.com/in/ahmedelkaliny">LinkedIn →</a>
+    </div>
+    <div class="rows">
+      {% for e in site.data.experience %}
+      <div class="row">
+        <div>
+          <h3>{{ e.role }}</h3>
+          <p>{{ e.desc }}</p>
+        </div>
+        <div class="row-meta"><span class="org">{{ e.org }}</span>{{ e.period }}</div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
