@@ -1,8 +1,16 @@
 ---
 layout: default
 ---
-<article class="post">
+<article class="article shell">
+  <a class="back" href="/writeups.html">← All writeups</a>
   <h1>{{ page.title }}</h1>
-  <p>{{ page.date | date: "%B %d, %Y" }}</p>
-  {{ content }}
+  <div class="meta">
+    <span>{{ page.date | date: "%b %d, %Y" }}</span>
+    <span>·</span>
+    <span>{{ page.content | number_of_words | divided_by: 200 | at_least: 1 }} min read</span>
+    {% if page.categories %}<span>·</span><span>{{ page.categories | join: ", " }}</span>{% endif %}
+  </div>
+  <div class="body">
+    {{ content }}
+  </div>
 </article>
