@@ -17,37 +17,9 @@ description: "Notes and writeups on penetration testing, red teaming and AI secu
     {% if site.posts.size == 0 %}
     <p style="color:var(--muted)">No writeups yet.</p>
     {% else %}
-    <div class="wr-divider">All writeups</div>
-
-    <div class="wr-tools" data-wr-tools data-cats="{{ site.writeups_categories | join: '|' | escape }}">
-      <div class="wr-bar">
-        <div class="wr-search">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
-          <label class="sr-only" for="wr-q">Filter writeups by title, series or tag</label>
-          <input id="wr-q" type="search" placeholder="Filter by title, series or tag..." autocomplete="off" spellcheck="false" data-wr-q>
-        </div>
-        <div class="wr-sort">
-          <label for="wr-sort">Sort</label>
-          <div class="wr-select">
-            <select id="wr-sort" data-wr-sort>
-              <option value="newest">Newest first</option>
-              <option value="oldest">Oldest first</option>
-            </select>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
-          </div>
-        </div>
-      </div>
-      <div class="wr-chips" role="group" aria-label="Filter by category" data-wr-chips></div>
-      <p class="wr-status" role="status" aria-live="polite" data-wr-status hidden></p>
-    </div>
-
-    <div class="grid-3" data-wr-list>
+    <div class="grid-3">
       {% for post in site.posts %}
-      <article class="card" data-wr-card
-        data-title="{{ post.title | escape }}"
-        data-series="{{ post.series | default: '' | escape }}"
-        data-tags="{{ post.tags | join: '|' | escape }}"
-        data-date="{{ post.date | date_to_xmlschema }}">
+      <article class="card">
         <a class="cover" href="{{ post.url }}">
           <div class="cover-top"><span>&gt; 0xL1me_</span><span>{{ post.categories | first | default: "Notes" }}</span></div>
           <div class="cover-body">
@@ -66,8 +38,6 @@ description: "Notes and writeups on penetration testing, red teaming and AI secu
       </article>
       {% endfor %}
     </div>
-    <p class="wr-empty" data-wr-empty hidden></p>
     {% endif %}
   </div>
 </section>
-<script src="/assets/js/writeups-filter.js?v=1" defer></script>
