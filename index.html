@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Home
+nav: home
 description: "Ahmed Elkaliny (0xL1me) — penetration testing, application security and AI security. Projects, notes and writeups."
 ---
 <section class="hero">
@@ -11,14 +12,15 @@ description: "Ahmed Elkaliny (0xL1me) — penetration testing, application secur
         <h1>Breaking things to<br><em>understand them.</em></h1>
         <p class="lede">I'm Ahmed Elkaliny, a Computer Science student at Tanta University. I test web apps, networks and Active Directory in authorized labs, and build small tools that make security work repeatable.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="https://github.com/0xL1me">See my projects</a>
-          <a class="btn btn-ghost" href="/writeups.html">Read the writeups</a>
+          <a class="btn btn-primary" href="/projects/">See my projects</a>
+          <a class="btn btn-ghost" href="/writeups/">Read the writeups</a>
         </div>
         <button class="hero-search search-trigger" type="button" aria-label="Search the site">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
           <span>Search</span><kbd>Ctrl K</kbd>
         </button>
         <div class="stats">
+          <div><b>{{ site.data.projects | size }}</b><span>Projects</span></div>
           <div><b>3</b><span>Internships</span></div>
           <div><b>{{ site.posts | size }}</b><span>Writeups</span></div>
         </div>
@@ -47,13 +49,13 @@ description: "Ahmed Elkaliny (0xL1me) — penetration testing, application secur
   <div class="shell">
     <div class="section-head">
       <h2 class="section-title">Latest writeups</h2>
-      <a class="section-link" href="/writeups.html">All writeups →</a>
+      <a class="section-link" href="/writeups/">All writeups →</a>
     </div>
     <div class="grid-3">
       {% for post in site.posts limit:3 %}
       <article class="card">
         <a class="cover" href="{{ post.url }}">
-          <div class="cover-top"><span>&gt; 0xL1me_</span><span>{{ post.tags | first | default: "Notes" }}</span></div>
+          <div class="cover-top"><span>&gt; 0xL1me_</span><span>{{ post.categories | first | default: "Notes" }}</span></div>
           <div class="cover-body">
             <div class="cover-part">{{ post.date | date: "%b %d, %Y" }}</div>
             <div class="cover-title">{{ post.title }}</div>
@@ -62,7 +64,7 @@ description: "Ahmed Elkaliny (0xL1me) — penetration testing, application secur
           <div class="cover-foot"><span>Ahmed Elkaliny</span><span class="rule"></span><span>Notes</span></div>
         </a>
         <div class="card-body">
-          <div class="card-label">{{ post.tags | first | default: "Notes" }}</div>
+          <div class="card-label">{{ post.categories | first | default: "Notes" }}</div>
           <h3 class="card-title"><a href="{{ post.url }}">{{ post.title }}</a></h3>
           <p class="card-desc">{{ post.description | default: post.excerpt | strip_html | truncate: 120 }}</p>
           <div class="card-meta"><span>{{ post.date | date: "%b %d, %Y" }}</span><span class="dot"></span><span>{{ post.content | number_of_words | divided_by: 200 | at_least: 1 }} min read</span></div>
@@ -70,70 +72,71 @@ description: "Ahmed Elkaliny (0xL1me) — penetration testing, application secur
       </article>
       {% endfor %}
     </div>
-    <div class="center-more"><a class="btn btn-ghost" href="/writeups.html">Browse all writeups</a></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <div class="section-head">
+      <h2 class="section-title">Selected projects</h2>
+      <a class="section-link" href="/projects/">All projects →</a>
+    </div>
+    <div class="grid-3">
+      {% for p in site.data.projects limit:3 %}
+      <article class="card">
+        <div class="cover">
+          <div class="cover-top"><span>&gt; 0xL1me_</span><span>{{ p.cover_tag }}</span></div>
+          <div class="cover-body"><div class="cover-part">Project {{ p.num }}</div><div class="cover-title">{{ p.title }}</div></div>
+          <div class="cover-num">{{ p.num }}</div>
+          <div class="cover-foot"><span>{{ p.tech }}</span><span class="rule"></span><span>{{ p.foot_tag }}</span></div>
+        </div>
+        <div class="card-body">
+          <div class="card-label">{{ p.label }}</div>
+          <h3 class="card-title">{{ p.title }}</h3>
+          <p class="card-desc">{{ p.desc }}</p>
+          <div class="card-links">
+            {% for l in p.links %}<a href="{{ l.href }}">{{ l.label }}</a>{% endfor %}
+            {% if p.note %}<span class="mono" style="color:var(--faint)">{{ p.note }}</span>{% endif %}
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    <div class="center-more"><a class="btn btn-ghost" href="/projects/">Browse all {{ site.data.projects | size }} projects</a></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <div class="section-head">
+      <h2 class="section-title">Experience</h2>
+      <a class="section-link" href="/experience/">Full experience →</a>
+    </div>
+    <div class="rows">
+      {% for e in site.data.experience limit:3 %}
+      <div class="row">
+        <div>
+          <h3>{{ e.role }}</h3>
+          <p>{{ e.desc }}</p>
+        </div>
+        <div class="row-meta"><span class="org">{{ e.org }}</span>{{ e.period }}</div>
+      </div>
+      {% endfor %}
+    </div>
   </div>
 </section>
 
 <section class="section" id="about">
   <div class="shell">
-    <div class="section-head">
-      <h2 class="section-title">About</h2>
-      <a class="section-link" href="https://www.linkedin.com/in/ahmedelkaliny">LinkedIn &rarr;</a>
-    </div>
-<div class="about">
+    <div class="about">
       <img class="avatar" src="https://github.com/0xL1me.png" alt="Ahmed Elkaliny" width="104" height="104" loading="lazy">
       <div>
         <h2>Ahmed Elkaliny</h2>
-        <p>Third-year Computer Science student at Tanta University, focused on penetration testing and application security, with a growing interest in LLM security. I like understanding how systems work, finding where they break in authorized environments, and turning what I learn into notes other people can use. Alongside studying, I teach programming at eYouth and iSchool.</p>
+        <p>Third-year Computer Science student at Tanta University, focused on penetration testing and application security, with a growing interest in LLM security. I like understanding how systems work, finding where they break in authorized environments, and turning what I learn into notes other people can use.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="mailto:ahmedelkaliny832@gmail.com">Get in touch</a>
+          <a class="btn btn-primary" href="/about/">More about me</a>
           <a class="btn btn-ghost" href="https://ahmed-portfolio-ten-rho.vercel.app/Ahmed-Elkaliny-CV.pdf">Download CV</a>
         </div>
-      </div>
-    </div>
-    <h3 class="subhead">Experience</h3>
-<div class="rows">
-      <div class="row">
-        <div>
-          <h3>Instructor</h3>
-          <p>Programming and technology sessions for students, with hands-on activities and collaborative exercises.</p>
-        </div>
-        <div class="row-meta"><span class="org">eYouth · DECI</span>08/2026 – Present</div>
-      </div>
-      <div class="row">
-        <div>
-          <h3>Instructor</h3>
-          <p>Programming lessons and guided practice, helping learners work through technical concepts at their own pace.</p>
-        </div>
-        <div class="row-meta"><span class="org">iSchool · DEMI</span>08/2026 – Present</div>
-      </div>
-      <div class="row">
-        <div>
-          <h3>Penetration Testing &amp; Application Security Training</h3>
-          <p>Web application security, OWASP Top 10 and hands-on exploitation: SQL injection, XSS, CSRF, IDOR and broken access control, tested with Burp Suite, Nmap and Kali, and written up as findings.</p>
-        </div>
-        <div class="row-meta"><span class="org">NTI / EG-CERT</span>08/2026 – 10/2026</div>
-      </div>
-      <div class="row">
-        <div>
-          <h3>Cybersecurity Diploma — Penetration Testing</h3>
-          <p>CCNA, MCSA, Linux administration, ethical hacking and penetration testing across networks, web and mobile, with practical labs on reconnaissance, enumeration and exploitation.</p>
-        </div>
-        <div class="row-meta"><span class="org">IT Gate Academy</span>06/2025 – 06/2026</div>
-      </div>
-      <div class="row">
-        <div>
-          <h3>Network+ Internship</h3>
-          <p>Network architecture, protocols, IP addressing and subnetting, troubleshooting and the network security fundamentals behind them.</p>
-        </div>
-        <div class="row-meta"><span class="org">NTI</span>08/2025 – 10/2025</div>
-      </div>
-      <div class="row">
-        <div>
-          <h3>B.Sc. Computer Science</h3>
-          <p>Faculty of Computers and Information, Tanta University. Third year, GPA 3.6/4.0.</p>
-        </div>
-        <div class="row-meta"><span class="org">Tanta University</span>09/2024 – 06/2028</div>
       </div>
     </div>
   </div>
@@ -155,7 +158,7 @@ description: "Ahmed Elkaliny (0xL1me) — penetration testing, application secur
           <div class="card-label">Notes</div>
           <h3 class="card-title">Writeups and lab notes</h3>
           <p class="card-desc">What I build, what breaks, and what I learned fixing it. Practice only on systems I own or am authorized to test.</p>
-          <div class="card-links"><a href="/writeups.html">Read the writeups ↗</a></div>
+          <div class="card-links"><a href="/contact/">All the ways to reach me ↗</a></div>
         </div>
       </article>
     </div>
