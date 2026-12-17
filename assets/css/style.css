@@ -347,3 +347,30 @@ html[data-mode="light"] .article .body pre{background:#f3f0fa}
   .footer-bottom{margin-top:30px}
   .page-head{padding:32px 0 26px}
 }
+
+/* contact channels */
+.contact-channels{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin:0 0 32px}
+.contact-channel{
+  display:flex;align-items:center;gap:14px;height:100%;min-width:0;
+  padding:16px 18px;background:var(--surface);border:1px solid var(--border);
+  border-radius:14px;transition:border-color .16s,transform .16s;
+}
+.contact-channel:hover{border-color:var(--accent-line);transform:translateY(-2px)}
+.contact-channel:hover .channel-mark{color:var(--accent);border-color:var(--accent-line)}
+.contact-channel:focus-visible{border-color:var(--accent-line)}
+.channel-mark{
+  flex:none;display:grid;place-items:center;width:44px;height:44px;
+  border:1px solid var(--border-strong);border-radius:12px;background:var(--surface-2);
+  font:600 13px var(--mono);letter-spacing:.02em;color:var(--text);
+  transition:color .16s,border-color .16s;
+}
+.channel-name{font-size:16px;font-weight:600;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:1024px){
+  .contact-channels{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  .contact-channels{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:24px}
+  .contact-channel{padding:13px 14px;gap:11px}
+  .channel-mark{width:40px;height:40px;border-radius:10px}
+  .channel-name{font-size:15px}
+}
