@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if page.title %}{{ page.title | escape }} | {% endif %}0xL1me</title>
 <meta name="description" content="{% if page.description %}{{ page.description | escape }}{% else %}Ahmed Elkaliny — penetration testing, application security and AI security. Notes, projects and writeups.{% endif %}">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f7f8">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f1117">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#faf9fc">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#08080b">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 <script>
@@ -22,7 +22,20 @@
 
 <header class="site-header">
   <div class="shell header-inner">
-    <a class="brand" href="/"><span class="gt">&gt;</span>0xL1me_</a>
+    <a class="brand" href="/" aria-label="0xL1me — home">
+      <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="mark-h" x1="3" y1="2" x2="25" y2="26" gradientUnits="userSpaceOnUse">
+            <stop offset="0" style="stop-color:var(--accent-2)"/>
+            <stop offset="1" style="stop-color:var(--accent-strong)"/>
+          </linearGradient>
+        </defs>
+        <path d="M14 2.5 24.2 8.3v11.4L14 25.5 3.8 19.7V8.3z" style="fill:url(#mark-h);stroke:url(#mark-h)" stroke-width="1.7" stroke-linejoin="round"/>
+        <path d="M11.2 10.1 14.9 14l-3.7 3.9" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M16.3 17.9h3.1" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-name">0xL1me<span class="brand-cursor">_</span></span>
+    </a>
     <nav class="nav" aria-label="Main navigation">
       <a href="/" {% if page.url == "/" %}class="on" aria-current="page"{% endif %}>Home</a>
       <a href="/#projects">Projects</a>
@@ -62,7 +75,20 @@
   <div class="shell">
     <div class="footer-grid">
       <div>
-        <div class="footer-brand"><span class="gt">&gt;</span>0xL1me_</div>
+        <div class="footer-brand">
+          <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="mark-f" x1="3" y1="2" x2="25" y2="26" gradientUnits="userSpaceOnUse">
+                <stop offset="0" style="stop-color:var(--accent-2)"/>
+                <stop offset="1" style="stop-color:var(--accent-strong)"/>
+              </linearGradient>
+            </defs>
+            <path d="M14 2.5 24.2 8.3v11.4L14 25.5 3.8 19.7V8.3z" style="fill:url(#mark-f);stroke:url(#mark-f)" stroke-width="1.7" stroke-linejoin="round"/>
+            <path d="M11.2 10.1 14.9 14l-3.7 3.9" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M16.3 17.9h3.1" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round"/>
+          </svg>
+          <span>0xL1me<span class="brand-cursor">_</span></span>
+        </div>
         <p class="footer-about">Notes and projects from a Computer Science student in Tanta: penetration testing, application security and AI security.</p>
         <div class="socials">
           <a href="https://github.com/0xL1me" aria-label="GitHub" title="GitHub">GH</a>
