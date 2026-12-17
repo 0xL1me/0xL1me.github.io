@@ -1,0 +1,59 @@
+- num: "01"
+  cover_tag: "AI security"
+  tech: "Python · FastAPI · Streamlit"
+  foot_tag: "LLM"
+  label: "AI security / Python"
+  title: "Prompt Injection Scanner"
+  desc: >-
+    A testing harness for LLM chat apps: a canary token sits in the system prompt, 64 attack cases are sent to the target, and every reply is scored by exact-match rules plus an LLM judge. Ships with a Streamlit dashboard and a defensive LoRA experiment.
+  links:
+    - label: "Live demo ↗"
+      href: "https://prompt-injection-scanner.streamlit.app"
+    - label: "GitHub ↗"
+      href: "https://github.com/ahme22d/Prompt-Injection-Scanner"
+
+- num: "02"
+  cover_tag: "Recon"
+  tech: "Bash · Nmap · Nikto"
+  foot_tag: "Recon"
+  label: "Cybersecurity / Bash"
+  title: "ReconX"
+  desc: >-
+    A Bash reconnaissance toolkit for authorized targets: ping, NSLookup, WHOIS and Nmap for reachability, DNS, port and service discovery, then Nikto web checks, with results filed into per-target directories and logs.
+  links:
+    - label: "GitHub ↗"
+      href: "https://github.com/ahme22d/ReconX"
+
+- num: "03"
+  cover_tag: "Networking"
+  tech: "Python · TCP · TLS"
+  foot_tag: "Sockets"
+  label: "Networking / Python"
+  title: "NetCat"
+  desc: >-
+    A TCP client/server tool with a length-prefixed protocol: multi-client management, direct messaging and broadcast, heartbeat tracking, chunked file transfer with SHA-256 checks, TLS, authentication and rate limiting.
+  links:
+    - label: "GitHub ↗"
+      href: "https://github.com/ahme22d/NetCat"
+
+- num: "04"
+  cover_tag: "Red teaming"
+  tech: "Windows Server · Kali"
+  foot_tag: "AD"
+  label: "Red teaming / Windows"
+  title: "Active Directory Attack Lab"
+  desc: >-
+    An isolated AD environment (one domain controller, two Windows 10 clients, Kali) for running LLMNR poisoning, NTLM relay, Kerberoasting, pass-the-hash and lateral movement, with enumeration in NetExec, Impacket and SharpHound and gaps mapped in PingCastle.
+  note: "Lab build, no public repo"
+
+- num: "05"
+  cover_tag: "Networking"
+  tech: "Packet Tracer · OSPF"
+  foot_tag: "Design"
+  label: "Networking / Cisco"
+  title: "Enterprise Multi-Building Network Design"
+  desc: >-
+    A three-building campus (9 floors, ~80 devices) built in Packet Tracer: VLSM addressing, per-floor VLANs, active/standby multilayer switching, inter-VLAN routing and DHCP, OSPF over /30 links, plus ACLs and port security.
+  links:
+    - label: "GitHub ↗"
+      href: "https://github.com/0xL1me/Network-design"
