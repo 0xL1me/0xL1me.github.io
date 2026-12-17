@@ -1,41 +1,332 @@
 ---
 layout: default
+title: Home
+description: "Ahmed Elkaliny (0xL1me) — penetration testing, application security and AI security. Projects, notes and writeups."
 ---
-<header>
-  <div class="kicker">Personal security notebook</div>
-  <h1>Breaking things to <em>understand them.</em></h1>
-  <p>I’m Ahmed Elkaliny. This is where I collect my notes on penetration testing, red teaming and AI security.</p>
-  <a class="btn" href="/writeups.html">Browse writeups</a>
-</header>
-<section class="stats">
-  <div><b>{{ site.posts.size }}</b><span>Writeups</span></div>
-  <div><b>{{ site.categories.size }}</b><span>Topics</span></div>
-</section>
-<section>
-  <h2>Latest writeups</h2>
-  <div class="grid">{% for p in site.posts limit:6 %}<div class="card"><h3><a href="{{ p.url }}">{{ p.title }}</a></h3><p>{{ p.description }}</p><p>{{ p.date | date: "%b %d, %Y" }} · {{ p.categories | join: ", " }}</p></div>{% endfor %}</div>
-</section>
-<section>
-  <h2>Explore by topic</h2>
-  <div class="grid">{% for c in site.categories %}<a class="card" href="/writeups.html#{{ c[0] | slugify }}"><h3>{{ c[0] }}</h3><p>{{ c[1].size }} writeups</p></a>{% endfor %}</div>
-</section>
-<section class="about">
-  <span class="avatar">AE<img src="https://github.com/0xL1me.png" alt="" onerror="this.remove()"></span>
-  <div><h2>Ahmed Elkaliny</h2><p>Cybersecurity | Penetration Testing | Application Security | AI Security | Web, Network &amp; Active Directory Security</p></div>
-</section>
-<div style="height:64px"></div>
-<section class="story" id="about">
-  <div>
-    <h2>Learning by building.</h2>
-    <p>I’m a Computer Science student at Tanta University focused on Cybersecurity and AI Security. I enjoy understanding how systems work, exploring security vulnerabilities in authorized environments, and turning knowledge into practical notes.</p>
-    <p>Alongside my technical journey, I work as an Instructor at eYouth and a Tutor at iSchool, helping learners understand technical concepts and develop their skills.</p>
+<section class="hero">
+  <div class="shell">
+    <div class="hero-grid">
+      <div>
+        <p class="kicker">Penetration testing · Application security · AI security</p>
+        <h1>Breaking things to<br><em>understand them.</em></h1>
+        <p class="lede">I'm Ahmed Elkaliny, a Computer Science student at Tanta University. I test web apps, networks and Active Directory in authorized labs, and build small tools that make security work repeatable.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#projects">See my projects</a>
+          <a class="btn btn-ghost" href="/writeups.html">Read the writeups</a>
+        </div>
+        <button class="hero-search search-trigger" type="button" aria-label="Search the site">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+          <span>Search</span><kbd>Ctrl K</kbd>
+        </button>
+        <div class="stats">
+          <div><b>5</b><span>Projects</span></div>
+          <div><b>3</b><span>Internships</span></div>
+          <div><b>3</b><span>Certificates</span></div>
+          <div><b>{{ site.posts | size }}</b><span>Writeups</span></div>
+        </div>
+      </div>
+      <div class="hero-feature">
+        {% assign latest = site.posts.first %}
+        <a class="cover" href="{{ latest.url | default: '/writeups/welcome/' }}">
+          <div class="cover-top"><span>&gt; 0xL1me_</span><span>Latest writeup</span></div>
+          <div class="cover-body">
+            <div class="cover-part">{{ latest.date | date: "%b %d, %Y" }}</div>
+            <div class="cover-title">{{ latest.title | default: "Welcome to my blog" }}</div>
+          </div>
+          <div class="cover-num">01</div>
+          <div class="cover-foot"><span>Ahmed Elkaliny</span><span class="rule"></span><span>Notes</span></div>
+        </a>
+        <div class="hero-feature-meta">
+          <span>Latest · {{ latest.date | date: "%b %d, %Y" | default: "Dec 17, 2026" }}</span>
+          <a href="{{ latest.url | default: '/writeups/welcome/' }}">Read the writeup →</a>
+        </div>
+      </div>
+    </div>
   </div>
-  <aside>
-    <div class="info"><small>EDUCATION</small><h3>Tanta University</h3><p>Faculty of Computers and Information</p><b>B.Sc.</b></div>
-    <div class="info"><small>CURRENT FOCUS</small><h3>Penetration Testing</h3><p>Hands-on penetration testing and application security training from NTI and IT Gate Academy.</p></div>
-  </aside>
 </section>
-<section id="contact">
-  <h2>Contact</h2>
-  <a class="btn ghost" href="https://github.com/0xL1me">GitHub</a><a class="btn ghost" href="https://www.linkedin.com/in/ahmedelkaliny">LinkedIn</a><a class="btn ghost" href="https://medium.com/@0xl1me">Medium</a><a class="btn ghost" href="https://ahmed-portfolio-ten-rho.vercel.app/">Portfolio</a><a class="btn ghost" href="mailto:ahmedelkaliny832@gmail.com">Email</a><a class="btn ghost" href="https://t.me/OxL1me">Telegram</a>
+
+<section class="section">
+  <div class="shell">
+    <div class="section-head">
+      <h2 class="section-title">Latest writeups</h2>
+      <a class="section-link" href="/writeups.html">All writeups →</a>
+    </div>
+    <div class="grid-3">
+      {% for post in site.posts limit:3 %}
+      <article class="card">
+        <a class="cover" href="{{ post.url }}">
+          <div class="cover-top"><span>&gt; 0xL1me_</span><span>{{ post.tags | first | default: "Notes" }}</span></div>
+          <div class="cover-body">
+            <div class="cover-part">{{ post.date | date: "%b %d, %Y" }}</div>
+            <div class="cover-title">{{ post.title }}</div>
+          </div>
+          <div class="cover-num">0{{ forloop.index }}</div>
+          <div class="cover-foot"><span>Ahmed Elkaliny</span><span class="rule"></span><span>Notes</span></div>
+        </a>
+        <div class="card-body">
+          <div class="card-label">{{ post.tags | first | default: "Notes" }}</div>
+          <h3 class="card-title"><a href="{{ post.url }}">{{ post.title }}</a></h3>
+          <p class="card-desc">{{ post.description | default: post.excerpt | strip_html | truncate: 120 }}</p>
+          <div class="card-meta"><span>{{ post.date | date: "%b %d, %Y" }}</span><span class="dot"></span><span>{{ post.content | number_of_words | divided_by: 200 | at_least: 1 }} min read</span></div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    <div class="center-more"><a class="btn btn-ghost" href="/writeups.html">Browse all writeups</a></div>
+  </div>
+</section>
+
+<section class="section" id="projects">
+  <div class="shell">
+    <div class="section-head">
+      <h2 class="section-title">Projects</h2>
+      <a class="section-link" href="https://github.com/0xL1me">All repos on GitHub →</a>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <div class="cover">
+          <div class="cover-top"><span>&gt; 0xL1me_</span><span>AI security</span></div>
+          <div class="cover-body"><div class="cover-part">Project 01</div><div class="cover-title">Prompt Injection Scanner</div></div>
+          <div class="cover-num">01</div>
+          <div class="cover-foot"><span>Python · FastAPI · Streamlit</span><span class="rule"></span><span>LLM</span></div>
+        </div>
+        <div class="card-body">
+          <div class="card-label">AI security / Python</div>
+          <h3 class="card-title">Prompt Injection Scanner</h3>
+          <p class="card-desc">A testing harness for LLM chat apps: a canary token sits in the system prompt, 64 attack cases are sent to the target, and every reply is scored by exact-match rules plus an LLM judge. Ships with a Streamlit dashboard and a defensive LoRA experiment.</p>
+          <div class="card-links">
+            <a href="https://prompt-injection-scanner.streamlit.app">Live demo ↗</a>
+            <a href="https://github.com/ahme22d/Prompt-Injection-Scanner">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="cover">
+          <div class="cover-top"><span>&gt; 0xL1me_</span><span>Recon</span></div>
+          <div class="cover-body"><div class="cover-part">Project 02</div><div class="cover-title">ReconX</div></div>
+          <div class="cover-num">02</div>
+          <div class="cover-foot"><span>Bash · Nmap · Nikto</span><span class="rule"></span><span>Recon</span></div>
+        </div>
+        <div class="card-body">
+          <div class="card-label">Cybersecurity / Bash</div>
+          <h3 class="card-title">ReconX</h3>
+          <p class="card-desc">A Bash reconnaissance toolkit for authorized targets: ping, NSLookup, WHOIS and Nmap for reachability, DNS, port and service discovery, then Nikto web checks, with results filed into per-target directories and logs.</p>
+          <div class="card-links"><a href="https://github.com/ahme22d/ReconX">GitHub ↗</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="cover">
+          <div class="cover-top"><span>&gt; 0xL1me_</span><span>Networking</span></div>
+          <div class="cover-body"><div class="cover-part">Project 03</div><div class="cover-title">NetCat</div></div>
+          <div class="cover-num">03</div>
+          <div class="cover-foot"><span>Python · TCP · TLS</span><span class="rule"></span><span>Sockets</span></div>
+        </div>
+        <div class="card-body">
+          <div class="card-label">Networking / Python</div>
+          <h3 class="card-title">NetCat</h3>
+          <p class="card-desc">A TCP client/server tool with a length-prefixed protocol: multi-client management, direct messaging and broadcast, heartbeat tracking, chunked file transfer with SHA-256 checks, TLS, authentication and rate limiting.</p>
+          <div class="card-links"><a href="https://github.com/ahme22d/NetCat">GitHub ↗</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="cover">
+          <div class="cover-top"><span>&gt; 0xL1me_</span><span>Red teaming</span></div>
+          <div class="cover-body"><div class="cover-part">Project 04</div><div class="cover-title">Active Directory Attack Lab</div></div>
+          <div class="cover-num">04</div>
+          <div class="cover-foot"><span>Windows Server · Kali</span><span class="rule"></span><span>AD</span></div>
+        </div>
+        <div class="card-body">
+          <div class="card-label">Red teaming / Windows</div>
+          <h3 class="card-title">Active Directory Attack Lab</h3>
+          <p class="card-desc">An isolated AD environment (one domain controller, two Windows 10 clients, Kali) for running LLMNR poisoning, NTLM relay, Kerberoasting, pass-the-hash and lateral movement, with enumeration in NetExec, Impacket and SharpHound and gaps mapped in PingCastle.</p>
+          <div class="card-links"><span class="mono" style="color:var(--faint)">Lab build, no public repo</span></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="cover">
+          <div class="cover-top"><span>&gt; 0xL1me_</span><span>Networking</span></div>
+          <div class="cover-body"><div class="cover-part">Project 05</div><div class="cover-title">Enterprise Multi-Building Network</div></div>
+          <div class="cover-num">05</div>
+          <div class="cover-foot"><span>Packet Tracer · OSPF</span><span class="rule"></span><span>Design</span></div>
+        </div>
+        <div class="card-body">
+          <div class="card-label">Networking / Cisco</div>
+          <h3 class="card-title">Enterprise Multi-Building Network Design</h3>
+          <p class="card-desc">A three-building campus (9 floors, ~80 devices) built in Packet Tracer: VLSM addressing, per-floor VLANs, active/standby multilayer switching, inter-VLAN routing and DHCP, OSPF over /30 links, plus ACLs and port security.</p>
+          <div class="card-links"><a href="https://github.com/0xL1me/Network-design">GitHub ↗</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="skills">
+  <div class="shell">
+    <div class="section-head">
+      <h2 class="section-title">Toolkit</h2>
+      <span class="section-link" style="color:var(--muted);font-weight:500">What I work with</span>
+    </div>
+    <div class="skills">
+      <div class="skill-block">
+        <h3>Penetration testing &amp; red teaming</h3>
+        <ul class="chips">
+          <li>Web app security testing</li><li>Active Directory attacks</li><li>Enumeration</li>
+          <li>Vulnerability assessment</li><li>Privilege escalation</li><li>Lateral movement</li>
+          <li>Burp Suite</li><li>Nmap</li><li>Metasploit</li><li>Impacket</li><li>NetExec</li><li>Mimikatz</li>
+        </ul>
+      </div>
+      <div class="skill-block">
+        <h3>Networking &amp; network security</h3>
+        <ul class="chips">
+          <li>TCP/IP</li><li>VLANs</li><li>Inter-VLAN routing</li><li>OSPF</li><li>DHCP</li>
+          <li>ACLs</li><li>Port security</li><li>Wireshark</li><li>Packet Tracer</li><li>WiFi security basics</li>
+        </ul>
+      </div>
+      <div class="skill-block">
+        <h3>Systems</h3>
+        <ul class="chips">
+          <li>Linux (Kali, command line)</li><li>Windows administration</li><li>Windows Server</li>
+          <li>Bash scripting</li><li>Git</li>
+        </ul>
+      </div>
+      <div class="skill-block">
+        <h3>Code</h3>
+        <ul class="chips">
+          <li>Python</li><li>Bash</li><li>FastAPI</li><li>Streamlit</li>
+          <li>HTML / CSS / JavaScript (basics)</li><li>PHP &amp; SQL (basics)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="experience">
+  <div class="shell">
+    <div class="section-head">
+      <h2 class="section-title">Experience</h2>
+      <a class="section-link" href="https://www.linkedin.com/in/ahmedelkaliny">LinkedIn →</a>
+    </div>
+    <div class="rows">
+      <div class="row">
+        <div>
+          <h3>Instructor</h3>
+          <p>Programming and technology sessions for students, with hands-on activities and collaborative exercises.</p>
+        </div>
+        <div class="row-meta"><span class="org">eYouth · DECI</span>08/2026 – Present</div>
+      </div>
+      <div class="row">
+        <div>
+          <h3>Instructor</h3>
+          <p>Programming lessons and guided practice, helping learners work through technical concepts at their own pace.</p>
+        </div>
+        <div class="row-meta"><span class="org">iSchool · DEMI</span>08/2026 – Present</div>
+      </div>
+      <div class="row">
+        <div>
+          <h3>Penetration Testing &amp; Application Security Training</h3>
+          <p>Web application security, OWASP Top 10 and hands-on exploitation: SQL injection, XSS, CSRF, IDOR and broken access control, tested with Burp Suite, Nmap and Kali, and written up as findings.</p>
+        </div>
+        <div class="row-meta"><span class="org">NTI / EG-CERT</span>08/2026 – 10/2026</div>
+      </div>
+      <div class="row">
+        <div>
+          <h3>Cybersecurity Diploma — Penetration Testing</h3>
+          <p>CCNA, MCSA, Linux administration, ethical hacking and penetration testing across networks, web and mobile, with practical labs on reconnaissance, enumeration and exploitation.</p>
+        </div>
+        <div class="row-meta"><span class="org">IT Gate Academy</span>06/2025 – 06/2026</div>
+      </div>
+      <div class="row">
+        <div>
+          <h3>Network+ Internship</h3>
+          <p>Network architecture, protocols, IP addressing and subnetting, troubleshooting and the network security fundamentals behind them.</p>
+        </div>
+        <div class="row-meta"><span class="org">NTI</span>08/2025 – 10/2025</div>
+      </div>
+      <div class="row">
+        <div>
+          <h3>B.Sc. Computer Science</h3>
+          <p>Faculty of Computers and Information, Tanta University. Third year, GPA 3.6/4.0.</p>
+        </div>
+        <div class="row-meta"><span class="org">Tanta University</span>09/2024 – 06/2028</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="certificates">
+  <div class="shell">
+    <div class="section-head">
+      <h2 class="section-title">Certificates</h2>
+      <a class="section-link" href="https://ahmed-portfolio-ten-rho.vercel.app/#certificates">Open the certificate wall →</a>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <div class="card-body">
+          <div class="card-label">NTI · 2026</div>
+          <h3 class="card-title">Application Security &amp; Penetration Testing</h3>
+          <p class="card-desc">Application security training on web vulnerabilities, authentication and access-control weaknesses, and practical penetration testing against test systems.</p>
+          <div class="card-links"><a href="https://ahmed-portfolio-ten-rho.vercel.app/certificates/App%20Sec%20Cert.pdf">View certificate ↗</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <div class="card-label">IT Gate Academy · 2026</div>
+          <h3 class="card-title">Cybersecurity Diploma</h3>
+          <p class="card-desc">Security fundamentals, networking and Linux, ethical hacking methodology, reconnaissance, vulnerability assessment and hands-on labs.</p>
+          <div class="card-links"><a href="https://ahmed-portfolio-ten-rho.vercel.app/certificates/It%20Gate%20Cert.pdf">View certificate ↗</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <div class="card-label">NTI · 2025</div>
+          <h3 class="card-title">Network+</h3>
+          <p class="card-desc">Network architecture, protocols, IP addressing and subnetting, connectivity troubleshooting and foundational network security.</p>
+          <div class="card-links"><a href="https://ahmed-portfolio-ten-rho.vercel.app/certificates/Network%20%2B%20Cert.pdf">View certificate ↗</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="shell">
+    <div class="about">
+      <img class="avatar" src="https://github.com/0xL1me.png" alt="Ahmed Elkaliny" width="104" height="104" loading="lazy">
+      <div>
+        <h2>Ahmed Elkaliny</h2>
+        <p>Third-year Computer Science student at Tanta University, focused on penetration testing and application security, with a growing interest in LLM security. I like understanding how systems work, finding where they break in authorized environments, and turning what I learn into notes other people can use. Alongside studying, I teach programming at eYouth and iSchool.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="mailto:ahmedelkaliny832@gmail.com">Get in touch</a>
+          <a class="btn btn-ghost" href="https://ahmed-portfolio-ten-rho.vercel.app/Ahmed-Elkaliny-CV.pdf">Download CV</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="shell">
+    <div class="grid-2">
+      <article class="card">
+        <div class="card-body">
+          <div class="card-label">Work</div>
+          <h3 class="card-title">Open to security roles and internships</h3>
+          <p class="card-desc">Looking for penetration testing, SOC or IT support work where I can keep learning on real systems.</p>
+          <div class="card-links"><a href="mailto:ahmedelkaliny832@gmail.com">Email me ↗</a><a href="https://www.linkedin.com/in/ahmedelkaliny">LinkedIn ↗</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <div class="card-label">Notes</div>
+          <h3 class="card-title">Writeups and lab notes</h3>
+          <p class="card-desc">What I build, what breaks, and what I learned fixing it. Practice only on systems I own or am authorized to test.</p>
+          <div class="card-links"><a href="/writeups.html">Read the writeups ↗</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
 </section>
