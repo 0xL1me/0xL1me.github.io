@@ -1,0 +1,18 @@
+- title: Courses
+  slug: courses
+  blurb: Structured courses and learning paths, free where possible.
+- title: Labs & practice
+  slug: labs
+  blurb: Ranges, CTFs and platforms where you actually do the work.
+- title: Tools
+  slug: tools
+  blurb: The tooling that shows up in real engagements and labs.
+- title: Books
+  slug: books
+  blurb: Long-form reading worth the time.
+- title: Docs & references
+  slug: docs
+  blurb: Official docs, methodologies and framework references.
+- title: Blogs & channels
+  slug: blogs
+  blurb: People and channels worth following for current research.
