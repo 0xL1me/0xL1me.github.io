@@ -13,11 +13,7 @@
 - title: Tools
   slug: tools
   blurb: Scanners, proxies and utilities for testing and analysis.
-  items:
-    - name: Render test
-      desc: Temporary card used to check the card layout.
-      href: https://example.com
-      tag: Test
+  items: []
 
 - title: Courses
   slug: courses
