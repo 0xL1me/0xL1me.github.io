@@ -1,0 +1,36 @@
+# Resources page — every card on /resources/ is built from this file.
+#
+# To add one resource, copy a block under the right group's `items:` list:
+#
+#     - name: Burp Suite
+#       desc: Web proxy for manual testing.
+#       href: https://portswigger.net/burp
+#       tag: Proxy            # optional short label
+#
+# `name` and `href` are the only fields a card needs. Groups render in the
+# order they appear here; a group with an empty `items:` list is skipped.
+
+- title: Tools
+  slug: tools
+  blurb: Scanners, proxies and utilities for testing and analysis.
+  items: []
+
+- title: Courses
+  slug: courses
+  blurb: Structured courses and learning paths.
+  items: []
+
+- title: Labs & practice
+  slug: labs
+  blurb: Hands-on ranges, CTFs and platforms to practise on.
+  items: []
+
+- title: Books
+  slug: books
+  blurb: Long-form reading on offense, defense and the fundamentals.
+  items: []
+
+- title: Blogs & channels
+  slug: blogs
+  blurb: People and channels worth following for current research.
+  items: []
