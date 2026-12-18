@@ -1,1080 +1,1941 @@
-- name: CS50x — Introduction to Computer Science
-  desc: 'Harvard''s introduction to computer science: C, Python, SQL, algorithms and memory.'
-  href: https://cs50.harvard.edu/x/
-  tag: Course
-  group: courses
-  roadmaps:
-  - foundations
-- name: MIT Missing Semester
-  desc: MIT's short course on the shell, git, debugging and the tooling every developer needs.
-  href: https://missing.csail.mit.edu/
-  tag: Course
-  group: courses
-  roadmaps:
-  - foundations
 - name: Cisco Networking Basics
   desc: 'Cisco''s free introduction to how devices talk: addressing, protocols and the OSI model.'
   href: https://www.netacad.com/courses/networking-basics
   tag: Course
   group: courses
   roadmaps:
-  - foundations
-- name: Professor Messer — Security+ SY0-701
-  desc: 'The full free video course for the Security+ objectives: threats, crypto, identity, operations.'
-  href: https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/sy0-701-comptia-security-plus-course/
-  tag: Course
-  group: courses
-  roadmaps:
-  - foundations
+  - essentials
 - name: Professor Messer — Network+ N10-009
   desc: 'Free Network+ course: protocols, routing, wireless and network troubleshooting.'
   href: https://www.professormesser.com/network-plus/n10-009/n10-009-video/n10-009-training-course/
   tag: Course
   group: courses
   roadmaps:
-  - foundations
-- name: Cisco CCNA programme
-  desc: 'Cisco''s CCNA track: switching, routing and network fundamentals with hands-on labs.'
-  href: https://www.netacad.com/courses/ccna
+  - essentials
+- name: MIT Missing Semester
+  desc: MIT's short course on the shell, git, debugging and the tooling every developer needs.
+  href: https://missing.csail.mit.edu/
   tag: Course
   group: courses
   roadmaps:
-  - netsec
-- name: TCM — Practical Ethical Hacking
-  desc: 'Beginner-to-intermediate pentesting course: recon, exploitation, Active Directory, reporting.'
-  href: https://academy.tcm-sec.com/p/practical-ethical-hacking-the-complete-course
+  - essentials
+- name: CS50x — Introduction to Computer Science
+  desc: 'Harvard''s introduction to computer science: C, Python, SQL, algorithms and memory.'
+  href: https://cs50.harvard.edu/x/
   tag: Course
   group: courses
   roadmaps:
-  - netsec
-- name: Open Security Training
-  desc: Free university-grade courses on x86, exploitation, reverse engineering and forensics.
-  href: https://opensecuritytraining.info/
+  - essentials
+- name: javascript.info
+  desc: The modern JavaScript tutorial, free and unusually clear.
+  href: https://javascript.info/
   tag: Course
   group: courses
   roadmaps:
-  - foundations
+  - essentials
+  - web-security
+- name: CryptoHack — introduction
+  desc: Encoding, XOR, hashing and the first classical ciphers, by doing.
+  href: https://cryptohack.org/courses/intro/course_details/
+  tag: Course
+  group: courses
+  roadmaps:
+  - essentials
+- name: Professor Messer — Security+ SY0-701
+  desc: 'The full free video course for the Security+ objectives: threats, crypto, identity, operations.'
+  href: https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/sy0-701-comptia-security-plus-course/
+  tag: Course
+  group: courses
+  roadmaps:
+  - essentials
 - name: PortSwigger Web Security Academy
   desc: The definitive free hands-on web security curriculum, written by the Burp team.
   href: https://portswigger.net/web-security
   tag: Course
   group: courses
   roadmaps:
-  - web
+  - web-security
+- name: TCM — Practical Ethical Hacking
+  desc: 'Beginner-to-intermediate pentesting course: recon, exploitation, Active Directory, reporting.'
+  href: https://academy.tcm-sec.com/p/practical-ethical-hacking-the-complete-course
+  tag: Course
+  group: courses
+  roadmaps:
+  - network-pentesting
+  - network-pentesting
 - name: HTB Academy — Network Foundations
   desc: Layers, addressing and practical tooling, with hands-on exercises.
   href: https://academy.hackthebox.com/course/preview/network-foundations
   tag: Course
   group: courses
   roadmaps:
-  - netsec
+  - network-pentesting
 - name: HTB Academy — Active Directory Enumeration & Attacks
   desc: Enumeration, Kerberos abuse and domain takeover, taught against a real lab.
   href: https://academy.hackthebox.com/course/preview/active-directory-enumeration--attacks
   tag: Course
   group: courses
   roadmaps:
-  - redteam
-- name: Splunk free courses
-  desc: Searching, dashboards and detection engineering in a real SIEM.
-  href: https://www.splunk.com/en_us/training/free-courses/overview.html
+  - active-directory
+  - active-directory
+- name: pwn.college — program security
+  desc: 'The core memory corruption track: overflows, ROP and mitigations.'
+  href: https://pwn.college/program-security/program-security/
   tag: Course
   group: courses
   roadmaps:
-  - blue
+  - exploitation
+- name: pwn.college
+  desc: ASU's free, lab-first exploitation curriculum.
+  href: https://pwn.college/
+  tag: Course
+  group: courses
+  roadmaps:
+  - exploitation
+- name: Life of Binaries
+  desc: OpenSecurityTraining's course on how executables are built and loaded.
+  href: https://opensecuritytraining.info/LifeOfBinaries.html
+  tag: Course
+  group: courses
+  roadmaps:
+  - exploitation
+  - reverse-engineering
+- name: Arch1001 — x86-64 assembly
+  desc: OpenSecurityTraining2's assembly course, the best free one there is.
+  href: https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+Arch1001_x86-64_Asm+2021_v1/about
+  tag: Course
+  group: courses
+  roadmaps:
+  - exploitation
+  - reverse-engineering
+- name: pwn.college — return-oriented programming
+  desc: ROP from first principles, with labs.
+  href: https://pwn.college/program-security/return-oriented-programming/
+  tag: Course
+  group: courses
+  roadmaps:
+  - exploitation
+- name: pwn.college — allocator misuse
+  desc: How allocator behaviour turns a small bug into a primitive.
+  href: https://pwn.college/program-security/dynamic-allocator-misuse/
+  tag: Course
+  group: courses
+  roadmaps:
+  - exploitation
+- name: pwn.college — allocator exploitation
+  desc: Heap and allocator exploitation, lab by lab.
+  href: https://pwn.college/cse494-s2023/dynamic-allocator-exploitation
+  tag: Course
+  group: courses
+  roadmaps:
+  - exploitation
+- name: pwn.college — file structure exploits
+  desc: Exploiting FILE structures, a classic modern heap technique.
+  href: https://pwn.college/cse598-se-s2025/file-struct-exploits
+  tag: Course
+  group: courses
+  roadmaps:
+  - exploitation
+- name: pwn.college — kernel security
+  desc: Kernel exploitation lectures and labs.
+  href: https://pwn.college/cse466-f2022/kernel-security
+  tag: Course
+  group: courses
+  roadmaps:
+  - exploitation
+- name: pwn.college — kernel exploitation
+  desc: Turning kernel bugs into privilege escalation.
+  href: https://pwn.college/software-exploitation/kernel-exploitation/
+  tag: Course
+  group: courses
+  roadmaps:
+  - exploitation
 - name: Microsoft SC-200 path
   desc: Sentinel, Defender and KQL for security operations work.
   href: https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/
   tag: Course
   group: courses
   roadmaps:
-  - blue
+  - incident-response
+- name: SANS FOR508
+  desc: The incident response and threat hunting course, the industry benchmark.
+  href: https://www.sans.org/cyber-security-courses/advanced-incident-response-threat-hunting-training/
+  tag: Course
+  group: courses
+  roadmaps:
+  - incident-response
+- name: Hextree — Android security map
+  desc: A structured, exercise-driven map of Android security topics.
+  href: https://app.hextree.io/map/android
+  tag: Course
+  group: courses
+  roadmaps:
+  - android-security
 - name: AWS Skill Builder
   desc: Free AWS fundamentals and security learning paths.
   href: https://skillbuilder.aws/
   tag: Course
   group: courses
   roadmaps:
-  - cloud
-- name: Microsoft AZ-500 path
-  desc: Identity, platform protection and security operations in Azure.
-  href: https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/
-  tag: Course
-  group: courses
-  roadmaps:
-  - cloud
+  - cloud-security
 - name: Google Cloud security
   desc: Google's overview of IAM, encryption and built-in cloud controls.
   href: https://cloud.google.com/security
   tag: Course
   group: courses
   roadmaps:
-  - cloud
-- name: Google Cloud Skills Boost — security path
-  desc: A security learning path with hands-on Google Cloud labs.
-  href: https://www.cloudskillsboost.google/paths/5
+  - cloud-security
+  - cloud-security
+- name: Microsoft AZ-500 path
+  desc: Identity, platform protection and security operations in Azure.
+  href: https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/
   tag: Course
   group: courses
   roadmaps:
-  - cloud
-- name: Learn Prompting
-  desc: Prompt engineering fundamentals plus a dedicated AI security track.
-  href: https://learnprompting.org/
+  - cloud-security
+- name: AWS Cloud Red Team Specialist
+  desc: A paid AWS red team course from CyberWarfare Labs.
+  href: https://cyberwarfare.live/product/aws-cloud-red-team-specialist-carts/
   tag: Course
   group: courses
   roadmaps:
-  - ai
-- name: AI for Everyone
-  desc: A non-technical grounding in what AI can and cannot do.
-  href: https://www.deeplearning.ai/courses/ai-for-everyone/
+  - cloud-security
+- name: CryptoHack — modular arithmetic
+  desc: GCD, modular inverses and the number theory every cipher rests on.
+  href: https://cryptohack.org/courses/modular/course_details/
   tag: Course
   group: courses
   roadmaps:
-  - ai
-- name: TryHackMe — Pre Security
-  desc: 'The beginner path: how the web works, Linux and Windows basics, and your first traffic analysis.'
-  href: https://tryhackme.com/path/outline/presecurity
+  - cryptography
+- name: CryptoHack — symmetric
+  desc: AES internals, modes of operation and nonce reuse failures.
+  href: https://cryptohack.org/courses/symmetric/course_details/
   tag: Course
   group: courses
   roadmaps:
-  - foundations
-- name: TryHackMe — SOC Level 1
-  desc: 'A guided analyst path: SIEM, network and endpoint investigation, and phishing analysis.'
-  href: https://tryhackme.com/path/outline/soclevel1
+  - cryptography
+- name: CryptoHack — public key
+  desc: RSA and Diffie-Hellman, then the implementation mistakes that break them.
+  href: https://cryptohack.org/courses/public-key/course_details/
   tag: Course
   group: courses
   roadmaps:
-  - blue
-- name: TryHackMe — Red Teaming
-  desc: A guided offensive path covering recon, exploitation and the start of Active Directory.
-  href: https://tryhackme.com/path/outline/redteaming
+  - cryptography
+  - cryptography
+- name: CryptoHack — elliptic curves
+  desc: Curve arithmetic and the attacks that appear when parameters are weak.
+  href: https://cryptohack.org/courses/elliptic/course_details/
   tag: Course
   group: courses
   roadmaps:
-  - redteam
-- name: TryHackMe — Network Security
-  desc: Protocols, network attacks and defensive monitoring, taught in guided rooms.
-  href: https://tryhackme.com/path/outline/networksecurity
+  - cryptography
+- name: CryptoHack courses
+  desc: 'The full course list: modular, symmetric, public key, elliptic and more.'
+  href: https://cryptohack.org/courses/
   tag: Course
   group: courses
   roadmaps:
-  - netsec
-- name: TryHackMe — Introduction to Cyber Defense
-  desc: 'Defensive fundamentals: SOC roles, frameworks and incident response basics.'
-  href: https://tryhackme.com/path/outline/introtoCyberDefense
+  - cryptography
+- name: Open Security Training
+  desc: Free university-grade courses on x86, exploitation, reverse engineering and forensics.
+  href: https://opensecuritytraining.info/
   tag: Course
   group: courses
   roadmaps:
-  - blue
+  - desktop-app-pentesting
+- name: Learn C++
+  desc: A free, thorough C++ course that starts from zero.
+  href: https://learncpp.com/
+  tag: Course
+  group: courses
+  roadmaps:
+  - desktop-app-pentesting
+  - reverse-engineering
+- name: Dbg1011 — introduction to WinDbg
+  desc: Learning WinDbg properly, which most people skip and then regret.
+  href: https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+Dbg1011_WinDbg1+2024_v1/about
+  tag: Course
+  group: courses
+  roadmaps:
+  - desktop-app-pentesting
+  - reverse-engineering
+  - reverse-engineering
+  - reverse-engineering
+- name: Dbg1101 — introduction to IDA Pro
+  desc: The commercial disassembler, taught from the ground up.
+  href: https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+Dbg1101_IntroIDA+2024_v1/about
+  tag: Course
+  group: courses
+  roadmaps:
+  - desktop-app-pentesting
+  - reverse-engineering
+- name: Dbg1102 — introduction to Ghidra
+  desc: The free disassembler, including its decompiler.
+  href: https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+Dbg1102_IntroGhidra+2024_v2/about
+  tag: Course
+  group: courses
+  roadmaps:
+  - desktop-app-pentesting
+  - reverse-engineering
+- name: Dbg1012 — introduction to GDB
+  desc: The debugger you will use on every Linux target.
+  href: https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+Dbg1012_IntroGDB+2024_v1/about
+  tag: Course
+  group: courses
+  roadmaps:
+  - desktop-app-pentesting
+  - reverse-engineering
+- name: Dbg1103 — introduction to Binary Ninja
+  desc: The third major disassembler, and why people pay for it.
+  href: https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+Dbg1103_Intro_Binja+2025_v1/about
+  tag: Course
+  group: courses
+  roadmaps:
+  - desktop-app-pentesting
+  - reverse-engineering
+- name: Stanford CS193p
+  desc: Stanford's iOS development course, free, with full lecture videos.
+  href: https://cs193p.sites.stanford.edu/
+  tag: Course
+  group: courses
+  roadmaps:
+  - ios-pentesting
+- name: Hacking with Swift — quick start
+  desc: A fast, practical route into Swift for people who already code.
+  href: https://www.hackingwithswift.com/quick-start
+  tag: Course
+  group: courses
+  roadmaps:
+  - ios-pentesting
+- name: Reverse code engineering (Mahara-Tech)
+  desc: An Arabic-language reverse engineering course from Egypt's Mahara-Tech.
+  href: https://maharatech.gov.eg/course/view.php?id=1423
+  tag: Course
+  group: courses
+  roadmaps:
+  - reverse-engineering
 - name: OverTheWire — Bandit
   desc: 'The Linux wargame: 34 levels of shell, files, permissions and SSH.'
   href: https://overthewire.org/wargames/bandit/
   tag: Lab
   group: labs
   roadmaps:
-  - foundations
-  - foundations
+  - essentials
 - name: OverTheWire — Natas
   desc: 'The web wargame: server-side flaws, escalating level by level.'
   href: https://overthewire.org/wargames/natas/
   tag: Lab
   group: labs
   roadmaps:
-  - foundations
+  - essentials
 - name: picoCTF
   desc: Carnegie Mellon's beginner CTF with year-round practice challenges.
   href: https://picoctf.org/
   tag: Lab
   group: labs
   roadmaps:
-  - foundations
-- name: PortSwigger — all labs
-  desc: Every academy lab in one list, filterable by topic and difficulty.
-  href: https://portswigger.net/web-security/all-labs
-  tag: Lab
-  group: labs
-  roadmaps:
-  - web
+  - essentials
 - name: OWASP Juice Shop
   desc: A deliberately insecure modern web app for practising real flaws.
   href: https://owasp.org/www-project-juice-shop/
   tag: Lab
   group: labs
   roadmaps:
-  - web
+  - web-security
 - name: DVWA
   desc: 'Damn Vulnerable Web Application: classic PHP targets for SQLi, XSS and upload bugs.'
   href: https://github.com/digininja/DVWA
   tag: Lab
   group: labs
   roadmaps:
-  - web
-- name: Hacker101
-  desc: HackerOne's free lessons and CTF for people starting in bug bounty.
-  href: https://www.hacker101.com/
+  - web-security
+- name: PortSwigger — all labs
+  desc: Every academy lab in one list, filterable by topic and difficulty.
+  href: https://portswigger.net/web-security/all-labs
   tag: Lab
   group: labs
   roadmaps:
-  - web
-- name: PentesterLab
-  desc: Progressive web pentesting exercises with badges, from basics to code review.
-  href: https://pentesterlab.com/
+  - web-security
+  - web-security
+  - web-security
+- name: Hack The Box — challenges
+  desc: Standalone challenges by category, separate from the machines.
+  href: https://app.hackthebox.com/challenges
   tag: Lab
   group: labs
   roadmaps:
-  - web
-- name: GNS3
-  desc: Build virtual networks and run real device images in a lab.
-  href: https://www.gns3.com/
+  - web-security
+- name: Root-Me challenges
+  desc: 'The English challenge index: web, cracking, crypto, network and more.'
+  href: https://www.root-me.org/en/Challenges/
   tag: Lab
   group: labs
   roadmaps:
-  - netsec
-- name: GOAD — Game of Active Directory
-  desc: A ready-made vulnerable Active Directory lab with several forests.
-  href: https://github.com/Orange-Cyberdefense/GOAD
+  - web-security
+- name: TryHackMe
+  desc: Guided, browser-based rooms from absolute beginner upward.
+  href: https://tryhackme.com/
   tag: Lab
   group: labs
   roadmaps:
-  - redteam
-  - redteam
-- name: LetsDefend
-  desc: A SOC simulator with real alert triage and investigation practice.
-  href: https://letsdefend.io/
+  - web-security
+  - network-pentesting
+- name: Intigriti monthly challenges
+  desc: Monthly XSS and web challenges with public writeups.
+  href: https://bugology.intigriti.io/intigriti-monthly-challenges/
   tag: Lab
   group: labs
   roadmaps:
-  - blue
-  - blue
-- name: Blue Team Labs Online
-  desc: Defensive challenges scored like a real analyst queue.
-  href: https://blueteamlabs.online/
+  - web-security
+- name: YesWeHack
+  desc: Bug bounty platform with public programmes and a learning track.
+  href: https://www.yeswehack.com/
   tag: Lab
   group: labs
   roadmaps:
-  - blue
-- name: CyberDefenders
-  desc: DFIR and threat-hunting challenges built on real artefacts.
-  href: https://cyberdefenders.org/
+  - web-security
+- name: VulnHub
+  desc: Downloadable vulnerable VMs to run locally.
+  href: https://www.vulnhub.com/
   tag: Lab
   group: labs
   roadmaps:
-  - blue
-- name: flAWS
-  desc: Six AWS misconfiguration challenges you solve from the CLI.
-  href: https://flaws.cloud/
+  - network-pentesting
+- name: Hack The Box
+  desc: Machines, challenges and academy content, aimed past the beginner stage.
+  href: https://www.hackthebox.com/
   tag: Lab
   group: labs
   roadmaps:
-  - cloud
-- name: CloudGoat
-  desc: Deployable vulnerable AWS scenarios for attack practice.
-  href: https://github.com/RhinoSecurityLabs/cloudgoat
+  - network-pentesting
+- name: OffSec Proving Grounds
+  desc: OffSec's practice range, closest in style to their certification exams.
+  href: https://www.offsec.com/labs/
   tag: Lab
   group: labs
   roadmaps:
-  - cloud
-- name: Kubernetes Goat
-  desc: An intentionally vulnerable cluster with guided attack scenarios.
-  href: https://github.com/madhuakula/kubernetes-goat
-  tag: Lab
-  group: labs
-  roadmaps:
-  - cloud
-- name: AzureGoat
-  desc: Vulnerable Azure infrastructure for real attack practice.
-  href: https://github.com/ine-labs/AzureGoat
-  tag: Lab
-  group: labs
-  roadmaps:
-  - cloud
-- name: GCPGoat
-  desc: An intentionally vulnerable GCP setup for cloud pentesting.
-  href: https://github.com/ine-labs/GCPGoat
-  tag: Lab
-  group: labs
-  roadmaps:
-  - cloud
-- name: Lakera Gandalf
-  desc: A prompt-injection game with seven escalating levels.
-  href: https://gandalf.lakera.ai/
-  tag: Lab
-  group: labs
-  roadmaps:
-  - ai
-- name: HackAPrompt
-  desc: The prompt-hacking competition, with public submissions to learn from.
-  href: https://www.hackaprompt.com/
-  tag: Lab
-  group: labs
-  roadmaps:
-  - ai
-- name: AI Goat
-  desc: A deliberately vulnerable LLM application with guided challenges.
-  href: https://github.com/dhammon/ai-goat
-  tag: Lab
-  group: labs
-  roadmaps:
-  - ai
-- name: Damn Vulnerable LLM Agent
-  desc: An agent with real tools, built to be attacked in a sandbox.
-  href: https://github.com/ReversecLabs/damn-vulnerable-llm-agent
-  tag: Lab
-  group: labs
-  roadmaps:
-  - ai
+  - network-pentesting
 - name: TryHackMe — Active Directory Basics
   desc: A guided room on domains, users, groups, GPOs and how Windows authentication works.
   href: https://tryhackme.com/room/winadbasics
   tag: Lab
   group: labs
   roadmaps:
-  - redteam
-- name: Regex101
-  desc: Interactive regex tester with a per-token explanation for every flavour.
-  href: https://regex101.com/
-  tag: Tool
-  group: tools
+  - active-directory
+- name: GOAD — Game of Active Directory
+  desc: A ready-made vulnerable Active Directory lab with several forests.
+  href: https://github.com/Orange-Cyberdefense/GOAD
+  tag: Lab
+  group: labs
   roadmaps:
-  - foundations
-- name: Wireshark
-  desc: 'The packet analyser: capture, filter and dissect traffic on any interface.'
-  href: https://www.wireshark.org/
-  tag: Tool
-  group: tools
+  - active-directory
+- name: LetsDefend
+  desc: A SOC simulator with real alert triage and investigation practice.
+  href: https://letsdefend.io/
+  tag: Lab
+  group: labs
   roadmaps:
-  - netsec
-- name: PayloadsAllTheThings
-  desc: Payload and bypass collection for common web and infrastructure flaws.
-  href: https://github.com/swisskyrepo/PayloadsAllTheThings
-  tag: Tool
-  group: tools
+  - incident-response
+  - incident-response
+  - incident-response
+- name: Blue Team Labs Online
+  desc: Defensive challenges scored like a real analyst queue.
+  href: https://blueteamlabs.online/
+  tag: Lab
+  group: labs
   roadmaps:
-  - web
+  - incident-response
+  - incident-response
+  - incident-response
+  - incident-response
+- name: CyberDefenders
+  desc: DFIR and threat-hunting challenges built on real artefacts.
+  href: https://cyberdefenders.org/
+  tag: Lab
+  group: labs
+  roadmaps:
+  - incident-response
+  - incident-response
+- name: XINTRA
+  desc: Free DFIR and blue team labs with realistic scenarios.
+  href: https://www.xintra.org/
+  tag: Lab
+  group: labs
+  roadmaps:
+  - incident-response
+- name: CyberDefenders — blue team CTFs
+  desc: DFIR and threat hunting challenges built on real artefacts.
+  href: https://cyberdefenders.org/blueteam-ctf-challenges/
+  tag: Lab
+  group: labs
+  roadmaps:
+  - incident-response
+- name: AndroGoat
+  desc: An Android app built with known vulnerabilities to find.
+  href: https://github.com/satishpatnayak/AndroGoat
+  tag: Lab
+  group: labs
+  roadmaps:
+  - android-security
+- name: InsecureShop
+  desc: An intentionally insecure Android shopping app for practice.
+  href: https://github.com/hax0rgb/InsecureShop
+  tag: Lab
+  group: labs
+  roadmaps:
+  - android-security
+  - android-security
+- name: Allsafe
+  desc: A small Android app with a long list of planted vulnerabilities.
+  href: https://github.com/t0thkr1s/allsafe-android
+  tag: Lab
+  group: labs
+  roadmaps:
+  - android-security
+  - android-security
+- name: Mobile Hacking Lab
+  desc: Free and paid mobile security labs with guided challenges.
+  href: https://www.mobilehackinglab.com/
+  tag: Lab
+  group: labs
+  roadmaps:
+  - android-security
+  - android-security
+  - ios-pentesting
+- name: 8ksec — Android exploitation challenges
+  desc: Structured Android exploitation challenge set with a course wrapper.
+  href: https://academy.8ksec.io/course/android-application-exploitation-challenges
+  tag: Lab
+  group: labs
+  roadmaps:
+  - android-security
+- name: InjuredAndroid
+  desc: A deliberately vulnerable Android app with fifteen staged flags.
+  href: https://github.com/B3nac/InjuredAndroid
+  tag: Lab
+  group: labs
+  roadmaps:
+  - android-security
+- name: DIVA
+  desc: 'Damn Insecure and Vulnerable App: classic Android practice target.'
+  href: https://github.com/payatu/diva-android
+  tag: Lab
+  group: labs
+  roadmaps:
+  - android-security
+- name: CloudGoat
+  desc: Deployable vulnerable AWS scenarios for attack practice.
+  href: https://github.com/RhinoSecurityLabs/cloudgoat
+  tag: Lab
+  group: labs
+  roadmaps:
+  - cloud-security
+  - cloud-security
+- name: flAWS
+  desc: Six AWS misconfiguration challenges you solve from the command line.
+  href: http://flaws.cloud/
+  tag: Lab
+  group: labs
+  roadmaps:
+  - cloud-security
+- name: flaws2.cloud
+  desc: A second set of AWS attack and defence challenges, from attacker to defender.
+  href: http://flaws2.cloud/
+  tag: Lab
+  group: labs
+  roadmaps:
+  - cloud-security
+- name: CFNGoat
+  desc: Vulnerable AWS infrastructure defined in CloudFormation.
+  href: https://github.com/bridgecrewio/cfngoat
+  tag: Lab
+  group: labs
+  roadmaps:
+  - cloud-security
+- name: CDKGoat
+  desc: Vulnerable AWS infrastructure defined in CDK, for practice.
+  href: https://github.com/bridgecrewio/cdkgoat
+  tag: Lab
+  group: labs
+  roadmaps:
+  - cloud-security
+- name: Serverless Goat
+  desc: A deliberately vulnerable serverless application to attack.
+  href: https://github.com/OWASP/Serverless-Goat
+  tag: Lab
+  group: labs
+  roadmaps:
+  - cloud-security
+- name: AzureGoat
+  desc: Vulnerable Azure infrastructure for real attack practice.
+  href: https://github.com/ine-labs/AzureGoat
+  tag: Lab
+  group: labs
+  roadmaps:
+  - cloud-security
+  - cloud-security
+- name: GCPGoat
+  desc: An intentionally vulnerable GCP setup for cloud pentesting.
+  href: https://github.com/ine-labs/GCPGoat
+  tag: Lab
+  group: labs
+  roadmaps:
+  - cloud-security
+  - cloud-security
+- name: AlpacaHack
+  desc: Japanese CTF platform with a solid cryptography challenge set.
+  href: https://alpacahack.com/challenges
+  tag: Lab
+  group: labs
+  roadmaps:
+  - cryptography
+- name: DVTA
+  desc: 'Damn Vulnerable Thick Application: a desktop app built to be attacked.'
+  href: https://github.com/srini0x00/dvta
+  tag: Lab
+  group: labs
+  roadmaps:
+  - desktop-app-pentesting
+  - desktop-app-pentesting
+- name: OSINT Dojo
+  desc: Guided OSINT exercises with a clear difficulty ladder.
+  href: http://osintdojo.com/
+  tag: Lab
+  group: labs
+  roadmaps:
+  - osint
+- name: crackmes.one
+  desc: Community reverse engineering challenges ranked by difficulty.
+  href: https://crackmes.one/
+  tag: Lab
+  group: labs
+  roadmaps:
+  - reverse-engineering
+- name: Root-Me
+  desc: A large French challenge platform spanning web, network, crypto and reversing.
+  href: https://root-me.org/
+  tag: Lab
+  group: labs
+  roadmaps:
+  - reverse-engineering
+- name: Flare-On
+  desc: FireEye's yearly reverse engineering CTF, with public writeups afterwards.
+  href: https://flare-on.com/
+  tag: Lab
+  group: labs
+  roadmaps:
+  - reverse-engineering
+- name: CTFtime
+  desc: The CTF calendar and archive; where the next weekend's competition is.
+  href: https://ctftime.org/
+  tag: Lab
+  group: labs
+  roadmaps:
+  - reverse-engineering
 - name: Burp Suite Community
   desc: Free intercepting proxy and repeater for manual web testing.
   href: https://portswigger.net/burp/communitydownload
   tag: Tool
   group: tools
   roadmaps:
-  - web
-- name: OWASP ZAP
-  desc: Open-source proxy and automated scanner, scriptable end to end.
-  href: https://www.zaproxy.org/
+  - web-security
+- name: PayloadsAllTheThings
+  desc: Payload and bypass collection for common web and infrastructure flaws.
+  href: https://github.com/swisskyrepo/PayloadsAllTheThings
   tag: Tool
   group: tools
   roadmaps:
-  - web
-- name: Caido
-  desc: A modern, fast intercepting proxy built for heavy manual testing.
-  href: https://caido.io/
-  tag: Tool
-  group: tools
-  roadmaps:
-  - web
-- name: ffuf
-  desc: Fast web fuzzer for directories, parameters, vhosts and value discovery.
-  href: https://github.com/ffuf/ffuf
-  tag: Tool
-  group: tools
-  roadmaps:
-  - web
-- name: Nuclei
-  desc: Template-driven scanner for known CVEs, misconfigurations and exposures.
-  href: https://github.com/projectdiscovery/nuclei
-  tag: Tool
-  group: tools
-  roadmaps:
-  - web
-- name: sqlmap
-  desc: Automatic SQL injection detection and exploitation, for lab use.
-  href: https://github.com/sqlmapproject/sqlmap
-  tag: Tool
-  group: tools
-  roadmaps:
-  - web
+  - web-security
+  - web-security
+  - network-pentesting
 - name: Nmap
   desc: Port scanning and service detection, the base of every network test.
   href: https://nmap.org/
   tag: Tool
   group: tools
   roadmaps:
-  - netsec
-- name: Zeek
-  desc: A network security monitor that turns traffic into structured, queryable logs.
-  href: https://zeek.org/
-  tag: Tool
-  group: tools
-  roadmaps:
-  - netsec
-- name: GTFOBins
-  desc: How to abuse standard Unix binaries for privilege escalation.
-  href: https://gtfobins.github.io/
-  tag: Tool
-  group: tools
-  roadmaps:
-  - netsec
-- name: LOLBAS
-  desc: Living-off-the-land Windows binaries that attackers and red teams reuse.
-  href: https://lolbas-project.github.io/
-  tag: Tool
-  group: tools
-  roadmaps:
-  - netsec
-- name: BloodHound
-  desc: Graph analysis of AD relationships to find and prove attack paths.
-  href: https://github.com/SpecterOps/BloodHound
-  tag: Tool
-  group: tools
-  roadmaps:
-  - redteam
-- name: PowerSploit / PowerView
-  desc: PowerShell enumeration of AD objects, ACLs and trusts.
-  href: https://github.com/PowerShellMafia/PowerSploit
-  tag: Tool
-  group: tools
-  roadmaps:
-  - redteam
+  - network-pentesting
 - name: NetExec
   desc: Swiss-army tool for SMB, WinRM and LDAP enumeration and lateral movement.
   href: https://github.com/Pennyw0rth/NetExec
   tag: Tool
   group: tools
   roadmaps:
-  - netsec
-  - redteam
-- name: Impacket
-  desc: Python implementations of Windows protocols for authenticated attacks.
-  href: https://github.com/fortra/impacket
+  - network-pentesting
+  - active-directory
+  - active-directory
+- name: ffuf
+  desc: Fast web fuzzer for directories, parameters, vhosts and value discovery.
+  href: https://github.com/ffuf/ffuf
   tag: Tool
   group: tools
   roadmaps:
-  - redteam
-- name: Mimikatz
-  desc: Credential extraction and Kerberos manipulation, for lab use.
-  href: https://github.com/gentilkiwi/mimikatz
+  - network-pentesting
+- name: RevShells
+  desc: Generates reverse shell one-liners for every language and shell.
+  href: https://revshells.com/
   tag: Tool
   group: tools
   roadmaps:
-  - redteam
+  - network-pentesting
+- name: GTFOBins
+  desc: How to abuse standard Unix binaries for privilege escalation.
+  href: https://gtfobins.github.io/
+  tag: Tool
+  group: tools
+  roadmaps:
+  - network-pentesting
+  - network-pentesting
+- name: LOLBAS
+  desc: Living-off-the-land Windows binaries that attackers and red teams reuse.
+  href: https://lolbas-project.github.io/
+  tag: Tool
+  group: tools
+  roadmaps:
+  - network-pentesting
+  - network-pentesting
+- name: BloodHound (legacy repo)
+  desc: The original BloodHound repository referenced by most AD material.
+  href: https://github.com/BloodHoundAD/BloodHound
+  tag: Tool
+  group: tools
+  roadmaps:
+  - active-directory
+  - active-directory
+  - active-directory
+  - active-directory
+- name: PowerView
+  desc: PowerShell enumeration of Active Directory objects, ACLs and trusts.
+  href: https://github.com/PowerShellMafia/PowerSploit/tree/master/Recon
+  tag: Tool
+  group: tools
+  roadmaps:
+  - active-directory
+  - active-directory
+  - active-directory
 - name: Rubeus
   desc: Kerberos abuse from ticket requests through roasting.
   href: https://github.com/GhostPack/Rubeus
   tag: Tool
   group: tools
   roadmaps:
-  - redteam
-- name: Certipy
-  desc: Enumerate and abuse AD Certificate Services, ESC1 through ESC8.
-  href: https://github.com/ly4k/Certipy
+  - active-directory
+  - active-directory
+- name: Impacket
+  desc: Python implementations of Windows protocols for authenticated attacks.
+  href: https://github.com/fortra/impacket
   tag: Tool
   group: tools
   roadmaps:
-  - redteam
+  - active-directory
+  - active-directory
+  - active-directory
+  - active-directory
 - name: Responder
   desc: Poison LLMNR and NBT-NS to capture NetNTLM hashes in a lab.
   href: https://github.com/lgandx/Responder
   tag: Tool
   group: tools
   roadmaps:
-  - netsec
-- name: WADComs
-  desc: A cheat sheet of AD tools mapped to the technique you need right now.
-  href: https://wadcoms.github.io/
+  - active-directory
+- name: Certipy
+  desc: Enumerate and abuse AD Certificate Services, ESC1 through ESC8.
+  href: https://github.com/ly4k/Certipy
   tag: Tool
   group: tools
   roadmaps:
-  - redteam
-- name: Sigma
-  desc: Vendor-neutral detection rules you can convert to any SIEM.
-  href: https://github.com/SigmaHQ/sigma
+  - active-directory
+  - active-directory
+  - active-directory
+- name: Mimikatz
+  desc: Credential extraction and Kerberos manipulation, for lab use.
+  href: https://github.com/gentilkiwi/mimikatz
   tag: Tool
   group: tools
   roadmaps:
-  - blue
-- name: Atomic Red Team
-  desc: Small tests that emulate ATT&CK techniques so you can validate detections.
-  href: https://github.com/redcanaryco/atomic-red-team
+  - active-directory
+  - active-directory
+- name: Sysmon
+  desc: 'Microsoft''s system monitor: the process, file and network events analysts rely on.'
+  href: https://github.com/Sysinternals/SysmonForLinux
   tag: Tool
   group: tools
   roadmaps:
-  - blue
-- name: Volatility 3
-  desc: Memory forensics for processes, injections and artefacts.
-  href: https://github.com/volatilityfoundation/volatility3
-  tag: Tool
-  group: tools
-  roadmaps:
-  - blue
+  - incident-response
 - name: Eric Zimmerman's tools
   desc: The Windows forensic suite analysts reach for daily.
   href: https://ericzimmerman.github.io/
   tag: Tool
   group: tools
   roadmaps:
-  - blue
-- name: Chainsaw
-  desc: Fast, Sigma-powered hunting through Windows event logs.
-  href: https://github.com/WithSecureLabs/chainsaw
+  - incident-response
+  - incident-response
+  - incident-response
+  - incident-response
+  - incident-response
+  - reverse-engineering
+- name: Hayabusa
+  desc: Fast Windows event log analysis driven by Sigma rules.
+  href: https://github.com/Yamato-Security/hayabusa
   tag: Tool
   group: tools
   roadmaps:
-  - blue
+  - incident-response
+  - incident-response
+  - incident-response
+- name: Elastic Security
+  desc: The free tier SIEM and endpoint agent most home labs start with.
+  href: https://www.elastic.co/security
+  tag: Tool
+  group: tools
+  roadmaps:
+  - incident-response
 - name: Autopsy
   desc: Open-source disk forensics with timeline and keyword analysis.
   href: https://www.autopsy.com/
   tag: Tool
   group: tools
   roadmaps:
-  - blue
+  - incident-response
+  - incident-response
 - name: The Sleuth Kit
   desc: The library and CLI behind most disk forensics work.
   href: https://www.sleuthkit.org/
   tag: Tool
   group: tools
   roadmaps:
-  - blue
-- name: Prowler
-  desc: Multi-cloud security assessment with hundreds of checks.
-  href: https://github.com/prowler-cloud/prowler
+  - incident-response
+  - incident-response
+- name: Volatility 3
+  desc: Memory forensics for processes, injections and artefacts.
+  href: https://github.com/volatilityfoundation/volatility3
   tag: Tool
   group: tools
   roadmaps:
-  - cloud
-- name: ScoutSuite
-  desc: Multi-cloud configuration auditing and reporting.
-  href: https://github.com/nccgroup/ScoutSuite
+  - incident-response
+  - incident-response
+  - incident-response
+- name: Chainsaw
+  desc: Fast, Sigma-powered hunting through Windows event logs.
+  href: https://github.com/WithSecureLabs/chainsaw
   tag: Tool
   group: tools
   roadmaps:
-  - cloud
+  - incident-response
+  - incident-response
+  - incident-response
+- name: Splunk Free
+  desc: The free Splunk tier, enough to learn the query language properly.
+  href: https://www.splunk.com/en_us/download.html
+  tag: Tool
+  group: tools
+  roadmaps:
+  - incident-response
+- name: MemProcFS
+  desc: Memory analysis through a mounted file system view of a dump.
+  href: https://github.com/ufrisk/MemProcFS
+  tag: Tool
+  group: tools
+  roadmaps:
+  - incident-response
+- name: Frida CodeShare
+  desc: Community Frida scripts you can adapt instead of writing from zero.
+  href: https://codeshare.frida.re/
+  tag: Tool
+  group: tools
+  roadmaps:
+  - android-security
+  - ios-pentesting
 - name: Pacu
   desc: An AWS exploitation framework for authorised testing.
   href: https://github.com/RhinoSecurityLabs/pacu
   tag: Tool
   group: tools
   roadmaps:
-  - cloud
-- name: Trivy
-  desc: Scan images, filesystems and IaC for vulnerabilities and misconfiguration.
-  href: https://github.com/aquasecurity/trivy
+  - cloud-security
+- name: TrustKit
+  desc: Certificate pinning library, useful to understand what you then have to bypass.
+  href: https://github.com/datatheorem/TrustKit
   tag: Tool
   group: tools
   roadmaps:
-  - cloud
-- name: kube-bench
-  desc: Checks a cluster against the CIS Kubernetes benchmark.
-  href: https://github.com/aquasecurity/kube-bench
+  - ios-pentesting
+- name: Carrot2
+  desc: Clusters search results by topic, which is useful when a query is too broad.
+  href: https://search.carrot2.org/
   tag: Tool
   group: tools
   roadmaps:
-  - cloud
-- name: garak
-  desc: NVIDIA's LLM vulnerability scanner with hundreds of probes.
-  href: https://github.com/NVIDIA/garak
+  - osint
+- name: GrayHatWarfare
+  desc: Search engine for open storage buckets.
+  href: https://buckets.grayhatwarfare.com/
   tag: Tool
   group: tools
   roadmaps:
-  - ai
-- name: PyRIT
-  desc: Microsoft's risk-identification toolkit for automated AI red teaming.
-  href: https://github.com/Azure/PyRIT
+  - osint
+  - osint
+- name: Netlas
+  desc: Internet-wide scan search engine for hosts, ports and certificates.
+  href: https://netlas.io/
   tag: Tool
   group: tools
   roadmaps:
-  - ai
-- name: promptfoo
-  desc: Test prompts and models, including injection and jailbreak suites.
-  href: https://github.com/promptfoo/promptfoo
+  - osint
+  - osint
+- name: FOFA
+  desc: Internet asset search engine with strong coverage outside the US.
+  href: https://en.fofa.info/
   tag: Tool
   group: tools
   roadmaps:
-  - ai
-- name: LLM Guard
-  desc: Input and output scanners for prompt injection, PII and toxicity.
-  href: https://github.com/protectai/llm-guard
+  - osint
+  - osint
+- name: WiGLE
+  desc: A worldwide map of wireless networks, useful for geolocation.
+  href: https://wigle.net/
   tag: Tool
   group: tools
   roadmaps:
-  - ai
-- name: NeMo Guardrails
-  desc: Programmable rails for conversational and agentic applications.
-  href: https://github.com/NVIDIA/NeMo-Guardrails
+  - osint
+  - osint
+- name: Instant Username Search
+  desc: Checks a username across many platforms in the browser.
+  href: https://instantusername.com/
   tag: Tool
   group: tools
   roadmaps:
-  - ai
-- name: Adversarial Robustness Toolbox
-  desc: Attacks and defences for machine-learning models.
-  href: https://github.com/Trusted-AI/adversarial-robustness-toolbox
+  - osint
+- name: Sherlock
+  desc: Hunts a username across hundreds of sites from the command line.
+  href: https://github.com/sherlock-project/sherlock
   tag: Tool
   group: tools
   roadmaps:
-  - ai
+  - osint
+- name: WhatsMyName
+  desc: Username enumeration across a maintained list of sites.
+  href: https://whatsmynameapp.net/
+  tag: Tool
+  group: tools
+  roadmaps:
+  - osint
+- name: Maigret
+  desc: Collects a dossier on a username across thousands of sites.
+  href: https://github.com/krishpranav/maigret
+  tag: Tool
+  group: tools
+  roadmaps:
+  - osint
+- name: Snoop
+  desc: Username and profile enumeration across many platforms at once.
+  href: https://github.com/AnkhCorp/Snoop
+  tag: Tool
+  group: tools
+  roadmaps:
+  - osint
+- name: Intelligence X
+  desc: Search engine over leaks, pastes and historical data.
+  href: https://intelx.io/
+  tag: Tool
+  group: tools
+  roadmaps:
+  - osint
+- name: Epieos
+  desc: Email and phone lookup that surfaces linked accounts and profiles.
+  href: https://epieos.com/
+  tag: Tool
+  group: tools
+  roadmaps:
+  - osint
+  - osint
+- name: Have I Been Pwned
+  desc: Check whether an address appears in a known breach.
+  href: https://haveibeenpwned.com/
+  tag: Tool
+  group: tools
+  roadmaps:
+  - osint
+- name: DeHashed
+  desc: Breach and credential search engine, for authorised investigations.
+  href: https://dehashed.com/
+  tag: Tool
+  group: tools
+  roadmaps:
+  - osint
+- name: Leak-Lookup
+  desc: Search engine across breach datasets by field.
+  href: https://leak-lookup.com/
+  tag: Tool
+  group: tools
+  roadmaps:
+  - osint
+- name: Etherscan
+  desc: Ethereum block explorer for following transactions and wallet activity.
+  href: https://etherscan.io/
+  tag: Tool
+  group: tools
+  roadmaps:
+  - osint
+- name: Blockchain.com explorer
+  desc: Bitcoin and multi-chain block explorer.
+  href: https://www.blockchain.com/explorer
+  tag: Tool
+  group: tools
+  roadmaps:
+  - osint
+- name: RansomLook
+  desc: Tracks ransomware leak sites and victim listings.
+  href: https://www.ransomlook.io/
+  tag: Tool
+  group: tools
+  roadmaps:
+  - osint
+- name: Ransomware.live
+  desc: Live dashboard of ransomware groups and claimed victims.
+  href: https://www.ransomware.live/
+  tag: Tool
+  group: tools
+  roadmaps:
+  - osint
 - name: 'Computer Networking: A Top-Down Approach'
   desc: Kurose and Ross's standard text on how the internet actually works, layer by layer.
   href: https://gaia.cs.umass.edu/kurose_ross/index.php
   tag: Book
   group: books
   roadmaps:
-  - foundations
+  - essentials
 - name: The Linux Command Line
   desc: 'William Shotts''s book, free in full: the shell, files, permissions and scripting.'
   href: https://linuxcommand.org/tlcl.php
   tag: Book
   group: books
   roadmaps:
-  - foundations
+  - essentials
 - name: Pro Git
   desc: 'The official Git book, free: commits, branching, remotes and recovery.'
   href: https://git-scm.com/book/en/v2
   tag: Book
   group: books
   roadmaps:
-  - foundations
+  - essentials
 - name: Crypto 101
   desc: A free, practical introduction to cryptography written for developers.
   href: https://www.crypto101.io/
   tag: Book
   group: books
   roadmaps:
-  - foundations
-- name: The Web Application Hacker's Handbook
-  desc: The classic deep text on how web applications fail and how to attack them.
-  href: https://www.wiley.com/en-us/The+Web+Application+Hacker%27s+Handbook%3A+Finding+and+Exploiting+Security+Flaws%2C+2nd+Edition-p-9781118026472
-  tag: Book
-  group: books
-  roadmaps:
-  - web
-- name: Bug Bounty Bootcamp
-  desc: A practical path from recon to a valid, well-written report.
-  href: https://nostarch.com/bug-bounty-bootcamp
-  tag: Book
-  group: books
-  roadmaps:
-  - web
-- name: Real-World Bug Hunting
-  desc: Case studies of real web vulnerabilities and what they paid.
-  href: https://nostarch.com/bughunting
-  tag: Book
-  group: books
-  roadmaps:
-  - web
+  - essentials
+  - cryptography
+  - cryptography
+  - cryptography
 - name: Nmap Network Scanning
   desc: 'The official Nmap book, free online: every flag and scanning technique.'
   href: https://nmap.org/book/
   tag: Book
   group: books
   roadmaps:
-  - netsec
-- name: Practical Packet Analysis
-  desc: Read captures properly and diagnose real network problems with Wireshark.
-  href: https://nostarch.com/packet2.htm
-  tag: Book
-  group: books
-  roadmaps:
-  - netsec
+  - network-pentesting
 - name: Red Team Development and Operations
   desc: How to build, scope and run a red team engagement.
   href: https://redteam.guide/
   tag: Book
   group: books
   roadmaps:
-  - redteam
-  - redteam
-- name: Practical Malware Analysis
-  desc: Static and dynamic analysis of real samples, with labs.
-  href: https://nostarch.com/malware.htm
-  tag: Book
-  group: books
-  roadmaps:
-  - blue
+  - network-pentesting
+  - active-directory
 - name: The Art of Memory Forensics
   desc: The reference for Windows and Linux memory analysis.
   href: https://www.wiley.com/en-us/The+Art+of+Memory+Forensics-p-9781118825099
   tag: Book
   group: books
   roadmaps:
-  - blue
+  - incident-response
+  - incident-response
+- name: An Introduction to Mathematical Cryptography
+  desc: The textbook behind most university crypto courses, free as a PDF here.
+  href: https://github.com/amilajack/reading/blob/master/Cryptography/An%20Introduction%20to%20Mathematical%20Cryptography.pdf
+  tag: Book
+  group: books
+  roadmaps:
+  - cryptography
+- name: iOS Internals
+  desc: Jonathan Levin's book on how iOS actually works underneath.
+  href: https://www.newosxbook.com/
+  tag: Book
+  group: books
+  roadmaps:
+  - ios-pentesting
+  - ios-pentesting
+  - reverse-engineering
+- name: Practical Malware Analysis
+  desc: Static and dynamic analysis of real samples, with labs.
+  href: https://nostarch.com/malware.htm
+  tag: Book
+  group: books
+  roadmaps:
+  - reverse-engineering
+- name: FahemSec — Essentials roadmap
+  desc: A stage-by-stage roadmap of the foundations, with topic lists for each stage.
+  href: https://fahemsec.com/roadmaps/essentials
+  tag: Docs
+  group: docs
+  roadmaps:
+  - essentials
 - name: The Python Tutorial
   desc: 'The official Python tutorial: syntax, data structures, modules and error handling.'
   href: https://docs.python.org/3/tutorial/
   tag: Docs
   group: docs
   roadmaps:
-  - foundations
-- name: BashGuide
-  desc: 'The Wooledge Bash guide: quoting, loops, tests, and scripts that hold up.'
-  href: https://mywiki.wooledge.org/BashGuide
-  tag: Docs
-  group: docs
-  roadmaps:
-  - foundations
-- name: OWASP Top 10
-  desc: The reference list of web risk categories and what each one means.
-  href: https://owasp.org/www-project-top-ten/
-  tag: Docs
-  group: docs
-  roadmaps:
-  - foundations
-  - web
-- name: OWASP WSTG
-  desc: 'The testing guide: how to test every web control, step by step.'
-  href: https://owasp.org/www-project-web-security-testing-guide/
-  tag: Docs
-  group: docs
-  roadmaps:
-  - web
-  - web
-- name: OWASP Cheat Sheets
-  desc: Concise, practical guidance for preventing each class of flaw.
-  href: https://cheatsheetseries.owasp.org/
-  tag: Docs
-  group: docs
-  roadmaps:
-  - web
-- name: Nmap reference guide
-  desc: The complete option reference for Nmap.
-  href: https://nmap.org/book/man.html
-  tag: Docs
-  group: docs
-  roadmaps:
-  - netsec
-- name: Wireshark sample captures
-  desc: Real capture files for practising protocol analysis offline.
-  href: https://wiki.wireshark.org/SampleCaptures
-  tag: Docs
-  group: docs
-  roadmaps:
-  - netsec
-- name: Suricata documentation
-  desc: 'Suricata''s docs: rule syntax, deployment modes and output formats.'
-  href: https://docs.suricata.io/
-  tag: Docs
-  group: docs
-  roadmaps:
-  - netsec
-- name: Zeek documentation
-  desc: Zeek scripting, log formats and protocol analysis.
-  href: https://docs.zeek.org/
-  tag: Docs
-  group: docs
-  roadmaps:
-  - netsec
-- name: Security Onion documentation
-  desc: A full NSM and SIEM stack you can run at home, with docs to match.
-  href: https://docs.securityonion.net/
-  tag: Docs
-  group: docs
-  roadmaps:
-  - netsec
-- name: CIS Benchmarks
-  desc: The hardening baselines for every major OS, cloud and service.
-  href: https://www.cisecurity.org/cis-benchmarks
-  tag: Docs
-  group: docs
-  roadmaps:
-  - netsec
+  - essentials
 - name: MITRE ATT&CK
   desc: The technique knowledge base that defenders and red teams both map to.
   href: https://attack.mitre.org/
   tag: Docs
   group: docs
   roadmaps:
-  - redteam
-  - blue
+  - essentials
+  - network-pentesting
+  - incident-response
+- name: OWASP Top 10
+  desc: The reference list of web risk categories and what each one means.
+  href: https://owasp.org/www-project-top-ten/
+  tag: Docs
+  group: docs
+  roadmaps:
+  - web-security
+  - web-security
+  - web-security
+- name: FahemSec — Web security roadmap
+  desc: A stage-by-stage web security roadmap, from fundamentals to practical labs.
+  href: https://fahemsec.com/roadmaps/web-security
+  tag: Docs
+  group: docs
+  roadmaps:
+  - web-security
+- name: OWASP Cheat Sheets
+  desc: Concise, practical guidance for preventing each class of flaw.
+  href: https://cheatsheetseries.owasp.org/
+  tag: Docs
+  group: docs
+  roadmaps:
+  - web-security
+- name: OWASP WSTG
+  desc: 'The testing guide: how to test every web control, step by step.'
+  href: https://owasp.org/www-project-web-security-testing-guide/
+  tag: Docs
+  group: docs
+  roadmaps:
+  - web-security
+- name: FahemSec — Network pentesting roadmap
+  desc: A stage-by-stage network pentesting roadmap, scanning to reporting.
+  href: https://fahemsec.com/roadmaps/network-pentesting
+  tag: Docs
+  group: docs
+  roadmaps:
+  - network-pentesting
+- name: Nmap reference guide
+  desc: The complete option reference for Nmap.
+  href: https://nmap.org/book/man.html
+  tag: Docs
+  group: docs
+  roadmaps:
+  - network-pentesting
+- name: Potatoes — Windows privesc
+  desc: The reference guide to the potato family of token impersonation attacks.
+  href: https://jlajara.gitlab.io/Potatoes_Windows_Privesc
+  tag: Docs
+  group: docs
+  roadmaps:
+  - network-pentesting
+- name: TryHackMe learning path notes
+  desc: A written record of one person's route through the TryHackMe paths.
+  href: https://github.com/0xneobyte/TryHackMe-Learning-Path-From-Beginner-to-Expert
+  tag: Docs
+  group: docs
+  roadmaps:
+  - network-pentesting
+- name: TJ Null's OSCP practice list
+  desc: The community list of machines worth doing before an OSCP attempt.
+  href: https://docs.google.com/spreadsheets/u/1/d/1dwSMIAPIam0PuRBkCiDI88pU3yzrqqHkDtBngUHNCw8/htmlview
+  tag: Docs
+  group: docs
+  roadmaps:
+  - network-pentesting
+- name: AD DS overview
+  desc: Microsoft's own explanation of what Active Directory Domain Services is.
+  href: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview
+  tag: Docs
+  group: docs
+  roadmaps:
+  - active-directory
+- name: FahemSec — Active Directory roadmap
+  desc: A thirteen-stage AD roadmap built around graph-based attack paths.
+  href: https://fahemsec.com/roadmaps/active-directory
+  tag: Docs
+  group: docs
+  roadmaps:
+  - active-directory
+- name: BloodHound documentation
+  desc: 'Official documentation: collectors, ingestion, queries and the API.'
+  href: https://bloodhound.readthedocs.io/
+  tag: Docs
+  group: docs
+  roadmaps:
+  - active-directory
+  - active-directory
+  - active-directory
+  - active-directory
+- name: AD exploitation cheat sheet
+  desc: A dense command reference for every stage of an AD attack.
+  href: https://github.com/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet
+  tag: Docs
+  group: docs
+  roadmaps:
+  - active-directory
+  - active-directory
+- name: The Hacker Recipes — AD movement
+  desc: Concise recipes for moving through a domain once you have a foothold.
+  href: https://www.thehacker.recipes/ad/movement
+  tag: Docs
+  group: docs
+  roadmaps:
+  - active-directory
+  - active-directory
+  - active-directory
+- name: Certified Pre-Owned (PDF)
+  desc: The AD CS abuse paper in full, the source for most ESC techniques.
+  href: https://specterops.io/wp-content/uploads/sites/3/2022/06/Certified_Pre-Owned.pdf
+  tag: Docs
+  group: docs
+  roadmaps:
+  - active-directory
+- name: BloodHound Cypher cheat sheet
+  desc: The queries you actually reuse during AD assessments.
+  href: https://hausec.com/2019/09/09/bloodhound-cypher-cheatsheet/
+  tag: Docs
+  group: docs
+  roadmaps:
+  - active-directory
+  - active-directory
+- name: PayloadsAllTheThings — AD attack
+  desc: The AD section of the payload collection, as a methodology.
+  href: https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Methodology%20and%20Resources/Active%20Directory%20Attack.md
+  tag: Docs
+  group: docs
+  roadmaps:
+  - active-directory
+- name: FahemSec — Binary exploitation roadmap
+  desc: A three-stage roadmap through memory corruption and kernel work.
+  href: https://fahemsec.com/roadmaps/exploitation
+  tag: Docs
+  group: docs
+  roadmaps:
+  - exploitation
+- name: FahemSec — Incident response roadmap
+  desc: A long IR roadmap covering evidence, tooling and response process.
+  href: https://fahemsec.com/roadmaps/incident-response
+  tag: Docs
+  group: docs
+  roadmaps:
+  - incident-response
 - name: Velociraptor
   desc: Endpoint visibility and hunting at fleet scale.
   href: https://docs.velociraptor.app/
   tag: Docs
   group: docs
   roadmaps:
-  - blue
+  - incident-response
+  - incident-response
+  - incident-response
+- name: EDR telemetry
+  desc: A comparison of what each EDR product actually logs.
+  href: https://github.com/tsale/EDR-Telemetry
+  tag: Docs
+  group: docs
+  roadmaps:
+  - incident-response
+- name: Wireshark documentation
+  desc: The official guide and reference for capture and display filters.
+  href: https://www.wireshark.org/docs/
+  tag: Docs
+  group: docs
+  roadmaps:
+  - incident-response
+  - incident-response
+- name: Zeek documentation
+  desc: Zeek scripting, log formats and protocol analysis.
+  href: https://docs.zeek.org/
+  tag: Docs
+  group: docs
+  roadmaps:
+  - incident-response
+  - incident-response
+- name: 13Cubed resources
+  desc: DFIR training material and artefact references from 13Cubed.
+  href: https://www.13cubed.com/
+  tag: Docs
+  group: docs
+  roadmaps:
+  - incident-response
+- name: Azure security documentation
+  desc: Microsoft's security documentation index for Azure.
+  href: https://learn.microsoft.com/en-us/azure/security/
+  tag: Docs
+  group: docs
+  roadmaps:
+  - incident-response
+  - cloud-security
+- name: AWS CloudTrail
+  desc: 'The AWS API audit trail: what it records and how to query it.'
+  href: https://docs.aws.amazon.com/cloudtrail/
+  tag: Docs
+  group: docs
+  roadmaps:
+  - incident-response
+- name: GCP audit logs
+  desc: Google Cloud's audit log types and what each records.
+  href: https://cloud.google.com/logging/docs/audit
+  tag: Docs
+  group: docs
+  roadmaps:
+  - incident-response
 - name: SANS posters
   desc: One-page references for DFIR, logging and attack detection.
   href: https://www.sans.org/posters/
   tag: Docs
   group: docs
   roadmaps:
-  - blue
+  - incident-response
+  - incident-response
+  - incident-response
+- name: SANS reading room
+  desc: Thousands of free practitioner papers, including IR process material.
+  href: https://www.sans.org/white-papers/
+  tag: Docs
+  group: docs
+  roadmaps:
+  - incident-response
+  - incident-response
+- name: Elastic documentation
+  desc: Elasticsearch, Kibana and the security app documentation.
+  href: https://www.elastic.co/guide/index.html
+  tag: Docs
+  group: docs
+  roadmaps:
+  - incident-response
+- name: Wireshark sample captures
+  desc: Real capture files for practising protocol analysis offline.
+  href: https://wiki.wireshark.org/SampleCaptures
+  tag: Docs
+  group: docs
+  roadmaps:
+  - incident-response
+- name: OWASP MASVS and MASTG
+  desc: The mobile security standard and testing guide in one place.
+  href: https://mas.owasp.org/
+  tag: Docs
+  group: docs
+  roadmaps:
+  - android-security
+  - android-security
+  - android-security
+  - ios-pentesting
+  - ios-pentesting
+  - ios-pentesting
+- name: FahemSec — Android security roadmap
+  desc: A stage-by-stage Android roadmap from fundamentals to runtime manipulation.
+  href: https://fahemsec.com/roadmaps/android-security
+  tag: Docs
+  group: docs
+  roadmaps:
+  - android-security
+- name: Frida documentation
+  desc: 'Dynamic instrumentation: hooking, scripting and the JavaScript API.'
+  href: https://frida.re/docs/home/
+  tag: Docs
+  group: docs
+  roadmaps:
+  - android-security
+  - android-security
+  - desktop-app-pentesting
+  - ios-pentesting
+- name: OWASP MASTG
+  desc: The mobile application security testing guide, as a living repo.
+  href: https://github.com/OWASP/owasp-mastg
+  tag: Docs
+  group: docs
+  roadmaps:
+  - android-security
+  - android-security
+  - ios-pentesting
+  - ios-pentesting
+  - ios-pentesting
+  - ios-pentesting
+- name: OWASP Mobile Top 10
+  desc: The mobile risk categories, with examples and mitigations.
+  href: https://owasp.org/www-project-mobile-top-10/
+  tag: Docs
+  group: docs
+  roadmaps:
+  - android-security
+- name: FahemSec — Cloud pentesting roadmap
+  desc: A provider-by-provider cloud offensive roadmap for AWS, Azure and GCP.
+  href: https://fahemsec.com/roadmaps/cloud-security
+  tag: Docs
+  group: docs
+  roadmaps:
+  - cloud-security
 - name: AWS Well-Architected — Security Pillar
   desc: The design checklist for building and reviewing AWS security.
   href: https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html
   tag: Docs
   group: docs
   roadmaps:
-  - cloud
-- name: Azure security benchmark
-  desc: Control-by-control Azure guidance mapped to common frameworks.
-  href: https://learn.microsoft.com/en-us/security/benchmark/azure/
-  tag: Docs
-  group: docs
-  roadmaps:
-  - cloud
+  - cloud-security
 - name: Kubernetes security concepts
   desc: Pod security, secrets, network policy and cluster hardening basics.
   href: https://kubernetes.io/docs/concepts/security/
   tag: Docs
   group: docs
   roadmaps:
-  - cloud
-- name: OWASP Top 10 for LLM Applications
-  desc: The shared taxonomy of LLM risks, with mitigations for each.
-  href: https://genai.owasp.org/llm-top-10/
+  - cloud-security
+- name: Azure security benchmark
+  desc: Control-by-control Azure guidance mapped to common frameworks.
+  href: https://learn.microsoft.com/en-us/security/benchmark/azure/
   tag: Docs
   group: docs
   roadmaps:
-  - ai
-- name: OWASP GenAI Security Project
-  desc: Guidance, threat models and testing resources for generative AI.
-  href: https://genai.owasp.org/
+  - cloud-security
+  - cloud-security
+- name: AWS IAM privilege escalation
+  desc: The catalogue of IAM permissions that chain into account takeover.
+  href: https://github.com/RhinoSecurityLabs/AWS-IAM-Privilege-Escalation
   tag: Docs
   group: docs
   roadmaps:
-  - ai
-- name: MITRE ATLAS
-  desc: ATT&CK-style techniques for attacks on AI systems.
-  href: https://atlas.mitre.org/
+  - cloud-security
+  - cloud-security
+- name: Awesome AWS security
+  desc: Curated AWS security tools, talks and reading.
+  href: https://github.com/jassics/awesome-aws-security
   tag: Docs
   group: docs
   roadmaps:
-  - ai
-- name: NIST AI Risk Management Framework
-  desc: Govern, map, measure and manage AI risk in an organisation.
-  href: https://www.nist.gov/itl/ai-risk-management-framework
+  - cloud-security
+- name: Awesome Azure security
+  desc: Curated Azure security tooling and references.
+  href: https://github.com/kmcquade/awesome-azure-security
   tag: Docs
   group: docs
   roadmaps:
-  - ai
-- name: NIST AI 100-2 — Adversarial ML taxonomy
-  desc: The formal taxonomy of attacks and mitigations against machine learning.
-  href: https://csrc.nist.gov/pubs/ai/100/2/e2025/final
+  - cloud-security
+- name: Awesome Azure pentest
+  desc: Curated Azure offensive tooling and reading.
+  href: https://github.com/Kyuu-Ji/Awesome-Azure-Pentest
   tag: Docs
   group: docs
   roadmaps:
-  - ai
-- name: OWASP AI Exchange
-  desc: A structured catalogue of AI threats, controls and standards.
-  href: https://owaspai.org/
+  - cloud-security
+- name: Azure Red Team
+  desc: Notes and tooling for Azure offensive work.
+  href: https://github.com/rootsecdev/Azure-Red-Team
   tag: Docs
   group: docs
   roadmaps:
-  - ai
-- name: AI Incident Database
-  desc: Real-world AI failures and harms, searchable by system and harm type.
-  href: https://incidentdatabase.ai/
+  - cloud-security
+- name: GCP pentest checklist
+  desc: A step-by-step checklist for GCP assessments.
+  href: https://github.com/CyberSecurityUP/GCP-Pentest-Checklist
   tag: Docs
   group: docs
   roadmaps:
-  - ai
-- name: Not what you've signed up for
-  desc: The paper that formalised indirect prompt injection against LLM-integrated apps.
-  href: https://arxiv.org/abs/2302.12173
+  - cloud-security
+- name: FahemSec — Cryptography roadmap
+  desc: A roadmap through modular arithmetic, ciphers, RSA, DH and elliptic curves.
+  href: https://fahemsec.com/roadmaps/cryptography
   tag: Docs
   group: docs
   roadmaps:
-  - ai
-- name: OpenAI safety best practices
-  desc: Practical guidance for building on models without shipping new risk.
-  href: https://platform.openai.com/docs/guides/safety-best-practices
+  - cryptography
+- name: ECC attacks
+  desc: A worked catalogue of elliptic curve attack implementations.
+  href: https://github.com/elikaski/ECC_Attacks/blob/main/README.md
   tag: Docs
   group: docs
   roadmaps:
-  - ai
-- name: Anthropic — mitigating jailbreaks
-  desc: How to harden prompts and systems against jailbreak attempts.
-  href: https://docs.anthropic.com/en/docs/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks
+  - cryptography
+- name: FahemSec — Desktop pentesting roadmap
+  desc: 'A roadmap for thick-client work: static, dynamic and runtime manipulation.'
+  href: https://fahemsec.com/roadmaps/desktop-app-pentesting
   tag: Docs
   group: docs
   roadmaps:
-  - ai
-- name: OpenAI red teaming network
-  desc: How external red teaming of frontier models is organised and used.
-  href: https://openai.com/index/red-teaming-network/
+  - desktop-app-pentesting
+- name: OWASP Desktop App Security Top 10
+  desc: The risk list specific to desktop and thick-client applications.
+  href: https://owasp.org/www-project-desktop-app-security-top-10/
   tag: Docs
   group: docs
   roadmaps:
-  - ai
-- name: Julia Evans
-  desc: Julia Evans on debugging, networking and systems, with illustrated zines.
-  href: https://jvns.ca/
-  tag: Blog
-  group: blogs
+  - desktop-app-pentesting
+- name: Swift documentation
+  desc: The language reference and standard library documentation.
+  href: https://developer.apple.com/documentation/swift
+  tag: Docs
+  group: docs
   roadmaps:
-  - foundations
-- name: NetworkChuck
-  desc: Hands-on networking, Linux and certification videos for beginners.
-  href: https://www.youtube.com/@NetworkChuck
+  - ios-pentesting
+- name: The Swift Programming Language
+  desc: The official Swift book, free online.
+  href: https://docs.swift.org/swift-book/
+  tag: Docs
+  group: docs
+  roadmaps:
+  - ios-pentesting
+- name: Programming with Objective-C
+  desc: Apple's archived guide to the language most older iOS code is written in.
+  href: https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/
+  tag: Docs
+  group: docs
+  roadmaps:
+  - ios-pentesting
+- name: FahemSec — iOS security roadmap
+  desc: A ten-stage iOS roadmap from Swift to binary patching and Frida.
+  href: https://fahemsec.com/roadmaps/ios-pentesting
+  tag: Docs
+  group: docs
+  roadmaps:
+  - ios-pentesting
+- name: Apple platform security guide
+  desc: The same guide, entry point for reading it online.
+  href: https://support.apple.com/guide/security/welcome/web
+  tag: Docs
+  group: docs
+  roadmaps:
+  - ios-pentesting
+- name: Keychain Services
+  desc: 'Apple''s keychain API: what belongs in it and how apps misuse it.'
+  href: https://developer.apple.com/documentation/security/keychain_services
+  tag: Docs
+  group: docs
+  roadmaps:
+  - ios-pentesting
+  - ios-pentesting
+- name: Code signing guide
+  desc: How Apple code signing works and what it protects.
+  href: https://developer.apple.com/library/archive/documentation/Security/Conceptual/CodeSigningGuide/
+  tag: Docs
+  group: docs
+  roadmaps:
+  - ios-pentesting
+- name: Apple platform security guide
+  desc: Apple's own description of the security model, boot chain and encryption.
+  href: https://support.apple.com/guide/security/
+  tag: Docs
+  group: docs
+  roadmaps:
+  - ios-pentesting
+- name: Bundle structures
+  desc: How an app bundle is laid out on disk and what each part is for.
+  href: https://developer.apple.com/library/archive/documentation/CoreFoundation/Conceptual/CFBundles/
+  tag: Docs
+  group: docs
+  roadmaps:
+  - ios-pentesting
+- name: Burp for mobile testing
+  desc: Burp's own guide to intercepting mobile app traffic.
+  href: https://portswigger.net/burp/documentation/desktop/mobile
+  tag: Docs
+  group: docs
+  roadmaps:
+  - ios-pentesting
+- name: iOS certificate trust
+  desc: How iOS decides whether to trust a certificate, and what changes with a profile.
+  href: https://support.apple.com/en-us/HT204477
+  tag: Docs
+  group: docs
+  roadmaps:
+  - ios-pentesting
+- name: NSURLSession
+  desc: Apple's networking API reference, where TLS trust decisions live.
+  href: https://developer.apple.com/documentation/foundation/nsurlsession
+  tag: Docs
+  group: docs
+  roadmaps:
+  - ios-pentesting
+- name: OWASP MASTG
+  desc: The mobile app security testing guide.
+  href: https://owasp.org/www-project-mobile-security-testing-guide/
+  tag: Docs
+  group: docs
+  roadmaps:
+  - ios-pentesting
+- name: Frida memory API
+  desc: Reading and writing process memory from a Frida script.
+  href: https://frida.re/docs/javascript-api/#memory
+  tag: Docs
+  group: docs
+  roadmaps:
+  - ios-pentesting
+- name: Safari Web Inspector
+  desc: Apple's web inspector, useful for WebView and app traffic.
+  href: https://developer.apple.com/safari/tools/
+  tag: Docs
+  group: docs
+  roadmaps:
+  - ios-pentesting
+- name: Mach-O file format
+  desc: The executable format on Apple platforms, structure and loading.
+  href: https://developer.apple.com/library/archive/documentation/DeveloperTools/Conceptual/MachOTopics/
+  tag: Docs
+  group: docs
+  roadmaps:
+  - ios-pentesting
+- name: Objective-C runtime reference
+  desc: The runtime reference you need when reading older iOS binaries.
+  href: https://developer.apple.com/documentation/objectivec
+  tag: Docs
+  group: docs
+  roadmaps:
+  - ios-pentesting
+- name: OSINT Framework
+  desc: The classic tree of OSINT tools by category.
+  href: https://osintframework.com/
+  tag: Docs
+  group: docs
+  roadmaps:
+  - osint
+  - osint
+  - osint
+  - osint
+  - osint
+- name: Aware Online — image and video tools
+  desc: A maintained list of image and video investigation tools.
+  href: https://www.aware-online.com/en/osint-tools/photo-and-video-tools/
+  tag: Docs
+  group: docs
+  roadmaps:
+  - osint
+  - osint
+  - osint
+- name: FahemSec — OSINT roadmap
+  desc: A roadmap across search, geolocation, social media, leaks and blockchain.
+  href: https://fahemsec.com/roadmaps/osint
+  tag: Docs
+  group: docs
+  roadmaps:
+  - osint
+- name: Malpedia
+  desc: Malware family encyclopedia with references and YARA rules.
+  href: https://malpedia.caad.fkie.fraunhofer.de/
+  tag: Docs
+  group: docs
+  roadmaps:
+  - osint
+- name: Open Source Malware
+  desc: A curated library of malware source code for research.
+  href: https://opensourcemalware.com/
+  tag: Docs
+  group: docs
+  roadmaps:
+  - osint
+- name: Awesome OSINT
+  desc: A large curated index of OSINT tools by category.
+  href: https://github.com/Astrosp/Awesome-OSINT-For-Everything
+  tag: Docs
+  group: docs
+  roadmaps:
+  - osint
+- name: Reverse engineering (overview)
+  desc: The general definition and history, useful for orienting a beginner.
+  href: https://en.wikipedia.org/wiki/Reverse_engineering#Software
+  tag: Docs
+  group: docs
+  roadmaps:
+  - reverse-engineering
+- name: Split-Code external blogs
+  desc: A curated list of reverse engineering blogs worth following.
+  href: https://www.split-code.com/external_blogs.html
+  tag: Docs
+  group: docs
+  roadmaps:
+  - reverse-engineering
+- name: FahemSec — Reverse engineering roadmap
+  desc: A roadmap from C and assembly to malware analysis and tooling.
+  href: https://fahemsec.com/roadmaps/reverse-engineering
+  tag: Docs
+  group: docs
+  roadmaps:
+  - reverse-engineering
+- name: FahemSec — cybersecurity domains
+  desc: A video overview of what each security role actually does all day.
+  href: https://fahemsec.com/course/6
   tag: Video
   group: blogs
   roadmaps:
-  - foundations
-- name: John Hammond
-  desc: CTF walkthroughs, malware analysis and beginner security tooling.
-  href: https://www.youtube.com/@_JohnHammond
-  tag: Video
-  group: blogs
-  roadmaps:
-  - foundations
-- name: LiveOverflow
-  desc: Exploitation, binary bugs and how researchers actually think.
-  href: https://www.youtube.com/@LiveOverflow
-  tag: Video
-  group: blogs
-  roadmaps:
-  - foundations
-- name: David Bombal
-  desc: Networking, certifications and security career interviews.
-  href: https://www.youtube.com/@davidbombal
-  tag: Video
-  group: blogs
-  roadmaps:
-  - foundations
-- name: PortSwigger Research
-  desc: New web attack classes, tooling and conference work from the Burp team.
-  href: https://portswigger.net/research
-  tag: Blog
-  group: blogs
-  roadmaps:
-  - web
+  - essentials
 - name: HackTricks
   desc: The community methodology wiki for pentesting almost anything.
   href: https://book.hacktricks.wiki/
   tag: Blog
   group: blogs
   roadmaps:
-  - web
-- name: Intigriti blog
-  desc: Bug bounty writeups and researcher technique from the Intigriti team.
-  href: https://www.intigriti.com/blog
+  - web-security
+  - web-security
+  - network-pentesting
+  - network-pentesting
+  - network-pentesting
+  - network-pentesting
+  - network-pentesting
+  - network-pentesting
+- name: Windows privilege escalation arena
+  desc: A walkthrough series of Windows privesc machines, step by step.
+  href: https://hussienmisbah.github.io/posts/windows-machines/2022-04-26-windowsprivescarena/
   tag: Blog
   group: blogs
   roadmaps:
-  - web
-- name: IppSec
-  desc: Retired-box walkthroughs that show the reasoning, not just the commands.
-  href: https://www.youtube.com/@ippsec
-  tag: Video
-  group: blogs
-  roadmaps:
-  - web
-- name: Packet Pushers
-  desc: Deep networking and network-security discussion for practitioners.
-  href: https://packetpushers.net/
-  tag: Blog
-  group: blogs
-  roadmaps:
-  - netsec
+  - network-pentesting
 - name: ired.team
   desc: Dense, practical red team notes for Windows and Active Directory.
   href: https://www.ired.team/
   tag: Blog
   group: blogs
   roadmaps:
-  - redteam
-- name: The Hacker Recipes
-  desc: Concise, current AD and Exchange attack recipes.
-  href: https://www.thehacker.recipes/
-  tag: Blog
-  group: blogs
-  roadmaps:
-  - redteam
-  - redteam
+  - network-pentesting
 - name: Certified Pre-Owned
   desc: The paper that reshaped how the industry thinks about AD attack paths.
   href: https://posts.specterops.io/certified-pre-owned-d95910965cd2
   tag: Blog
   group: blogs
   roadmaps:
-  - redteam
-- name: HackTricks — AD methodology
-  desc: From enumeration to domain dominance, in one methodology page.
-  href: https://book.hacktricks.wiki/en/windows-hardening/active-directory-methodology/index.html
+  - active-directory
+  - active-directory
+- name: ADSecurity.org
+  desc: Sean Metcalf's long-running reference on Active Directory attacks and hardening.
+  href: https://adsecurity.org/
   tag: Blog
   group: blogs
   roadmaps:
-  - redteam
-- name: Malware-Traffic-Analysis
-  desc: Real pcaps and exercises for practising network forensics.
-  href: https://www.malware-traffic-analysis.net/
-  tag: Blog
-  group: blogs
-  roadmaps:
-  - blue
+  - active-directory
+  - active-directory
+  - active-directory
 - name: The DFIR Report
   desc: Detailed walkthroughs of real intrusions, with IOCs and timelines.
   href: https://thedfirreport.com/
   tag: Blog
   group: blogs
   roadmaps:
-  - blue
+  - incident-response
+  - incident-response
+  - incident-response
+  - incident-response
+  - incident-response
+  - incident-response
+  - incident-response
+- name: Unit 42
+  desc: 'Palo Alto''s threat research: actor profiles and incident analysis.'
+  href: https://unit42.paloaltonetworks.com/
+  tag: Blog
+  group: blogs
+  roadmaps:
+  - incident-response
+- name: CrowdStrike blog
+  desc: Adversary research and intrusion reporting.
+  href: https://www.crowdstrike.com/blog/
+  tag: Blog
+  group: blogs
+  roadmaps:
+  - incident-response
+- name: Trend Micro research
+  desc: Threat research and campaign reporting.
+  href: https://www.trendmicro.com/vinfo/us/security/research-and-analysis
+  tag: Blog
+  group: blogs
+  roadmaps:
+  - incident-response
+- name: Malware-Traffic-Analysis
+  desc: Real pcaps and exercises for practising network forensics.
+  href: https://www.malware-traffic-analysis.net/
+  tag: Blog
+  group: blogs
+  roadmaps:
+  - incident-response
 - name: Detection Engineering Weekly
   desc: Practical detection-as-code writing, week by week.
   href: https://www.detectionengineering.net/
   tag: Blog
   group: blogs
   roadmaps:
-  - blue
-- name: 13Cubed
-  desc: Short, precise DFIR videos on artefacts and tooling.
-  href: https://www.youtube.com/@13Cubed
+  - incident-response
+- name: Oversecured — WebView checklist
+  desc: The specific WebView flaws that keep appearing in Android apps.
+  href: https://blog.oversecured.com/Android-security-checklist-webview/
+  tag: Blog
+  group: blogs
+  roadmaps:
+  - android-security
+- name: HackTricks Cloud — GCP
+  desc: GCP attack techniques, from enumeration to persistence.
+  href: https://cloud.hacktricks.wiki/en/pentesting-cloud/gcp-security/index.html
+  tag: Blog
+  group: blogs
+  roadmaps:
+  - cloud-security
+  - cloud-security
+- name: Cryptography for pentesters (Arabic)
+  desc: An Arabic series on attacking crypto in real assessments.
+  href: https://www.youtube.com/playlist?list=PLIbGq1hXEaqG5-J3l7dphyC1MFpdRRJrg
   tag: Video
   group: blogs
   roadmaps:
-  - blue
-- name: HackTricks Cloud
-  desc: Cloud attack techniques across AWS, Azure and GCP.
-  href: https://cloud.hacktricks.wiki/
+  - cryptography
+- name: CVE-2025-14847 writeup
+  desc: A worked desktop-side vulnerability analysis, useful as a model.
+  href: https://www.ox.security/blog/attackers-could-exploit-zlib-to-exfiltrate-data-cve-2025-14847/
   tag: Blog
   group: blogs
   roadmaps:
-  - cloud
-- name: hackingthe.cloud
-  desc: Practical cloud attack and defence techniques, provider by provider.
-  href: https://hackingthe.cloud/
+  - desktop-app-pentesting
+- name: Josh Stroschein
+  desc: Structured playlists on malware analysis and reverse engineering.
+  href: https://www.youtube.com/@jstrosch/playlists
+  tag: Video
+  group: blogs
+  roadmaps:
+  - desktop-app-pentesting
+- name: x86 assembly playlist
+  desc: A classic introductory assembly series.
+  href: https://youtube.com/playlist?list=PL038BE01D3BAEFDB0
+  tag: Video
+  group: blogs
+  roadmaps:
+  - desktop-app-pentesting
+- name: WinDbg basics
+  desc: A short introduction to WinDbg for malware analysis.
+  href: https://youtu.be/QuFJpH3My7A?si=a7fOnUG1AK8cWNuq
+  tag: Video
+  group: blogs
+  roadmaps:
+  - desktop-app-pentesting
+- name: Traffic analysis
+  desc: Analysing application traffic, the step before attacking a client.
+  href: https://youtube.com/playlist?list=PLMtN5CLH3nnQxqalyQW2DFpUwWqsrat0b
+  tag: Video
+  group: blogs
+  roadmaps:
+  - desktop-app-pentesting
+- name: C# and .NET
+  desc: What you need to read and patch .NET desktop applications.
+  href: https://youtube.com/playlist?list=PLH25ddv8s2iCyhjSRWDBb_ccQe8mxpvjx
+  tag: Video
+  group: blogs
+  roadmaps:
+  - desktop-app-pentesting
+- name: Thick client pentest (Arabic)
+  desc: An Arabic walkthrough of testing a desktop thick client.
+  href: https://youtu.be/Sn_2sBGC5rk?si=Jav04x1nDvXLHI3u
+  tag: Video
+  group: blogs
+  roadmaps:
+  - desktop-app-pentesting
+- name: MobileHackingLab iOS course
+  desc: A video course on iOS security testing, lab by lab.
+  href: https://www.youtube.com/playlist?list=PLwOCu7hSL9Mph9o2h8PU6C08VlvkY9L4w
+  tag: Video
+  group: blogs
+  roadmaps:
+  - ios-pentesting
+- name: OSINT Curio
+  desc: Practitioner articles and recorded talks on OSINT method.
+  href: https://osintcurio.us/
   tag: Blog
   group: blogs
   roadmaps:
-  - cloud
-- name: Cloud Security Alliance blog
-  desc: Research and guidance across cloud providers and frameworks.
-  href: https://cloudsecurityalliance.org/blog
+  - osint
+- name: OSINT Curio
+  desc: Practitioner articles and recorded talks on OSINT method.
+  href: http://osintcurio.us/
   tag: Blog
   group: blogs
   roadmaps:
-  - cloud
-- name: AWS Security Blog
-  desc: New AWS security features, guidance and incident lessons.
-  href: https://aws.amazon.com/blogs/security/
+  - osint
+- name: DrVirus OSINT writeups
+  desc: OSINT challenge writeups that show the reasoning step by step.
+  href: https://drv1us.medium.com/
   tag: Blog
   group: blogs
   roadmaps:
-  - cloud
-- name: Simon Willison — prompt injection
-  desc: A running record of prompt-injection attacks, defences and debate.
-  href: https://simonwillison.net/tags/prompt-injection/
+  - osint
+- name: Are you willing to learn RE? (AT4RE)
+  desc: An Arabic-language forum thread on what learning reverse engineering really takes.
+  href: https://www.at4re.net/f/thread-1636.html
   tag: Blog
   group: blogs
   roadmaps:
-  - ai
-- name: Embrace The Red
-  desc: Johann Rehberger's hands-on exploitation research on AI agents.
-  href: https://embracethered.com/blog/
+  - reverse-engineering
+- name: The process of mastering a skill
+  desc: Azeria's essay on how long hard technical skills actually take to build.
+  href: https://azeria-labs.com/the-process-of-mastering-a-skill/
   tag: Blog
   group: blogs
   roadmaps:
-  - ai
-- name: Lakera blog
-  desc: Prompt-injection research, evaluation methods and writeups.
-  href: https://www.lakera.ai/blog
-  tag: Blog
+  - reverse-engineering
+- name: C programming — Neso Academy
+  desc: A full C course with the low-level detail reversing needs.
+  href: https://www.youtube.com/playlist?list=PLBlnK6fEyqRggZZgYpPMUxdY1CYkZtARR
+  tag: Video
   group: blogs
   roadmaps:
-  - ai
-- name: HiddenLayer research
-  desc: Model theft, evasion and AI supply-chain attacks.
-  href: https://hiddenlayer.com/research/
-  tag: Blog
+  - reverse-engineering
+- name: C programming — Caleb Curry
+  desc: A gentler first pass through C, good alongside the Neso course.
+  href: https://www.youtube.com/playlist?list=PLVp0hvzMSQHTlz2CNlbhq-E6WYYujm7b8
+  tag: Video
   group: blogs
   roadmaps:
-  - ai
+  - reverse-engineering
+- name: Operating systems (playlist)
+  desc: A third OS course option; pick one and finish it.
+  href: https://www.youtube.com/playlist?list=PLxIvc-MGOs6ib0oK1z9C46DeKd9rRcSMY
+  tag: Video
+  group: blogs
+  roadmaps:
+  - reverse-engineering
+- name: Operating systems (playlist)
+  desc: An alternative full OS course, same ground covered.
+  href: https://www.youtube.com/playlist?list=PLkpYqKNqc_CvCqERss2WBKWE3fb1jEmKE
+  tag: Video
+  group: blogs
+  roadmaps:
+  - reverse-engineering
+- name: Operating systems (playlist)
+  desc: One of several full OS courses; any of them covers what you need.
+  href: https://www.youtube.com/playlist?list=PLgre7dUq8DGKbtnlMuJPvPYlvLdXOC9uh
+  tag: Video
+  group: blogs
+  roadmaps:
+  - reverse-engineering
+- name: x86-64 assembly
+  desc: A long-form assembly course for people starting from nothing.
+  href: https://www.youtube.com/playlist?list=PLUFkSN0XLZ-m9B0DhHjkXd8foIMuZO1Gd
+  tag: Video
+  group: blogs
+  roadmaps:
+  - reverse-engineering
+- name: Assembly language (Arabic)
+  desc: A ten-hour Arabic assembly course, from registers to functions.
+  href: https://www.youtube.com/watch?v=nGivmJMlBH8
+  tag: Video
+  group: blogs
+  roadmaps:
+  - reverse-engineering
+- name: OALabs
+  desc: Malware analysis walkthroughs on real samples, unedited.
+  href: https://www.youtube.com/@OALABS
+  tag: Video
+  group: blogs
+  roadmaps:
+  - reverse-engineering
+  - reverse-engineering
