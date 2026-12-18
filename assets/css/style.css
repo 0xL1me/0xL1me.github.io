@@ -667,3 +667,14 @@ html[data-mode="light"] .tl-node{color:var(--accent);background:var(--surface)}
   .article h1{font-size:1.4rem}
   .article .body h2{font-size:1.06rem}
 }
+
+/* small screens: logo and tools share a row, prompt and tagline sit under it */
+@media(max-width:1024px){
+  .masthead-inner{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:14px;row-gap:0}
+  .mast-ident{display:contents}
+  .mast-brand{grid-area:1/1;align-self:center}
+  .mast-right{grid-area:1/2;justify-self:end}
+  .mast-prompt{grid-area:2/1/-1;margin-top:9px}
+  .mast-tag{grid-area:3/1/-1}
+}
+.about p+p{margin-top:10px}
