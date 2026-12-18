@@ -147,7 +147,6 @@
   var items = [
     {% for p in site.posts %}{t:{{ p.title | jsonify }},s:{{ p.description | default: "" | jsonify }},u:{{ p.url | jsonify }},k:"writeup"},
     {% endfor %}{t:"Projects",s:"Security and networking projects",u:"/projects/",k:"section"},
-    {t:"Toolkit",s:"Tools and skills I work with",u:"/projects/#skills",k:"section"},
     {t:"Experience",s:"Teaching roles, internships and training",u:"/experience/",k:"section"},
     {t:"Resources",s:"Tools, courses, labs, books and channels for cybersecurity",u:"/resources/",k:"section"},
     {t:"Roadmaps",s:"Ordered paths from zero to job-ready across cybersecurity fields",u:"/resources/roadmaps/",k:"section"},
