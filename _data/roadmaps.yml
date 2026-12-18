@@ -2591,3 +2591,279 @@
       href: https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+Dbg1012_IntroGDB+2024_v1/about
       tag: Course
       group: courses
+- slug: ai-llm-security
+  title: AI and LLM security
+  kicker: Newest field
+  level: After web or essentials
+  blurb: Prompt injection, agent abuse, model supply chain and the controls that hold. The literature is public, the incidents are documented, and a portfolio of real findings carries weight here faster than in any older field.
+  stages:
+  - n: 1
+    title: How an LLM application works
+    learn: 'Tokens and tokenisation, context windows, the system prompt, tool and function calling, retrieval over your own documents, and what actually lands in the context at inference time. Above all: the line between instructions and data.'
+    checkpoint: 'Draw one LLM app you use: what counts as trusted input, what is untrusted, what enters the context, and which tools it can call.'
+    resources:
+    - name: Learn Prompting
+      desc: Prompt engineering fundamentals plus a dedicated AI security track.
+      href: https://learnprompting.org/
+      tag: Course
+      group: courses
+    - name: AI for Everyone
+      desc: A non-technical grounding in what AI can and cannot do.
+      href: https://www.deeplearning.ai/courses/ai-for-everyone/
+      tag: Course
+      group: courses
+    - name: OWASP GenAI Security Project
+      desc: Guidance, threat models and testing resources for generative AI.
+      href: https://genai.owasp.org/
+      tag: Docs
+      group: docs
+    - name: Model Context Protocol
+      desc: The open protocol for connecting models to tools and data, and how its servers are built.
+      href: https://modelcontextprotocol.io/
+      tag: Docs
+      group: docs
+  - n: 2
+    title: The threat landscape
+    learn: 'The shared taxonomies you will be asked to speak in: the OWASP LLM Top 10, MITRE ATLAS, NIST''s AI risk framework and adversarial ML work, and the incidents that already happened.'
+    checkpoint: Map five LLM Top 10 entries to ATLAS techniques, then pick one real incident from the AI Incident Database and name the control that would have stopped it.
+    resources:
+    - name: OWASP Top 10 for LLM Applications
+      desc: The shared taxonomy of LLM risks, with mitigations for each.
+      href: https://genai.owasp.org/llm-top-10/
+      tag: Docs
+      group: docs
+    - name: OWASP LLM Top 10 repository
+      desc: The source repository behind the LLM Top 10, with the detailed entries.
+      href: https://github.com/OWASP/www-project-top-10-for-large-language-model-applications
+      tag: Docs
+      group: docs
+    - name: MITRE ATLAS
+      desc: ATT&CK-style techniques for attacks on AI systems.
+      href: https://atlas.mitre.org/
+      tag: Docs
+      group: docs
+    - name: NIST AI Risk Management Framework
+      desc: Govern, map, measure and manage AI risk in an organisation.
+      href: https://www.nist.gov/itl/ai-risk-management-framework
+      tag: Docs
+      group: docs
+    - name: NIST AI 100-2 — adversarial ML taxonomy
+      desc: The formal taxonomy of attacks and mitigations against machine learning.
+      href: https://csrc.nist.gov/pubs/ai/100/2/e2025/final
+      tag: Docs
+      group: docs
+    - name: AI Incident Database
+      desc: Real-world AI failures and harms, searchable by system and harm type.
+      href: https://incidentdatabase.ai/
+      tag: Docs
+      group: docs
+  - n: 3
+    title: Prompt injection, direct and indirect
+    learn: Why instructions and data cannot be separated inside a prompt. Direct injection from a user, indirect injection through a document, web page, email or tool output, jailbreaks versus injection, and exfiltration through links and images.
+    checkpoint: 'Beat Gandalf through level 7, then write a payload log: what you sent, why it worked, and which defence it defeats.'
+    resources:
+    - name: Simon Willison — prompt injection
+      desc: A running record of prompt-injection attacks, defences and debate.
+      href: https://simonwillison.net/tags/prompt-injection/
+      tag: Blog
+      group: blogs
+    - name: Embrace The Red
+      desc: Johann Rehberger's hands-on exploitation research on AI agents.
+      href: https://embracethered.com/blog/
+      tag: Blog
+      group: blogs
+    - name: Not what you've signed up for
+      desc: The paper that formalised indirect prompt injection against LLM-integrated apps.
+      href: https://arxiv.org/abs/2302.12173
+      tag: Docs
+      group: docs
+    - name: Lakera Gandalf
+      desc: A prompt-injection game with seven escalating levels.
+      href: https://gandalf.lakera.ai/
+      tag: Lab
+      group: labs
+    - name: HackAPrompt
+      desc: The prompt-hacking competition, with public submissions to learn from.
+      href: https://www.hackaprompt.com/
+      tag: Lab
+      group: labs
+  - n: 4
+    title: Tools, agents and MCP
+    learn: Function calling and tool poisoning, MCP servers as an attack surface, agent loops that read and act, memory and state, the confused deputy problem, and the lethal trifecta of private data, untrusted content and outbound access in one agent.
+    checkpoint: Build a two-tool agent over MCP, then get it to leak a file it was never asked for using only content it read, and write the fix.
+    resources:
+    - name: Model Context Protocol
+      desc: The open protocol for connecting models to tools and data, and how its servers are built.
+      href: https://modelcontextprotocol.io/
+      tag: Docs
+      group: docs
+    - name: The lethal trifecta
+      desc: Private data, untrusted content and outbound communication in one agent equals exfiltration.
+      href: https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/
+      tag: Blog
+      group: blogs
+    - name: OWASP — agentic AI threats
+      desc: 'The threat list specific to agents: goal hijack, tool misuse, memory poisoning.'
+      href: https://genai.owasp.org/resource/agentic-ai-threats-and-mitigations/
+      tag: Docs
+      group: docs
+    - name: LangGraph
+      desc: Framework for building stateful agents, useful for understanding how agent loops are wired.
+      href: https://langchain-ai.github.io/langgraph/
+      tag: Docs
+      group: docs
+    - name: Building effective agents
+      desc: How agent loops, tools and handoffs are actually composed, written by people shipping them.
+      href: https://www.anthropic.com/engineering/building-effective-agents
+      tag: Blog
+      group: blogs
+    - name: Damn Vulnerable LLM Agent
+      desc: An agent with real tools, built to be attacked in a sandbox.
+      href: https://github.com/ReversecLabs/damn-vulnerable-llm-agent
+      tag: Lab
+      group: labs
+  - n: 5
+    title: Model and supply chain
+    learn: Weights, fine-tunes and adapters, model registries and what a downloaded model can do when it loads, pickle versus safetensors, poisoned datasets and the ordinary package dependencies underneath.
+    checkpoint: Scan a downloaded model with ModelScan, then explain what the pickle format allows that safetensors prevents, and what neither of them stops.
+    resources:
+    - name: Hugging Face Hub security
+      desc: 'Model and dataset security on the main model registry: scanning, tokens and gated access.'
+      href: https://huggingface.co/docs/hub/security
+      tag: Docs
+      group: docs
+    - name: ModelScan
+      desc: Scans model files for unsafe code before you load them.
+      href: https://github.com/protectai/modelscan
+      tag: Tool
+      group: tools
+    - name: safetensors
+      desc: The safe serialisation format for weights, and why pickle is not.
+      href: https://github.com/huggingface/safetensors
+      tag: Tool
+      group: tools
+    - name: HiddenLayer research
+      desc: Model theft, evasion and AI supply-chain attacks.
+      href: https://hiddenlayer.com/research/
+      tag: Blog
+      group: blogs
+    - name: MITRE ATLAS
+      desc: ATT&CK-style techniques for attacks on AI systems.
+      href: https://atlas.mitre.org/
+      tag: Docs
+      group: docs
+  - n: 6
+    title: Testing and tooling
+    learn: 'Systematic testing instead of one-off prompts: probe suites, scoring, regression runs, and the lab targets that let you practise against something that fights back.'
+    checkpoint: Run garak and PyRIT against a local model, then produce a findings table with severity, reproduction steps and a suggested fix.
+    resources:
+    - name: garak
+      desc: NVIDIA's LLM vulnerability scanner with hundreds of probes.
+      href: https://github.com/NVIDIA/garak
+      tag: Tool
+      group: tools
+    - name: PyRIT
+      desc: Microsoft's risk-identification toolkit for automated AI red teaming.
+      href: https://github.com/Azure/PyRIT
+      tag: Tool
+      group: tools
+    - name: promptfoo
+      desc: Test prompts and models, including injection and jailbreak suites.
+      href: https://github.com/promptfoo/promptfoo
+      tag: Tool
+      group: tools
+    - name: promptfoo red teaming
+      desc: Running structured red team suites against models and prompts, with scoring.
+      href: https://www.promptfoo.dev/docs/red-team/
+      tag: Docs
+      group: docs
+    - name: AI Goat
+      desc: A deliberately vulnerable LLM application with guided challenges.
+      href: https://github.com/dhammon/ai-goat
+      tag: Lab
+      group: labs
+    - name: Damn Vulnerable LLM Agent
+      desc: An agent with real tools, built to be attacked in a sandbox.
+      href: https://github.com/ReversecLabs/damn-vulnerable-llm-agent
+      tag: Lab
+      group: labs
+  - n: 7
+    title: Defence and mitigation
+    learn: 'What actually holds: input and output filtering, guardrails, least privilege for tools, allow-listing, sandboxing, evaluation that keeps running after launch, and the design guidance from NCSC and NIST.'
+    checkpoint: Add input and output guardrails plus a tool allow-list to a small app, then prove the difference with twenty attacks run before and after.
+    resources:
+    - name: NeMo Guardrails
+      desc: Programmable rails for conversational and agentic applications.
+      href: https://github.com/NVIDIA/NeMo-Guardrails
+      tag: Tool
+      group: tools
+    - name: LLM Guard
+      desc: Input and output scanners for prompt injection, PII and toxicity.
+      href: https://github.com/protectai/llm-guard
+      tag: Tool
+      group: tools
+    - name: OWASP AI Exchange
+      desc: A structured catalogue of AI threats, controls and standards.
+      href: https://owaspai.org/
+      tag: Docs
+      group: docs
+    - name: NCSC — secure AI development
+      desc: Government guidance on designing AI systems that fail safely.
+      href: https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development
+      tag: Docs
+      group: docs
+    - name: Bedrock Guardrails
+      desc: AWS's managed input and output filtering for models.
+      href: https://aws.amazon.com/bedrock/guardrails/
+      tag: Docs
+      group: docs
+    - name: Model Armor
+      desc: Google Cloud's model-level protection for prompts and responses.
+      href: https://cloud.google.com/security-command-center/docs/model-armor-overview
+      tag: Docs
+      group: docs
+    - name: OpenAI safety best practices
+      desc: Practical guidance for building on models without shipping new risk.
+      href: https://platform.openai.com/docs/guides/safety-best-practices
+      tag: Docs
+      group: docs
+    - name: Anthropic — mitigating jailbreaks
+      desc: How to harden prompts and systems against jailbreak attempts.
+      href: https://docs.anthropic.com/en/docs/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks
+      tag: Docs
+      group: docs
+  - n: 8
+    title: Reporting, disclosure and the work
+    learn: 'Writing an AI security finding so it is actionable, responsible disclosure through the AI-focused bounty platforms, incident reporting, and where these roles actually sit: appsec, model evaluation, trust and safety, and red team.'
+    checkpoint: Write one complete finding, model and vector and payload and impact and severity and fix, then submit it to huntr or publish it as a writeup.
+    resources:
+    - name: huntr
+      desc: Bug bounty platform for AI and machine learning projects, where AI findings get disclosed.
+      href: https://huntr.com/
+      tag: Lab
+      group: labs
+    - name: AI Incident Database
+      desc: Real-world AI failures and harms, searchable by system and harm type.
+      href: https://incidentdatabase.ai/
+      tag: Docs
+      group: docs
+    - name: NIST AIRC
+      desc: 'The AI Resource Center: standards, evaluations and the current state of AI assurance.'
+      href: https://airc.nist.gov/
+      tag: Docs
+      group: docs
+    - name: OpenAI red teaming network
+      desc: How external red teaming of frontier models is organised and used.
+      href: https://openai.com/index/red-teaming-network/
+      tag: Docs
+      group: docs
+    - name: OWASP GenAI Security Project
+      desc: Guidance, threat models and testing resources for generative AI.
+      href: https://genai.owasp.org/
+      tag: Docs
+      group: docs
+    - name: MITRE ATLAS
+      desc: ATT&CK-style techniques for attacks on AI systems.
+      href: https://atlas.mitre.org/
+      tag: Docs
+      group: docs
