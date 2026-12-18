@@ -1,8 +1,5 @@
 - group: "Programming"
   items: ["Python", "C++", "Bash", "SQL"]
 
-- group: "AI / Machine learning"
-  items: ["Machine Learning", "NumPy", "Pandas", "Matplotlib", "Scikit-learn"]
-
 - group: "Cybersecurity"
   items: ["Web Penetration Testing", "Active Directory Penetration Testing", "Network Penetration Testing", "Linux", "OWASP"]
