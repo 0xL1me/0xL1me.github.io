@@ -1,0 +1,62 @@
+---
+layout: default
+title: Roadmaps
+nav: resources
+description: "Seven ordered roadmaps for cybersecurity, from foundations to AI and LLM security: what to learn, which resources to use, and a checkpoint at every stage."
+---
+{% assign allstages = 0 %}{% assign allres = 0 %}
+{% for rm in site.data.roadmaps %}{% assign allstages = allstages | plus: rm.stages.size %}{% for st in rm.stages %}{% assign allres = allres | plus: st.resources.size %}{% endfor %}{% endfor %}
+<section class="page-head">
+  <div class="shell">
+    <p class="crumb"><a href="/resources/">Resources</a></p>
+    <p class="kicker">Roadmaps</p>
+    <h1>Roadmaps</h1>
+    <p>Seven ordered paths from zero to job-ready. Each one is a sequence of stages, every stage says what to learn and points at a few resources, and every stage ends with a checkpoint you can actually do. Pick the field you want and start at stage one.</p>
+    <ul class="chips rm-facts">
+      <li>{{ site.data.roadmaps.size }} fields</li>
+      <li>{{ allstages }} stages</li>
+      <li>{{ allres }} resources</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <div class="rm-grid">
+      {% for rm in site.data.roadmaps %}
+      {% assign total = 0 %}{% for st in rm.stages %}{% assign total = total | plus: st.resources.size %}{% endfor %}
+      <a class="rm-card" href="/resources/roadmaps/{{ rm.slug }}/">
+        <span class="rm-kicker">{{ rm.kicker }}</span>
+        <h3>{{ rm.title }}</h3>
+        <p>{{ rm.blurb }}</p>
+        <span class="rm-nodes" aria-hidden="true">{% for st in rm.stages %}{% unless forloop.first %}<span class="rm-link"></span>{% endunless %}<span class="rm-node"></span>{% endfor %}</span>
+        <span class="rm-meta"><span>{{ rm.stages.size }} stages</span><span>{{ total }} resources</span><span>{{ rm.level }}</span></span>
+        <span class="rm-go">Open roadmap →</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <div class="section-head">
+      <h2 class="section-title">How to use them</h2>
+      <a class="section-link" href="/resources/">Back to the library</a>
+    </div>
+    <div class="grid-3">
+      <div class="skill-block">
+        <h3>One stage at a time</h3>
+        <p class="tl-learn">Do the stages in order. Each one assumes the last, and the checkpoint is how you know you are done rather than how you know you read it.</p>
+      </div>
+      <div class="skill-block">
+        <h3>Do the checkpoint</h3>
+        <p class="tl-learn">Every stage ends with something to produce: a script, a report, a lab you finished. Keep them, they become the portfolio.</p>
+      </div>
+      <div class="skill-block">
+        <h3>Skip what you already have</h3>
+        <p class="tl-learn">If you can do a checkpoint without the resources, move on. The roadmaps are ordered, not compulsory.</p>
+      </div>
+    </div>
+  </div>
+</section>
