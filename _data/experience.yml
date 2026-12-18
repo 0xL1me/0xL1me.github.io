@@ -12,19 +12,16 @@
   desc: "Web application security, OWASP Top 10 and hands-on exploitation: SQL injection, XSS, CSRF, IDOR and broken access control, tested with Burp Suite, Nmap and Kali, and written up as findings."
   org: "NTI / EG-CERT"
   period: "08/2026 – 10/2026"
-  cert: "/assets/certificates/nti-application-security.pdf"
 
 - role: "Cybersecurity Diploma — Penetration Testing"
   desc: "CCNA, MCSA, Linux administration, ethical hacking and penetration testing across networks, web and mobile, with practical labs on reconnaissance, enumeration and exploitation."
   org: "IT Gate Academy"
   period: "06/2025 – 06/2026"
-  cert: "/assets/certificates/it-gate-cybersecurity-diploma.pdf"
 
 - role: "Network+ Internship"
   desc: "Network architecture, protocols, IP addressing and subnetting, troubleshooting and the network security fundamentals behind them."
   org: "NTI"
   period: "08/2025 – 10/2025"
-  cert: "/assets/certificates/nti-network-plus.pdf"
 
 - role: "B.Sc. Computer Science"
   desc: "Faculty of Computers and Information, Tanta University. Third year, GPA 3.6/4.0."
