@@ -678,3 +678,56 @@ html[data-mode="light"] .tl-node{color:var(--accent);background:var(--surface)}
   .mast-tag{grid-row:3;grid-column:1/-1}
 }
 .about p+p{margin-top:10px}
+
+/* cards everywhere ------------------------------------------------------ */
+/* index rows (home start-here, resources and roadmaps lists) become cards */
+.idx{display:grid;grid-template-columns:repeat(auto-fill,minmax(238px,1fr));gap:14px;border-top:0}
+.idx-row{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;
+  grid-template-areas:"num go" "title title" "sub sub";
+  gap:7px 12px;align-items:start;padding:15px 17px;
+  border:1px solid var(--border);border-radius:14px;background:var(--surface);
+  transition:border-color .18s,transform .18s,box-shadow .18s;
+}
+.idx-row:hover{border-color:var(--accent-line);transform:translateY(-2px);box-shadow:0 14px 34px -22px var(--accent-strong)}
+.idx-row>span:nth-child(2){display:contents}
+.idx-row .idx-num{grid-area:num}
+.idx-row .idx-go{grid-area:go;align-self:start}
+.idx-row .idx-title{grid-area:title}
+.idx-row .idx-sub{grid-area:sub;margin-top:0}
+
+/* listing rows (writeups, home bands) become cards */
+.listing{display:grid;grid-template-columns:repeat(auto-fill,minmax(276px,1fr));gap:16px;border-top:0}
+.listing-row{
+  display:grid;grid-template-columns:minmax(0,1fr);
+  grid-template-areas:"num" "title" "desc" "meta";
+  gap:6px;align-items:start;padding:17px 19px;
+  border:1px solid var(--border);border-radius:14px;background:var(--surface);
+  transition:border-color .18s,transform .18s,box-shadow .18s;
+}
+.listing-row:hover{border-color:var(--accent-line);transform:translateY(-2px);box-shadow:0 14px 34px -22px var(--accent-strong)}
+.listing-row>span:nth-child(2){display:contents}
+.listing-row .idx-num{grid-area:num}
+.listing-row h3{grid-area:title}
+.listing-row p{grid-area:desc;max-width:none}
+.listing-row .listing-meta{grid-area:meta;text-align:left;margin-top:9px;padding-top:10px;border-top:1px solid var(--border)}
+
+/* experience entries become cards */
+.rows{display:grid;grid-template-columns:repeat(auto-fill,minmax(316px,1fr));gap:16px;border-top:0}
+.row{
+  display:flex;flex-direction:column;gap:10px;padding:18px 20px;
+  border:1px solid var(--border);border-radius:14px;background:var(--surface);
+  transition:border-color .18s,transform .18s,box-shadow .18s;
+}
+.row:hover{border-color:var(--accent-line);transform:translateY(-2px);box-shadow:0 14px 34px -22px var(--accent-strong)}
+.row p{max-width:none}
+.row-meta{text-align:left;margin-top:auto;padding-top:10px;border-top:1px solid var(--border)}
+
+/* resources inside a roadmap stage become cards */
+.tl-res{display:grid;grid-template-columns:repeat(auto-fill,minmax(252px,1fr));gap:12px;margin-top:18px}
+.tl-res>li{border:1px solid var(--border);border-radius:12px;padding:13px 15px;background:var(--surface-2)}
+.tl-res>li:first-child{border-top:1px solid var(--border);padding-top:13px}
+
+@media(max-width:760px){
+  .idx,.listing,.rows,.tl-res{grid-template-columns:1fr}
+}
