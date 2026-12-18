@@ -24,11 +24,6 @@
       href: https://www.professormesser.com/network-plus/n10-009/n10-009-video/n10-009-training-course/
       tag: Course
       group: courses
-    - name: FahemSec — Essentials roadmap
-      desc: A stage-by-stage roadmap of the foundations, with topic lists for each stage.
-      href: https://fahemsec.com/roadmaps/essentials
-      tag: Docs
-      group: docs
   - n: 2
     title: Operating systems
     learn: 'Linux and Windows from the inside: users and groups, permissions, processes, the filesystem, package management and the shell. You need to move around a machine without a mouse.'
@@ -94,11 +89,6 @@
     learn: 'The shared vocabulary: CVE, exploit, payload, the pentesting cycle, ATT&CK and the kill chain, and the map of what each security domain actually does all day.'
     checkpoint: Pick the track you want next and write one sentence on why, then open the first stage of that roadmap and start it.
     resources:
-    - name: FahemSec — cybersecurity domains
-      desc: A video overview of what each security role actually does all day.
-      href: https://fahemsec.com/course/6
-      tag: Video
-      group: blogs
     - name: MITRE ATT&CK
       desc: The technique knowledge base that defenders and red teams both map to.
       href: https://attack.mitre.org/
@@ -148,11 +138,6 @@
     - name: OWASP Top 10
       desc: The reference list of web risk categories and what each one means.
       href: https://owasp.org/www-project-top-ten/
-      tag: Docs
-      group: docs
-    - name: FahemSec — Web security roadmap
-      desc: A stage-by-stage web security roadmap, from fundamentals to practical labs.
-      href: https://fahemsec.com/roadmaps/web-security
       tag: Docs
       group: docs
   - n: 2
@@ -301,11 +286,6 @@
       href: https://academy.hackthebox.com/course/preview/network-foundations
       tag: Course
       group: courses
-    - name: FahemSec — Network pentesting roadmap
-      desc: A stage-by-stage network pentesting roadmap, scanning to reporting.
-      href: https://fahemsec.com/roadmaps/network-pentesting
-      tag: Docs
-      group: docs
   - n: 2
     title: Scanning
     learn: Host discovery, ping and ARP sweeps, port scanning, service and version detection, and how to read Nmap output instead of just generating it.
@@ -512,11 +492,6 @@
       href: https://academy.hackthebox.com/course/preview/active-directory-enumeration--attacks
       tag: Course
       group: courses
-    - name: FahemSec — Active Directory roadmap
-      desc: A thirteen-stage AD roadmap built around graph-based attack paths.
-      href: https://fahemsec.com/roadmaps/active-directory
-      tag: Docs
-      group: docs
   - n: 2
     title: Attack paths and graph thinking
     learn: Relationships beat individual bugs. ACLs, group memberships and live sessions form a graph, and the job is finding the shortest path through it.
@@ -813,11 +788,6 @@
       href: https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+Arch1001_x86-64_Asm+2021_v1/about
       tag: Course
       group: courses
-    - name: FahemSec — Binary exploitation roadmap
-      desc: A three-stage roadmap through memory corruption and kernel work.
-      href: https://fahemsec.com/roadmaps/exploitation
-      tag: Docs
-      group: docs
   - n: 2
     title: Userspace memory corruption
     learn: Stack overflows, off-by-one and saved frame overwrites, then return-oriented programming, allocator misuse and file-structure exploitation.
@@ -894,11 +864,6 @@
       href: https://www.trendmicro.com/vinfo/us/security/research-and-analysis
       tag: Blog
       group: blogs
-    - name: FahemSec — Incident response roadmap
-      desc: A long IR roadmap covering evidence, tooling and response process.
-      href: https://fahemsec.com/roadmaps/incident-response
-      tag: Docs
-      group: docs
   - n: 2
     title: Windows event logs
     learn: 'The events that matter: 4624 and 4625 logons, 4672 privilege use, service installation, process creation, and what Sysmon adds on top.'
@@ -1345,11 +1310,6 @@
       href: https://mas.owasp.org/
       tag: Docs
       group: docs
-    - name: FahemSec — Android security roadmap
-      desc: A stage-by-stage Android roadmap from fundamentals to runtime manipulation.
-      href: https://fahemsec.com/roadmaps/android-security
-      tag: Docs
-      group: docs
   - n: 2
     title: Static analysis
     learn: 'Reading an app without running it: insecure logging, data stored in the clear, hardcoded secrets, exported components and task hijacking.'
@@ -1491,11 +1451,6 @@
       href: https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/
       tag: Course
       group: courses
-    - name: FahemSec — Cloud pentesting roadmap
-      desc: A provider-by-provider cloud offensive roadmap for AWS, Azure and GCP.
-      href: https://fahemsec.com/roadmaps/cloud-security
-      tag: Docs
-      group: docs
   - n: 2
     title: Technology layers
     learn: 'Identity, compute, containers, serverless, storage and networking: what each one exposes to an attacker and what the default configuration gets wrong.'
@@ -1692,11 +1647,6 @@
       href: https://www.crypto101.io/
       tag: Book
       group: books
-    - name: FahemSec — Cryptography roadmap
-      desc: A roadmap through modular arithmetic, ciphers, RSA, DH and elliptic curves.
-      href: https://fahemsec.com/roadmaps/cryptography
-      tag: Docs
-      group: docs
   - n: 2
     title: Symmetric ciphers
     learn: AES structure, round keys, confusion and diffusion, block modes and IVs, and the failure modes that come from reusing them.
@@ -1803,11 +1753,6 @@
       href: https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+Dbg1011_WinDbg1+2024_v1/about
       tag: Course
       group: courses
-    - name: FahemSec — Desktop pentesting roadmap
-      desc: 'A roadmap for thick-client work: static, dynamic and runtime manipulation.'
-      href: https://fahemsec.com/roadmaps/desktop-app-pentesting
-      tag: Docs
-      group: docs
   - n: 2
     title: Static analysis
     learn: PE file structure, packers and installers, DLLs, basic assembly, and the modern frameworks (C#, Java, Electron) that change where the logic lives.
@@ -1937,11 +1882,6 @@
     - name: Programming with Objective-C
       desc: Apple's archived guide to the language most older iOS code is written in.
       href: https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/
-      tag: Docs
-      group: docs
-    - name: FahemSec — iOS security roadmap
-      desc: A ten-stage iOS roadmap from Swift to binary patching and Frida.
-      href: https://fahemsec.com/roadmaps/ios-pentesting
       tag: Docs
       group: docs
   - n: 2
@@ -2150,11 +2090,6 @@
       href: https://osintcurio.us/
       tag: Blog
       group: blogs
-    - name: FahemSec — OSINT roadmap
-      desc: A roadmap across search, geolocation, social media, leaks and blockchain.
-      href: https://fahemsec.com/roadmaps/osint
-      tag: Docs
-      group: docs
   - n: 2
     title: Search engines and tooling
     learn: Operators, alternate engines, clustering, and the specialised indexes for buckets, hosts and certificates.
@@ -2409,11 +2344,6 @@
     - name: Split-Code external blogs
       desc: A curated list of reverse engineering blogs worth following.
       href: https://www.split-code.com/external_blogs.html
-      tag: Docs
-      group: docs
-    - name: FahemSec — Reverse engineering roadmap
-      desc: A roadmap from C and assembly to malware analysis and tooling.
-      href: https://fahemsec.com/roadmaps/reverse-engineering
       tag: Docs
       group: docs
   - n: 2
