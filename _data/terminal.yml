@@ -1,0 +1,15 @@
+# Terminal treatment strings.
+# Change the prompt, host and the per-page commands here - the whole site reads them from this file.
+ps1: "0xL1me@tanta:~$"
+identity_cmd: "whoami"
+cmds:
+  home: "ls -la ~/"
+  writeups: "ls ~/writeups/"
+  post: "cat ~/writeups/"
+  projects: "ls ~/projects/"
+  experience: "cat ~/experience.log"
+  resources: "tree ~/resources -L 1"
+  roadmaps: "ls ~/resources/roadmaps/"
+  roadmap: "cat ~/roadmaps/"
+  about: "cat ~/about.md"
+  contact: "cat ~/contact.txt"
