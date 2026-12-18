@@ -1,0 +1,77 @@
+---
+layout: default
+---
+{% assign rm = site.data.roadmaps | where: "slug", page.roadmap | first %}
+{% assign total_res = 0 %}
+{% for st in rm.stages %}{% assign total_res = total_res | plus: st.resources.size %}{% endfor %}
+<section class="page-head" id="top">
+  <div class="shell">
+    <p class="crumb"><a href="/resources/">Resources</a><span>/</span><a href="/resources/roadmaps/">Roadmaps</a></p>
+    <p class="kicker">{{ rm.kicker }}</p>
+    <h1>{{ rm.title }}</h1>
+    <p>{{ rm.blurb }}</p>
+    <ul class="chips rm-facts">
+      <li>{{ rm.stages.size }} stages</li>
+      <li>{{ total_res }} resources</li>
+      <li>{{ rm.level }}</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section res-nav">
+  <div class="shell">
+    <ul class="chips res-jump">
+      {% for st in rm.stages %}<li><a href="#stage-{{ st.n }}">{{ st.n }}. {{ st.title }}</a></li>{% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <ol class="tl">
+      {% for st in rm.stages %}
+      <li class="tl-stage" id="stage-{{ st.n }}">
+        <span class="tl-node" aria-hidden="true">{{ st.n | prepend: "0" }}</span>
+        <div class="tl-body">
+          <h3>{{ st.title }}</h3>
+          <p class="tl-learn">{{ st.learn }}</p>
+          <ul class="tl-res">
+            {% for r in st.resources %}
+            <li>
+              <div class="tl-res-top">
+                <span class="tl-tag">{{ r.tag }}</span>
+                <a class="tl-name" href="{{ r.href }}" target="_blank" rel="noopener">{{ r.name }}</a>
+                <a class="tl-lib" href="/resources/#{{ r.group }}">in the library</a>
+              </div>
+              <p>{{ r.desc }}</p>
+            </li>
+            {% endfor %}
+          </ul>
+          <div class="tl-check">
+            <span class="tl-check-label">Checkpoint</span>
+            <p>{{ st.checkpoint }}</p>
+          </div>
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <div class="section-head">
+      <h2 class="section-title">Keep going</h2>
+      <a class="section-link" href="/resources/roadmaps/">All roadmaps</a>
+    </div>
+    <div class="rm-grid">
+      {% for other in site.data.roadmaps %}{% if other.slug != rm.slug %}
+      <a class="rm-card rm-card-sm" href="/resources/roadmaps/{{ other.slug }}/">
+        <span class="rm-kicker">{{ other.kicker }}</span>
+        <h3>{{ other.title }}</h3>
+        <span class="rm-meta">{{ other.stages.size }} stages</span>
+      </a>
+      {% endif %}{% endfor %}
+    </div>
+  </div>
+</section>
