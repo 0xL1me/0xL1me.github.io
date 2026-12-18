@@ -738,5 +738,5 @@ html[data-mode="light"] .tl-node{color:var(--accent);background:var(--surface)}
 
 /* about toolkit + certificate links */
 .row .chips{margin-top:2px}
-.row-cert{display:inline-block;margin-top:7px;font:var(--term-mono-sm) var(--mono);color:var(--muted);border-bottom:1px solid transparent}
+.row-cert{display:block;margin-top:7px;font:var(--term-mono-sm) var(--mono);color:var(--muted);border-bottom:1px solid transparent}
 .row-cert:hover{color:var(--accent);border-bottom-color:var(--accent-line)}
