@@ -521,3 +521,149 @@ html[data-mode="light"] .tl-node{color:var(--accent);background:var(--surface)}
 @media(max-width:1024px){
   .shell{padding-left:20px;padding-right:20px}
 }
+
+/* =========================================================================
+   Terminal treatment
+   Prompt strings live in _data/terminal.yml; the type scale is the block below.
+   Structure (prompts, labels, nav, metadata, section heads) is set in mono;
+   body copy stays in Inter so long text is still comfortable.
+   ========================================================================= */
+:root{
+  --term-mono-xs:11px;
+  --term-mono-sm:11.5px;
+  --term-mono:12.5px;
+  --term-mono-md:13px;
+  --term-h1:clamp(1.55rem,3vw,2.1rem);
+  --term-h2:1.28rem;
+  --term-h3:1.02rem;
+  --term-body:.96rem;
+  --term-lh:1.7;
+}
+
+/* prompt lines ---------------------------------------------------------- */
+.cmdbar{
+  display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;
+  font:var(--term-mono) var(--mono);letter-spacing:.01em;
+  color:var(--faint);padding:18px 0 0;
+}
+.cmdbar .ps1,.mast-prompt .ps1{color:var(--accent);white-space:nowrap}
+.cmdbar .cmd,.mast-prompt .cmd{color:var(--text)}
+.cmdbar + .lead{padding-top:26px}
+.cmdbar + .page-head{padding-top:30px}
+.cmdbar + .article{padding-top:30px}
+
+.mast-prompt{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;font:var(--term-mono) var(--mono);margin-top:7px}
+.mast-tag{font:var(--term-mono-sm) var(--mono);color:var(--faint);letter-spacing:.02em;text-transform:none;margin-top:5px}
+.mast-nav a{font:var(--term-mono-md) var(--mono);letter-spacing:0;color:var(--muted)}
+.mast-nav a.on{color:var(--accent);border-bottom-color:var(--accent)}
+.mobile-nav a{font-family:var(--mono);font-size:13px}
+
+/* labels and eyebrows --------------------------------------------------- */
+.kicker{
+  font:var(--term-mono-sm) var(--mono);letter-spacing:.09em;text-transform:none;
+  color:var(--faint);gap:0;
+}
+.kicker::before{
+  content:"#";width:auto;height:auto;border-radius:0;background:none;box-shadow:none;
+  color:var(--accent);margin-right:8px;font:inherit;
+}
+.section-note{font:var(--term-mono-sm) var(--mono);color:var(--faint)}
+.section-note::before{content:"# ";color:var(--accent)}
+.crumb{font:var(--term-mono-sm) var(--mono)}
+
+/* headings -------------------------------------------------------------- */
+.page-head h1{font:600 var(--term-h1)/1.16 var(--mono);letter-spacing:-.02em;margin:0 0 12px}
+.page-head p{font-family:var(--font);font-size:var(--term-body);line-height:var(--term-lh);max-width:58ch}
+.section-title{padding-left:0;font:600 var(--term-h2)/1.25 var(--mono);letter-spacing:-.02em}
+.section-title::before{
+  content:"$";position:static;width:auto;height:auto;background:none;border-radius:0;
+  color:var(--accent);margin-right:9px;font:inherit;
+}
+.section-link{font:var(--term-mono) var(--mono);color:var(--accent)}
+.band-head h2{font:600 var(--term-h3) var(--mono);letter-spacing:-.01em}
+
+/* listings as command output ------------------------------------------- */
+.idx-head{font:var(--term-mono-sm) var(--mono);letter-spacing:.12em}
+.idx-row{grid-template-columns:44px minmax(0,1fr) auto;gap:16px;padding:13px 0}
+.idx-num{font:var(--term-mono-sm) var(--mono);color:var(--faint)}
+.idx-num::before{content:"["}
+.idx-num::after{content:"]"}
+.idx-title{font:600 var(--term-body) var(--mono);letter-spacing:-.01em}
+.idx-sub{font:var(--term-mono-sm) var(--mono);color:var(--muted)}
+.idx-go{font:var(--term-mono) var(--mono)}
+.listing{border-top:1px solid var(--border-strong)}
+.listing-row{grid-template-columns:44px minmax(0,1fr) 170px;gap:18px;padding:18px 0}
+.listing-row h3{font:600 var(--term-h3) var(--mono);letter-spacing:-.01em}
+.listing-row p{font-family:var(--font);font-size:.93rem;line-height:1.62}
+.listing-meta{font:var(--term-mono-sm) var(--mono);color:var(--faint)}
+.rows{border-top:1px solid var(--border-strong)}
+.row h3{font:600 var(--term-h3) var(--mono);letter-spacing:-.01em;margin-bottom:5px}
+.row p{font-family:var(--font);font-size:.93rem;line-height:1.62}
+.row-meta{font:var(--term-mono-sm) var(--mono)}
+.row-meta .org{font-family:var(--mono);font-size:.9rem;letter-spacing:-.01em}
+
+/* counts and chips ------------------------------------------------------ */
+.chips li{font:var(--term-mono-sm) var(--mono)}
+.lead-stats b{font:600 1.4rem var(--mono);letter-spacing:-.02em}
+.lead-stats span{font:var(--term-mono-xs) var(--mono)}
+
+/* cards: keep the pane, thin the frame ---------------------------------- */
+.card{border-radius:12px}
+.card-label{font:var(--term-mono-xs) var(--mono)}
+.card-title{font-family:var(--font)}
+.card-desc{font-family:var(--font)}
+.card-links{font:var(--term-mono-sm) var(--mono)}
+.card-meta{font:var(--term-mono-xs) var(--mono)}
+
+/* about, contact ------------------------------------------------------- */
+.about h2{font:600 1.24rem var(--mono);letter-spacing:-.02em}
+.about p{font-family:var(--font);font-size:var(--term-body);line-height:var(--term-lh)}
+.channel-name{font:600 15px var(--mono);letter-spacing:-.01em}
+.channel-mark{font:600 var(--term-mono-sm) var(--mono)}
+
+/* article -------------------------------------------------------------- */
+.article h1{font:600 clamp(1.5rem,2.8vw,1.95rem)/1.2 var(--mono);letter-spacing:-.02em;margin-bottom:12px}
+.article .meta{font:var(--term-mono-sm) var(--mono);color:var(--muted)}
+.article .meta::before{content:"# ";color:var(--accent)}
+.article .back{font:var(--term-mono-sm) var(--mono)}
+.article .body{font-family:var(--font);font-size:1.01rem;line-height:1.8}
+.article .body h2{font:600 1.16rem var(--mono);letter-spacing:-.01em}
+.article .body h2::before{content:"## ";color:var(--accent)}
+.article .body h3{font:600 1rem var(--mono)}
+.article .body h3::before{content:"### ";color:var(--accent)}
+
+/* roadmap pages -------------------------------------------------------- */
+.tl-node{font:600 var(--term-mono-sm) var(--mono)}
+.tl-body h3{font:600 1.06rem var(--mono);letter-spacing:-.01em}
+.tl-learn{font-family:var(--font);font-size:.93rem;line-height:1.65}
+.tl-name{font:600 .93rem var(--mono);letter-spacing:-.01em}
+.tl-res p{font-family:var(--font)}
+.tl-check p{font-family:var(--font)}
+.tl-check-label{font:600 var(--term-mono-xs) var(--mono)}
+.tl-tag{font:var(--term-mono-xs) var(--mono)}
+.rm-kicker{font:var(--term-mono-xs) var(--mono)}
+.rm-meta{font:var(--term-mono-sm) var(--mono)}
+.rm-card h3{font-family:var(--font)}
+
+/* buttons and footer --------------------------------------------------- */
+.btn{font:600 var(--term-mono-md) var(--mono);letter-spacing:0}
+.footer-col h3{font:600 var(--term-mono-xs) var(--mono);letter-spacing:.12em}
+.footer-col a{font:var(--term-mono-sm) var(--mono);color:var(--muted)}
+.footer-about{font-family:var(--font)}
+.footer-bottom{font:var(--term-mono-xs) var(--mono)}
+.footer-brand span{font-family:var(--mono)}
+.socials a{font:var(--term-mono-sm) var(--mono)}
+.search input{font:var(--term-mono) var(--mono)}
+.search-inner a strong{font-family:var(--mono)}
+.search-inner a span{font:var(--term-mono-sm) var(--mono)}
+
+@media(max-width:760px){
+  .cmdbar{font-size:11.5px;padding-top:13px;gap:7px}
+  .page-head h1{font-size:clamp(1.4rem,6.4vw,1.8rem)}
+  .section-title{font-size:1.14rem}
+  .idx-row{grid-template-columns:36px minmax(0,1fr) auto;gap:12px}
+  .listing-row{grid-template-columns:32px minmax(0,1fr);gap:12px}
+  .mast-prompt{font-size:11px}
+  .article h1{font-size:1.4rem}
+  .article .body h2{font-size:1.06rem}
+}
