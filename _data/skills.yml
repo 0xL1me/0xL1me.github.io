@@ -1,5 +1,0 @@
-- group: "Programming"
-  items: ["Python", "Bash", "SQL", "HTML", "CSS", "JavaScript", "PHP"]
-
-- group: "Cybersecurity"
-  items: ["Web Penetration Testing", "Active Directory Penetration Testing", "Network Penetration Testing", "Linux", "OWASP"]
