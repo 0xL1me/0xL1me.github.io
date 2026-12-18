@@ -4,163 +4,169 @@ title: Home
 nav: home
 description: "Ahmed Elkaliny (0xL1me) — penetration testing, application security and AI security. Projects, notes and writeups."
 ---
-<section class="hero">
-  <div class="shell">
-    <div class="hero-grid">
+<section class="shell lead">
+  <div>
+    <p class="kicker">Penetration testing · Application security · AI security</p>
+    <h1>Breaking things to<br><em>understand them.</em></h1>
+    <p class="lede">I'm Ahmed Elkaliny, a Computer Science student at Tanta University. I test web apps, networks and Active Directory in authorized labs, and build small tools that make security work repeatable.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="/projects/">See my projects</a>
+      <a class="btn btn-ghost" href="/resources/roadmaps/">Open the roadmaps</a>
+    </div>
+    <div class="lead-stats">
+      <div><b>{{ site.data.projects | size }}</b><span>Projects</span></div>
+      <div><b>{{ site.data.roadmaps | size }}</b><span>Roadmaps</span></div>
+      <div><b>{{ site.data.resources | size }}</b><span>Resources</span></div>
+      <div><b>{{ site.posts | size }}</b><span>Writeups</span></div>
+    </div>
+  </div>
+  <div>
+    <div class="idx-head">Start here</div>
+    <div class="idx">
+      {% assign latest = site.posts.first %}
+      <a class="idx-row" href="{{ latest.url | default: '/writeups/welcome/' }}">
+        <span class="idx-num">01</span>
+        <span>
+          <span class="idx-title">{{ latest.title | default: "Welcome to my blog" }}</span>
+          <span class="idx-sub">Latest writeup · {{ latest.date | date: "%b %d, %Y" | default: "Dec 17, 2026" }}</span>
+        </span>
+        <span class="idx-go">→</span>
+      </a>
+      <a class="idx-row" href="/resources/roadmaps/">
+        <span class="idx-num">02</span>
+        <span>
+          <span class="idx-title">Roadmaps</span>
+          <span class="idx-sub">{{ site.data.roadmaps | size }} paths · {{ site.data.resources | size }} resources</span>
+        </span>
+        <span class="idx-go">→</span>
+      </a>
+      <a class="idx-row" href="/writeups/">
+        <span class="idx-num">03</span>
+        <span>
+          <span class="idx-title">Writeups</span>
+          <span class="idx-sub">Lab notes and walkthroughs</span>
+        </span>
+        <span class="idx-go">→</span>
+      </a>
+      <a class="idx-row" href="/projects/">
+        <span class="idx-num">04</span>
+        <span>
+          <span class="idx-title">Projects</span>
+          <span class="idx-sub">Tools, labs and design work</span>
+        </span>
+        <span class="idx-go">→</span>
+      </a>
+      <a class="idx-row" href="/about/">
+        <span class="idx-num">05</span>
+        <span>
+          <span class="idx-title">About</span>
+          <span class="idx-sub">Who I am · CV · contact</span>
+        </span>
+        <span class="idx-go">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="shell band">
+  <div class="band-head">
+    <span class="idx-num">01</span>
+    <h2>Writeups</h2>
+    <a href="/writeups/">All writeups →</a>
+  </div>
+  <div class="listing">
+    {% for post in site.posts limit:3 %}
+    <a class="listing-row" href="{{ post.url }}">
+      <span class="idx-num">0{{ forloop.index }}</span>
+      <span>
+        <h3>{{ post.title }}</h3>
+        <p>{{ post.description | default: post.excerpt | strip_html | truncate: 130 }}</p>
+      </span>
+      <span class="listing-meta">{{ post.date | date: "%b %d, %Y" }}<br>{{ post.content | number_of_words | divided_by: 200 | at_least: 1 }} min</span>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="shell band">
+  <div class="band-head">
+    <span class="idx-num">02</span>
+    <h2>Selected projects</h2>
+    <a href="/projects/">All {{ site.data.projects | size }} projects →</a>
+  </div>
+  <div class="listing">
+    {% for p in site.data.projects limit:4 %}
+    <a class="listing-row" href="/projects/">
+      <span class="idx-num">{{ p.num }}</span>
+      <span>
+        <h3>{{ p.title }}</h3>
+        <p>{{ p.desc | truncate: 130 }}</p>
+      </span>
+      <span class="listing-meta">{{ p.label }}<br>{{ p.tech }}</span>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="shell band">
+  <div class="band-head">
+    <span class="idx-num">03</span>
+    <h2>Experience</h2>
+    <a href="/experience/">Full history →</a>
+  </div>
+  <div class="rows">
+    {% for e in site.data.experience limit:3 %}
+    <div class="row">
       <div>
-        <p class="kicker">Penetration testing · Application security · AI security</p>
-        <h1>Breaking things to<br><em>understand them.</em></h1>
-        <p class="lede">I'm Ahmed Elkaliny, a Computer Science student at Tanta University. I test web apps, networks and Active Directory in authorized labs, and build small tools that make security work repeatable.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="/projects/">See my projects</a>
-          <a class="btn btn-ghost" href="/writeups/">Read the writeups</a>
-        </div>
-        <button class="hero-search search-trigger" type="button" aria-label="Search the site">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
-          <span>Search</span><kbd>Ctrl K</kbd>
-        </button>
-        <div class="stats">
-          <div><b>{{ site.data.projects | size }}</b><span>Projects</span></div>
-          <div><b>3</b><span>Internships</span></div>
-          <div><b>{{ site.posts | size }}</b><span>Writeups</span></div>
-        </div>
+        <h3>{{ e.role }}</h3>
+        <p>{{ e.desc }}</p>
       </div>
-      <div class="hero-feature">
-        {% assign latest = site.posts.first %}
-        <a class="cover" href="{{ latest.url | default: '/writeups/welcome/' }}">
-          <div class="cover-top"><span>&gt; 0xL1me_</span><span>Latest writeup</span></div>
-          <div class="cover-body">
-            <div class="cover-part">{{ latest.date | date: "%b %d, %Y" }}</div>
-            <div class="cover-title">{{ latest.title | default: "Welcome to my blog" }}</div>
-          </div>
-          <div class="cover-num">01</div>
-          <div class="cover-foot"><span>Ahmed Elkaliny</span><span class="rule"></span><span>Notes</span></div>
-        </a>
-        <div class="hero-feature-meta">
-          <span>Latest · {{ latest.date | date: "%b %d, %Y" | default: "Dec 17, 2026" }}</span>
-          <a href="{{ latest.url | default: '/writeups/welcome/' }}">Read the writeup →</a>
-        </div>
+      <div class="row-meta"><span class="org">{{ e.org }}</span>{{ e.period }}</div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="shell band" id="about">
+  <div class="band-head">
+    <span class="idx-num">04</span>
+    <h2>About</h2>
+    <a href="/about/">More about me →</a>
+  </div>
+  <div class="about" style="border:0;padding:24px 0 0;background:transparent">
+    <img class="avatar" src="https://github.com/0xL1me.png" alt="Ahmed Elkaliny" width="104" height="104" loading="lazy">
+    <div>
+      <h2>Ahmed Elkaliny</h2>
+      <p>Third-year Computer Science student at Tanta University, focused on penetration testing and application security, with a growing interest in LLM security. I like understanding how systems work, finding where they break in authorized environments, and turning what I learn into notes other people can use.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="/about/">More about me</a>
+        <a class="btn btn-ghost" href="https://ahmed-portfolio-ten-rho.vercel.app/Ahmed-Elkaliny-CV.pdf">Download CV</a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section">
-  <div class="shell">
-    <div class="section-head">
-      <h2 class="section-title">Latest writeups</h2>
-      <a class="section-link" href="/writeups/">All writeups →</a>
-    </div>
-    <div class="grid-3">
-      {% for post in site.posts limit:3 %}
-      <article class="card">
-        <a class="cover" href="{{ post.url }}">
-          <div class="cover-top"><span>&gt; 0xL1me_</span><span>{{ post.categories | first | default: "Notes" }}</span></div>
-          <div class="cover-body">
-            <div class="cover-part">{{ post.date | date: "%b %d, %Y" }}</div>
-            <div class="cover-title">{{ post.title }}</div>
-          </div>
-          <div class="cover-num">0{{ forloop.index }}</div>
-          <div class="cover-foot"><span>Ahmed Elkaliny</span><span class="rule"></span><span>Notes</span></div>
-        </a>
-        <div class="card-body">
-          <div class="card-label">{{ post.categories | first | default: "Notes" }}</div>
-          <h3 class="card-title"><a href="{{ post.url }}">{{ post.title }}</a></h3>
-          <p class="card-desc">{{ post.description | default: post.excerpt | strip_html | truncate: 120 }}</p>
-          <div class="card-meta"><span>{{ post.date | date: "%b %d, %Y" }}</span><span class="dot"></span><span>{{ post.content | number_of_words | divided_by: 200 | at_least: 1 }} min read</span></div>
-        </div>
-      </article>
-      {% endfor %}
-    </div>
+<section class="shell band" id="contact">
+  <div class="band-head">
+    <span class="idx-num">05</span>
+    <h2>Contact</h2>
+    <a href="/contact/">All the ways to reach me →</a>
   </div>
-</section>
-
-<section class="section">
-  <div class="shell">
-    <div class="section-head">
-      <h2 class="section-title">Selected projects</h2>
-      <a class="section-link" href="/projects/">All projects →</a>
-    </div>
-    <div class="grid-3">
-      {% for p in site.data.projects limit:3 %}
-      <article class="card">
-        <div class="cover">
-          <div class="cover-top"><span>&gt; 0xL1me_</span><span>{{ p.cover_tag }}</span></div>
-          <div class="cover-body"><div class="cover-part">Project {{ p.num }}</div><div class="cover-title">{{ p.title }}</div></div>
-          <div class="cover-num">{{ p.num }}</div>
-          <div class="cover-foot"><span>{{ p.tech }}</span><span class="rule"></span><span>{{ p.foot_tag }}</span></div>
-        </div>
-        <div class="card-body">
-          <div class="card-label">{{ p.label }}</div>
-          <h3 class="card-title">{{ p.title }}</h3>
-          <p class="card-desc">{{ p.desc }}</p>
-          <div class="card-links">
-            {% for l in p.links %}<a href="{{ l.href }}">{{ l.label }}</a>{% endfor %}
-            {% if p.note %}<span class="mono" style="color:var(--faint)">{{ p.note }}</span>{% endif %}
-          </div>
-        </div>
-      </article>
-      {% endfor %}
-    </div>
-    <div class="center-more"><a class="btn btn-ghost" href="/projects/">Browse all {{ site.data.projects | size }} projects</a></div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="shell">
-    <div class="section-head">
-      <h2 class="section-title">Experience</h2>
-      <a class="section-link" href="/experience/">Full experience →</a>
-    </div>
-    <div class="rows">
-      {% for e in site.data.experience limit:3 %}
-      <div class="row">
-        <div>
-          <h3>{{ e.role }}</h3>
-          <p>{{ e.desc }}</p>
-        </div>
-        <div class="row-meta"><span class="org">{{ e.org }}</span>{{ e.period }}</div>
-      </div>
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
-<section class="section" id="about">
-  <div class="shell">
-    <div class="about">
-      <img class="avatar" src="https://github.com/0xL1me.png" alt="Ahmed Elkaliny" width="104" height="104" loading="lazy">
-      <div>
-        <h2>Ahmed Elkaliny</h2>
-        <p>Third-year Computer Science student at Tanta University, focused on penetration testing and application security, with a growing interest in LLM security. I like understanding how systems work, finding where they break in authorized environments, and turning what I learn into notes other people can use.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="/about/">More about me</a>
-          <a class="btn btn-ghost" href="https://ahmed-portfolio-ten-rho.vercel.app/Ahmed-Elkaliny-CV.pdf">Download CV</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="contact">
-  <div class="shell">
-    <div class="grid-2">
-      <article class="card">
-        <div class="card-body">
-          <div class="card-label">Work</div>
-          <h3 class="card-title">Open to security roles and internships</h3>
-          <p class="card-desc">Looking for penetration testing, SOC or IT support work where I can keep learning on real systems.</p>
-          <div class="card-links"><a href="mailto:ahmedelkaliny832@gmail.com">Email me ↗</a><a href="https://www.linkedin.com/in/ahmedelkaliny">LinkedIn ↗</a></div>
-        </div>
-      </article>
-      <article class="card">
-        <div class="card-body">
-          <div class="card-label">Notes</div>
-          <h3 class="card-title">Writeups and lab notes</h3>
-          <p class="card-desc">What I build, what breaks, and what I learned fixing it. Practice only on systems I own or am authorized to test.</p>
-          <div class="card-links"><a href="/contact/">All the ways to reach me ↗</a></div>
-        </div>
-      </article>
-    </div>
+  <div class="idx">
+    <a class="idx-row" href="mailto:ahmedelkaliny832@gmail.com">
+      <span class="idx-num">01</span>
+      <span><span class="idx-title">Email</span><span class="idx-sub">ahmedelkaliny832@gmail.com</span></span>
+      <span class="idx-go">↗</span>
+    </a>
+    <a class="idx-row" href="https://www.linkedin.com/in/ahmedelkaliny">
+      <span class="idx-num">02</span>
+      <span><span class="idx-title">LinkedIn</span><span class="idx-sub">Open to security roles and internships</span></span>
+      <span class="idx-go">↗</span>
+    </a>
+    <a class="idx-row" href="https://github.com/0xL1me">
+      <span class="idx-num">03</span>
+      <span><span class="idx-title">GitHub</span><span class="idx-sub">Tools and lab work</span></span>
+      <span class="idx-go">↗</span>
+    </a>
   </div>
 </section>
