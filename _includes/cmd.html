@@ -1,0 +1,22 @@
+{%- comment -%}
+One prompt line per page. The strings live in _data/terminal.yml.
+The command is chosen from the page layout or URL; anything unmatched falls back to the home command.
+{%- endcomment -%}
+{%- assign t = site.data.terminal -%}
+{%- assign u = page.url -%}
+{%- if page.layout == 'post' -%}{%- assign key = 'post' -%}
+{%- elsif page.layout == 'roadmap' -%}{%- assign key = 'roadmap' -%}
+{%- elsif u == '/' -%}{%- assign key = 'home' -%}
+{%- elsif u contains '/resources/roadmaps/' -%}{%- assign key = 'roadmaps' -%}
+{%- elsif u contains '/resources/' -%}{%- assign key = 'resources' -%}
+{%- elsif u contains '/writeups/' -%}{%- assign key = 'writeups' -%}
+{%- elsif u contains '/projects/' -%}{%- assign key = 'projects' -%}
+{%- elsif u contains '/experience/' -%}{%- assign key = 'experience' -%}
+{%- elsif u contains '/about/' -%}{%- assign key = 'about' -%}
+{%- elsif u contains '/contact/' -%}{%- assign key = 'contact' -%}
+{%- else -%}{%- assign key = 'home' -%}
+{%- endif -%}
+{%- assign cmd = t.cmds[key] -%}
+{%- if key == 'post' -%}{%- assign cmd = cmd | append: page.slug | append: '.md' -%}{%- endif -%}
+{%- if key == 'roadmap' -%}{%- assign cmd = cmd | append: page.roadmap | append: '.roadmap' -%}{%- endif -%}
+<div class="shell cmdbar"><span class="ps1">{{ t.ps1 }}</span><span class="cmd">{{ cmd }}</span></div>
