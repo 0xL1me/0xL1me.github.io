@@ -482,9 +482,10 @@ html[data-mode="light"] .tl-node{color:var(--accent);background:var(--surface)}
 
 .idx{border-top:1px solid var(--border-strong)}
 .idx-head{font:600 10.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--faint);padding:9px 0 0}
-.idx-row{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:14px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--border)}
+.idx-row{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:14px;align-items:start;padding:14px 0;border-bottom:1px solid var(--border)}
 .idx-row:hover .idx-title{color:var(--accent)}
 .idx-num{font:11.5px var(--mono);color:var(--faint)}
+.idx-title,.idx-sub{display:block}
 .idx-title{font-size:1rem;font-weight:650;letter-spacing:-.015em;color:var(--text)}
 .idx-sub{font:11.5px var(--mono);color:var(--muted);margin-top:4px}
 .idx-go{font:12px var(--mono);color:var(--accent);white-space:nowrap}
