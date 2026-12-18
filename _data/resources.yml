@@ -1174,13 +1174,6 @@
   group: books
   roadmaps:
   - reverse-engineering
-- name: FahemSec — Essentials roadmap
-  desc: A stage-by-stage roadmap of the foundations, with topic lists for each stage.
-  href: https://fahemsec.com/roadmaps/essentials
-  tag: Docs
-  group: docs
-  roadmaps:
-  - essentials
 - name: The Python Tutorial
   desc: 'The official Python tutorial: syntax, data structures, modules and error handling.'
   href: https://docs.python.org/3/tutorial/
@@ -1206,13 +1199,6 @@
   - web-security
   - web-security
   - web-security
-- name: FahemSec — Web security roadmap
-  desc: A stage-by-stage web security roadmap, from fundamentals to practical labs.
-  href: https://fahemsec.com/roadmaps/web-security
-  tag: Docs
-  group: docs
-  roadmaps:
-  - web-security
 - name: OWASP Cheat Sheets
   desc: Concise, practical guidance for preventing each class of flaw.
   href: https://cheatsheetseries.owasp.org/
@@ -1227,13 +1213,6 @@
   group: docs
   roadmaps:
   - web-security
-- name: FahemSec — Network pentesting roadmap
-  desc: A stage-by-stage network pentesting roadmap, scanning to reporting.
-  href: https://fahemsec.com/roadmaps/network-pentesting
-  tag: Docs
-  group: docs
-  roadmaps:
-  - network-pentesting
 - name: Nmap reference guide
   desc: The complete option reference for Nmap.
   href: https://nmap.org/book/man.html
@@ -1265,13 +1244,6 @@
 - name: AD DS overview
   desc: Microsoft's own explanation of what Active Directory Domain Services is.
   href: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview
-  tag: Docs
-  group: docs
-  roadmaps:
-  - active-directory
-- name: FahemSec — Active Directory roadmap
-  desc: A thirteen-stage AD roadmap built around graph-based attack paths.
-  href: https://fahemsec.com/roadmaps/active-directory
   tag: Docs
   group: docs
   roadmaps:
@@ -1325,20 +1297,6 @@
   group: docs
   roadmaps:
   - active-directory
-- name: FahemSec — Binary exploitation roadmap
-  desc: A three-stage roadmap through memory corruption and kernel work.
-  href: https://fahemsec.com/roadmaps/exploitation
-  tag: Docs
-  group: docs
-  roadmaps:
-  - exploitation
-- name: FahemSec — Incident response roadmap
-  desc: A long IR roadmap covering evidence, tooling and response process.
-  href: https://fahemsec.com/roadmaps/incident-response
-  tag: Docs
-  group: docs
-  roadmaps:
-  - incident-response
 - name: Velociraptor
   desc: Endpoint visibility and hunting at fleet scale.
   href: https://docs.velociraptor.app/
@@ -1443,13 +1401,6 @@
   - ios-pentesting
   - ios-pentesting
   - ios-pentesting
-- name: FahemSec — Android security roadmap
-  desc: A stage-by-stage Android roadmap from fundamentals to runtime manipulation.
-  href: https://fahemsec.com/roadmaps/android-security
-  tag: Docs
-  group: docs
-  roadmaps:
-  - android-security
 - name: Frida documentation
   desc: 'Dynamic instrumentation: hooking, scripting and the JavaScript API.'
   href: https://frida.re/docs/home/
@@ -1479,13 +1430,6 @@
   group: docs
   roadmaps:
   - android-security
-- name: FahemSec — Cloud pentesting roadmap
-  desc: A provider-by-provider cloud offensive roadmap for AWS, Azure and GCP.
-  href: https://fahemsec.com/roadmaps/cloud-security
-  tag: Docs
-  group: docs
-  roadmaps:
-  - cloud-security
 - name: AWS Well-Architected — Security Pillar
   desc: The design checklist for building and reviewing AWS security.
   href: https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html
@@ -1551,13 +1495,6 @@
   group: docs
   roadmaps:
   - cloud-security
-- name: FahemSec — Cryptography roadmap
-  desc: A roadmap through modular arithmetic, ciphers, RSA, DH and elliptic curves.
-  href: https://fahemsec.com/roadmaps/cryptography
-  tag: Docs
-  group: docs
-  roadmaps:
-  - cryptography
 - name: ECC attacks
   desc: A worked catalogue of elliptic curve attack implementations.
   href: https://github.com/elikaski/ECC_Attacks/blob/main/README.md
@@ -1565,13 +1502,6 @@
   group: docs
   roadmaps:
   - cryptography
-- name: FahemSec — Desktop pentesting roadmap
-  desc: 'A roadmap for thick-client work: static, dynamic and runtime manipulation.'
-  href: https://fahemsec.com/roadmaps/desktop-app-pentesting
-  tag: Docs
-  group: docs
-  roadmaps:
-  - desktop-app-pentesting
 - name: OWASP Desktop App Security Top 10
   desc: The risk list specific to desktop and thick-client applications.
   href: https://owasp.org/www-project-desktop-app-security-top-10/
@@ -1596,13 +1526,6 @@
 - name: Programming with Objective-C
   desc: Apple's archived guide to the language most older iOS code is written in.
   href: https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/
-  tag: Docs
-  group: docs
-  roadmaps:
-  - ios-pentesting
-- name: FahemSec — iOS security roadmap
-  desc: A ten-stage iOS roadmap from Swift to binary patching and Frida.
-  href: https://fahemsec.com/roadmaps/ios-pentesting
   tag: Docs
   group: docs
   roadmaps:
@@ -1719,13 +1642,6 @@
   - osint
   - osint
   - osint
-- name: FahemSec — OSINT roadmap
-  desc: A roadmap across search, geolocation, social media, leaks and blockchain.
-  href: https://fahemsec.com/roadmaps/osint
-  tag: Docs
-  group: docs
-  roadmaps:
-  - osint
 - name: Malpedia
   desc: Malware family encyclopedia with references and YARA rules.
   href: https://malpedia.caad.fkie.fraunhofer.de/
@@ -1757,13 +1673,6 @@
 - name: Split-Code external blogs
   desc: A curated list of reverse engineering blogs worth following.
   href: https://www.split-code.com/external_blogs.html
-  tag: Docs
-  group: docs
-  roadmaps:
-  - reverse-engineering
-- name: FahemSec — Reverse engineering roadmap
-  desc: A roadmap from C and assembly to malware analysis and tooling.
-  href: https://fahemsec.com/roadmaps/reverse-engineering
   tag: Docs
   group: docs
   roadmaps:
@@ -1920,13 +1829,6 @@
   group: docs
   roadmaps:
   - ai-llm-security
-- name: FahemSec — cybersecurity domains
-  desc: A video overview of what each security role actually does all day.
-  href: https://fahemsec.com/course/6
-  tag: Video
-  group: blogs
-  roadmaps:
-  - essentials
 - name: HackTricks
   desc: The community methodology wiki for pentesting almost anything.
   href: https://book.hacktricks.wiki/
