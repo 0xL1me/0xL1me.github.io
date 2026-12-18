@@ -1,0 +1,64 @@
+---
+layout: default
+title: Resources
+nav: resources
+description: "Cybersecurity resources I use: tools, courses, labs and practice platforms, books, and blogs and channels."
+---
+<section class="page-head" id="top">
+  <div class="shell">
+    <p class="kicker">Library</p>
+    <h1>Resources</h1>
+    <p>The tools, courses, labs, books and channels I actually use for cybersecurity. Everything is grouped by what it is for, so you can jump to the kind of thing you need instead of scrolling a wall of links.</p>
+  </div>
+</section>
+
+{% assign groups = site.data.resources %}
+{% assign total = 0 %}
+{% for g in groups %}{% assign total = total | plus: g.items.size %}{% endfor %}
+
+{% if total == 0 %}
+<section class="section res-nav">
+  <div class="shell">
+    <div class="empty-state">
+      <span class="mono">0 entries</span>
+      <h3>Nothing listed yet</h3>
+      <p>This page is still being built. Each group below gets its own row of cards, and anything added shows up here straight away.</p>
+      <ul class="chips">
+        {% for g in groups %}<li>{{ g.title }}</li>{% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+{% else %}
+<section class="section res-nav">
+  <div class="shell">
+    <ul class="chips res-jump">
+      {% for g in groups %}{% if g.items.size > 0 %}<li><a href="#{{ g.slug }}">{{ g.title }}</a></li>{% endif %}{% endfor %}
+    </ul>
+  </div>
+</section>
+{% endif %}
+
+{% for g in groups %}{% if g.items.size > 0 %}
+<section class="section" id="{{ g.slug }}">
+  <div class="shell">
+    <div class="section-head">
+      <h2 class="section-title">{{ g.title }}</h2>
+      <a class="section-link" href="#top">Back to top ↑</a>
+    </div>
+    {% if g.blurb %}<p class="section-note">{{ g.blurb }}</p>{% endif %}
+    <div class="grid-3">
+      {% for r in g.items %}
+      <article class="card">
+        <div class="card-body">
+          <div class="card-label">{{ g.title }}{% if r.tag %} · {{ r.tag }}{% endif %}</div>
+          <h3 class="card-title">{% if r.href %}<a href="{{ r.href }}" target="_blank" rel="noopener">{{ r.name }}</a>{% else %}{{ r.name }}{% endif %}</h3>
+          {% if r.desc %}<p class="card-desc">{{ r.desc }}</p>{% endif %}
+          {% if r.href %}<div class="card-links"><a href="{{ r.href }}" target="_blank" rel="noopener">Visit ↗</a></div>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}{% endfor %}
