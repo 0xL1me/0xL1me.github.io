@@ -22,16 +22,16 @@ description: "Seven ordered roadmaps for cybersecurity, from foundations to AI a
 
 <section class="section">
   <div class="shell">
-    <div class="rm-grid">
+    <div class="idx">
       {% for rm in site.data.roadmaps %}
       {% assign total = 0 %}{% for st in rm.stages %}{% assign total = total | plus: st.resources.size %}{% endfor %}
-      <a class="rm-card" href="/resources/roadmaps/{{ rm.slug }}/">
-        <span class="rm-kicker">{{ rm.kicker }}</span>
-        <h3>{{ rm.title }}</h3>
-        <p>{{ rm.blurb }}</p>
-        <span class="rm-nodes" aria-hidden="true">{% for st in rm.stages %}{% unless forloop.first %}<span class="rm-link"></span>{% endunless %}<span class="rm-node"></span>{% endfor %}</span>
-        <span class="rm-meta"><span>{{ rm.stages.size }} stages</span><span>{{ total }} resources</span><span>{{ rm.level }}</span></span>
-        <span class="rm-go">Open roadmap →</span>
+      <a class="idx-row" href="/resources/roadmaps/{{ rm.slug }}/">
+        <span class="idx-num">{{ forloop.index | prepend: "0" }}</span>
+        <span>
+          <span class="idx-title">{{ rm.title }}</span>
+          <span class="idx-sub">{{ rm.kicker }} · {{ rm.stages.size }} stages · {{ total }} resources · {{ rm.level }}</span>
+        </span>
+        <span class="idx-go">→</span>
       </a>
       {% endfor %}
     </div>
