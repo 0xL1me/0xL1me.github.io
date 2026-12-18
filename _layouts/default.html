@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/style.css?v=6">
+<link rel="stylesheet" href="/assets/css/style.css?v=7">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -40,6 +40,7 @@
       <a href="/writeups/" {% if page.nav == "writeups" %}class="on" aria-current="page"{% endif %}>Writeups</a>
       <a href="/projects/" {% if page.nav == "projects" %}class="on" aria-current="page"{% endif %}>Projects</a>
       <a href="/experience/" {% if page.nav == "experience" %}class="on" aria-current="page"{% endif %}>Experience</a>
+      <a href="/resources/" {% if page.nav == "resources" %}class="on" aria-current="page"{% endif %}>Resources</a>
       <a href="/about/" {% if page.nav == "about" %}class="on" aria-current="page"{% endif %}>About</a>
       <a href="/contact/" {% if page.nav == "contact" %}class="on" aria-current="page"{% endif %}>Contact</a>
     </nav>
@@ -61,6 +62,7 @@
     <a href="/writeups/">Writeups</a>
     <a href="/projects/">Projects</a>
     <a href="/experience/">Experience</a>
+    <a href="/resources/">Resources</a>
     <a href="/about/">About</a>
     <a href="/contact/">Contact</a>
   </div>
@@ -100,6 +102,7 @@
         <h3>Read</h3>
         <a href="/writeups/">All writeups</a>
         <a href="/writeups/welcome/">Latest writeup</a>
+        <a href="/resources/">Resources</a>
       </div>
       <div class="footer-col">
         <h3>Work</h3>
@@ -139,6 +142,7 @@
     {% endfor %}{t:"Projects",s:"Security and networking projects",u:"/projects/",k:"section"},
     {t:"Toolkit",s:"Tools and skills I work with",u:"/projects/#skills",k:"section"},
     {t:"Experience",s:"Teaching roles, internships and training",u:"/experience/",k:"section"},
+    {t:"Resources",s:"Tools, courses, labs, books and channels for cybersecurity",u:"/resources/",k:"section"},
     {t:"About",s:"Who I am",u:"/about/",k:"section"},
     {t:"Contact",s:"Email, GitHub, LinkedIn",u:"/contact/",k:"section"}
   ];
