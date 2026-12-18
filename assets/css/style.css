@@ -313,7 +313,7 @@ html[data-mode="light"] .article .body pre{background:#f3f0fa}
   .grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}
   .footer-grid{grid-template-columns:1fr 1fr}
 }
-@media(max-width:920px){
+@media(max-width:1024px){
   .nav{display:none}
   .menu-toggle{display:grid}
 }
@@ -373,4 +373,21 @@ html[data-mode="light"] .article .body pre{background:#f3f0fa}
   .contact-channel{padding:13px 14px;gap:11px}
   .channel-mark{width:40px;height:40px;border-radius:10px}
   .channel-name{font-size:15px}
+}
+
+/* resources */
+.res-nav{padding-bottom:26px}
+.res-jump li{padding:0}
+.res-jump li a{display:block;padding:5px 11px;color:inherit}
+.res-jump li:hover a{color:var(--accent)}
+.empty-state{
+  display:grid;justify-items:center;gap:12px;text-align:center;
+  padding:46px 24px;background:var(--surface);border:1px dashed var(--border-strong);border-radius:16px;
+}
+.empty-state .mono{font:12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.empty-state h3{font-size:1.15rem;font-weight:700;letter-spacing:-.02em}
+.empty-state p{color:var(--muted);font-size:.95rem;max-width:48ch}
+.empty-state .chips{justify-content:center;margin-top:4px}
+@media(max-width:760px){
+  .empty-state{padding:34px 18px}
 }
