@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/style.css?v=12">
+<link rel="stylesheet" href="/assets/css/style.css?v=13">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -36,6 +36,7 @@
         </svg>
         <span class="mast-name">0xL1me<span class="brand-cursor">_</span></span>
       </a>
+      <div class="mast-prompt"><span class="ps1">{{ site.data.terminal.ps1 }}</span><span class="cmd">{{ site.data.terminal.identity_cmd }}</span></div>
       <div class="mast-tag">Penetration testing · Application security · AI security</div>
     </div>
     <div class="mast-right">
@@ -73,6 +74,7 @@
 </header>
 
 <main id="main">
+{% include cmd.html %}
 {{ content }}
 </main>
 
