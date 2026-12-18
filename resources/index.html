@@ -2,44 +2,66 @@
 layout: default
 title: Resources
 nav: resources
-description: "Cybersecurity resources I use: tools, courses, labs and practice platforms, books, and blogs and channels."
+description: "A curated, hand-picked library of cybersecurity resources, grouped into courses, labs, tools, books, references and channels, with ordered roadmaps for seven fields."
 ---
-<section class="page-head" id="top">
+<section class="page-head">
   <div class="shell">
     <p class="kicker">Library</p>
     <h1>Resources</h1>
-    <p>The tools, courses, labs, books and channels I actually use for cybersecurity. Everything is grouped by what it is for, so you can jump to the kind of thing you need instead of scrolling a wall of links.</p>
+    <p>A curated, hand-picked library of cybersecurity resources: courses, labs, tools, books, references and channels, grouped by what they are for. Every link was checked before it went in, and the roadmaps put them in the order to work through them.</p>
   </div>
 </section>
 
-{% assign groups = site.data.resources %}
-{% assign total = 0 %}
-{% for g in groups %}{% assign total = total | plus: g.items.size %}{% endfor %}
+<section class="section">
+  <div class="shell">
+    <div class="section-head">
+      <h2 class="section-title">Roadmaps</h2>
+      <a class="section-link" href="/resources/roadmaps/">All roadmaps</a>
+    </div>
+    <p class="section-note">Ordered stages from zero to job-ready, with a checkpoint at every stage.</p>
+    <div class="rm-grid">
+      {% for rm in site.data.roadmaps %}
+      {% assign total = 0 %}{% for st in rm.stages %}{% assign total = total | plus: st.resources.size %}{% endfor %}
+      <a class="rm-card" href="/resources/roadmaps/{{ rm.slug }}/">
+        <span class="rm-kicker">{{ rm.kicker }}</span>
+        <h3>{{ rm.title }}</h3>
+        <p>{{ rm.blurb }}</p>
+        <span class="rm-nodes" aria-hidden="true">{% for st in rm.stages %}{% unless forloop.first %}<span class="rm-link"></span>{% endunless %}<span class="rm-node"></span>{% endfor %}</span>
+        <span class="rm-meta"><span>{{ rm.stages.size }} stages</span><span>{{ total }} resources</span></span>
+        <span class="rm-go">Open roadmap →</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
 
-{% if total == 0 %}
+{% assign total_items = site.data.resources.size %}
+{% if total_items == 0 %}
 <section class="section res-nav">
   <div class="shell">
     <div class="empty-state">
       <span class="mono">0 entries</span>
       <h3>Nothing listed yet</h3>
-      <p>This page is still being built. Each group below gets its own row of cards, and anything added shows up here straight away.</p>
-      <ul class="chips">
-        {% for g in groups %}<li>{{ g.title }}</li>{% endfor %}
-      </ul>
+      <p>The library is empty right now. Entries added to the data file appear here straight away.</p>
     </div>
   </div>
 </section>
 {% else %}
 <section class="section res-nav">
   <div class="shell">
+    <div class="section-head">
+      <h2 class="section-title">The library</h2>
+      <span class="section-link" style="color:var(--muted);font-weight:500">{{ total_items }} entries</span>
+    </div>
     <ul class="chips res-jump">
-      {% for g in groups %}{% if g.items.size > 0 %}<li><a href="#{{ g.slug }}">{{ g.title }}</a></li>{% endif %}{% endfor %}
+      {% for g in site.data.resource_groups %}{% assign gi = site.data.resources | where: "group", g.slug %}{% if gi.size > 0 %}<li><a href="#{{ g.slug }}">{{ g.title }}</a></li>{% endif %}{% endfor %}
     </ul>
   </div>
 </section>
-{% endif %}
 
-{% for g in groups %}{% if g.items.size > 0 %}
+{% for g in site.data.resource_groups %}
+{% assign items = site.data.resources | where: "group", g.slug %}
+{% if items.size > 0 %}
 <section class="section" id="{{ g.slug }}">
   <div class="shell">
     <div class="section-head">
@@ -48,17 +70,22 @@ description: "Cybersecurity resources I use: tools, courses, labs and practice p
     </div>
     {% if g.blurb %}<p class="section-note">{{ g.blurb }}</p>{% endif %}
     <div class="grid-3">
-      {% for r in g.items %}
+      {% for r in items %}
       <article class="card">
         <div class="card-body">
-          <div class="card-label">{{ g.title }}{% if r.tag %} · {{ r.tag }}{% endif %}</div>
-          <h3 class="card-title">{% if r.href %}<a href="{{ r.href }}" target="_blank" rel="noopener">{{ r.name }}</a>{% else %}{{ r.name }}{% endif %}</h3>
-          {% if r.desc %}<p class="card-desc">{{ r.desc }}</p>{% endif %}
-          {% if r.href %}<div class="card-links"><a href="{{ r.href }}" target="_blank" rel="noopener">Visit ↗</a></div>{% endif %}
+          <div class="card-label">{{ r.tag }}</div>
+          <h3 class="card-title"><a href="{{ r.href }}" target="_blank" rel="noopener">{{ r.name }}</a></h3>
+          <p class="card-desc">{{ r.desc }}</p>
+          <div class="card-links">
+            <a href="{{ r.href }}" target="_blank" rel="noopener">Visit ↗</a>
+            {% for s in r.roadmaps %}{% assign rmn = site.data.roadmaps | where: "slug", s | first %}<a href="/resources/roadmaps/{{ s }}/">{{ rmn.title }} →</a>{% endfor %}
+          </div>
         </div>
       </article>
       {% endfor %}
     </div>
   </div>
 </section>
-{% endif %}{% endfor %}
+{% endif %}
+{% endfor %}
+{% endif %}
