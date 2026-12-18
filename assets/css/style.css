@@ -517,3 +517,7 @@ html[data-mode="light"] .tl-node{color:var(--accent);background:var(--surface)}
   .listing-meta{grid-column:2;text-align:left;margin-top:6px}
   .lead-stats{gap:26px}
 }
+
+@media(max-width:1024px){
+  .shell{padding-left:20px;padding-right:20px}
+}
