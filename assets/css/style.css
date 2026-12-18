@@ -674,7 +674,7 @@ html[data-mode="light"] .tl-node{color:var(--accent);background:var(--surface)}
   .mast-ident{display:contents}
   .mast-brand{grid-area:1/1;align-self:center}
   .mast-right{grid-area:1/2;justify-self:end}
-  .mast-prompt{grid-area:2/1/-1;margin-top:9px}
-  .mast-tag{grid-area:3/1/-1}
+  .mast-prompt{grid-row:2;grid-column:1/-1;margin-top:9px}
+  .mast-tag{grid-row:3;grid-column:1/-1}
 }
 .about p+p{margin-top:10px}
