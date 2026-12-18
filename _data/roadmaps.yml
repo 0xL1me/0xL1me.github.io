@@ -1,43 +1,13 @@
-- slug: foundations
-  title: Foundations
+- slug: essentials
+  title: Essentials
   kicker: Start here
   level: No experience needed
-  blurb: How computers, networks and code actually work. Every other path on this site assumes this, so do it properly before you pick a specialism.
+  blurb: 'The ground floor: networking, operating systems, one programming language, the basics of cryptography and the vocabulary you will use for everything after this.'
   stages:
   - n: 1
-    title: How a computer actually runs
-    learn: Processes, memory, filesystems, users and permissions. You should be able to say what happens between typing a command and seeing output, and work on a Linux box without a mouse.
-    checkpoint: 'Install a Linux VM and do a week of normal work in the terminal: create, move and chmod files, then write a Bash script that backs up a folder and logs what it copied.'
-    resources:
-    - name: The Linux Command Line
-      desc: 'William Shotts''s book, free in full: the shell, files, permissions and scripting.'
-      href: https://linuxcommand.org/tlcl.php
-      tag: Book
-      group: books
-    - name: MIT Missing Semester
-      desc: MIT's short course on the shell, git, debugging and the tooling every developer needs.
-      href: https://missing.csail.mit.edu/
-      tag: Course
-      group: courses
-    - name: OverTheWire — Bandit
-      desc: 'The Linux wargame: 34 levels of shell, files, permissions and SSH.'
-      href: https://overthewire.org/wargames/bandit/
-      tag: Lab
-      group: labs
-    - name: Julia Evans
-      desc: Julia Evans on debugging, networking and systems, with illustrated zines.
-      href: https://jvns.ca/
-      tag: Blog
-      group: blogs
-    - name: Open Security Training
-      desc: Free university-grade courses on x86, exploitation, reverse engineering and forensics.
-      href: https://opensecuritytraining.info/
-      tag: Course
-      group: courses
-  - n: 2
-    title: Networks, from cable to HTTP
-    learn: IP addressing and subnets, TCP and UDP, DNS, and what HTTP actually puts on the wire. The goal is to read a capture and name every step without help.
-    checkpoint: Capture your own traffic in Wireshark while loading a site, then annotate the DNS lookup, TCP handshake, TLS negotiation and HTTP request. One page, one screenshot per step.
+    title: Networks and addressing
+    learn: 'How traffic moves: LAN, WAN and VLANs, public and private addresses, subnets, and what routers, switches, firewalls and IDS actually do. Plus how DHCP hands out an address and how DNS turns a name into one.'
+    checkpoint: Draw one page load on your own network from device to server, naming every hop, every address and every protocol involved.
     resources:
     - name: Cisco Networking Basics
       desc: 'Cisco''s free introduction to how devices talk: addressing, protocols and the OSI model.'
@@ -54,54 +24,64 @@
       href: https://www.professormesser.com/network-plus/n10-009/n10-009-video/n10-009-training-course/
       tag: Course
       group: courses
-    - name: NetworkChuck
-      desc: Hands-on networking, Linux and certification videos for beginners.
-      href: https://www.youtube.com/@NetworkChuck
-      tag: Video
-      group: blogs
-    - name: David Bombal
-      desc: Networking, certifications and security career interviews.
-      href: https://www.youtube.com/@davidbombal
-      tag: Video
-      group: blogs
+    - name: FahemSec — Essentials roadmap
+      desc: A stage-by-stage roadmap of the foundations, with topic lists for each stage.
+      href: https://fahemsec.com/roadmaps/essentials
+      tag: Docs
+      group: docs
+  - n: 2
+    title: Operating systems
+    learn: 'Linux and Windows from the inside: users and groups, permissions, processes, the filesystem, package management and the shell. You need to move around a machine without a mouse.'
+    checkpoint: 'On a fresh Linux VM: create two users, make a directory only one of them can read, install a package and kill a process by PID, all from the terminal.'
+    resources:
+    - name: The Linux Command Line
+      desc: 'William Shotts''s book, free in full: the shell, files, permissions and scripting.'
+      href: https://linuxcommand.org/tlcl.php
+      tag: Book
+      group: books
+    - name: MIT Missing Semester
+      desc: MIT's short course on the shell, git, debugging and the tooling every developer needs.
+      href: https://missing.csail.mit.edu/
+      tag: Course
+      group: courses
+    - name: OverTheWire — Bandit
+      desc: 'The Linux wargame: 34 levels of shell, files, permissions and SSH.'
+      href: https://overthewire.org/wargames/bandit/
+      tag: Lab
+      group: labs
   - n: 3
-    title: Code and automation
-    learn: Python and Bash well enough to automate your own work, plus regex, which you will use on every log you ever read.
-    checkpoint: Write a Python port scanner with argparse that takes a host and a port range, and a log parser that pulls failed SSH logins by IP with a regex. Put both in a Git repo.
+    title: One programming language
+    learn: Variables, loops, functions, data structures and the difference between compiled and interpreted. Enough to read someone else's code and write a tool that does the boring part for you.
+    checkpoint: Write a small tool in the language you picked, a port scanner or a log parser, and put it in Git with a README that says how to run it.
     resources:
     - name: The Python Tutorial
       desc: 'The official Python tutorial: syntax, data structures, modules and error handling.'
       href: https://docs.python.org/3/tutorial/
       tag: Docs
       group: docs
-    - name: BashGuide
-      desc: 'The Wooledge Bash guide: quoting, loops, tests, and scripts that hold up.'
-      href: https://mywiki.wooledge.org/BashGuide
-      tag: Docs
-      group: docs
-    - name: Regex101
-      desc: Interactive regex tester with a per-token explanation for every flavour.
-      href: https://regex101.com/
-      tag: Tool
-      group: tools
-    - name: Pro Git
-      desc: 'The official Git book, free: commits, branching, remotes and recovery.'
-      href: https://git-scm.com/book/en/v2
-      tag: Book
-      group: books
     - name: CS50x — Introduction to Computer Science
       desc: 'Harvard''s introduction to computer science: C, Python, SQL, algorithms and memory.'
       href: https://cs50.harvard.edu/x/
       tag: Course
       group: courses
+    - name: javascript.info
+      desc: The modern JavaScript tutorial, free and unusually clear.
+      href: https://javascript.info/
+      tag: Course
+      group: courses
+    - name: Pro Git
+      desc: 'The official Git book, free: commits, branching, remotes and recovery.'
+      href: https://git-scm.com/book/en/v2
+      tag: Book
+      group: books
   - n: 4
-    title: Security fundamentals
-    learn: 'The vocabulary and the mental models: threat, vulnerability, risk, confidentiality, integrity, availability, authentication, authorisation, and how cryptography is actually used rather than how it is described.'
-    checkpoint: 'Write a one-page threat model for an app you use daily: assets, actors, entry points, three realistic attacks and one mitigation each.'
+    title: Encoding, hashing and encryption
+    learn: 'The distinction that trips up beginners: encoding is not encryption and hashing is not either. Where each belongs, and what breaks when they are confused.'
+    checkpoint: Base64-decode a string, hash a file with SHA-256, and write three lines explaining why the hash cannot be reversed into the file.
     resources:
-    - name: Professor Messer — Security+ SY0-701
-      desc: 'The full free video course for the Security+ objectives: threats, crypto, identity, operations.'
-      href: https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/sy0-701-comptia-security-plus-course/
+    - name: CryptoHack — introduction
+      desc: Encoding, XOR, hashing and the first classical ciphers, by doing.
+      href: https://cryptohack.org/courses/intro/course_details/
       tag: Course
       group: courses
     - name: Crypto 101
@@ -109,21 +89,31 @@
       href: https://www.crypto101.io/
       tag: Book
       group: books
-    - name: OWASP Top 10
-      desc: The reference list of web risk categories and what each one means.
-      href: https://owasp.org/www-project-top-ten/
+  - n: 5
+    title: Terms and choosing a track
+    learn: 'The shared vocabulary: CVE, exploit, payload, the pentesting cycle, ATT&CK and the kill chain, and the map of what each security domain actually does all day.'
+    checkpoint: Pick the track you want next and write one sentence on why, then open the first stage of that roadmap and start it.
+    resources:
+    - name: FahemSec — cybersecurity domains
+      desc: A video overview of what each security role actually does all day.
+      href: https://fahemsec.com/course/6
+      tag: Video
+      group: blogs
+    - name: MITRE ATT&CK
+      desc: The technique knowledge base that defenders and red teams both map to.
+      href: https://attack.mitre.org/
       tag: Docs
       group: docs
-  - n: 5
-    title: Your first hands-on range
-    learn: Turn the theory into reps. Wargames and CTFs teach you to read a problem, enumerate patiently and finish something.
-    checkpoint: Finish Bandit levels 0-20, clear five picoCTF beginner challenges and reach Natas level 10, then write up one of them.
+    - name: Professor Messer — Security+ SY0-701
+      desc: 'The full free video course for the Security+ objectives: threats, crypto, identity, operations.'
+      href: https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/sy0-701-comptia-security-plus-course/
+      tag: Course
+      group: courses
+  - n: 6
+    title: Readiness check
+    learn: A self-audit. If you cannot answer the networking, operating system, programming and crypto questions here, the specialism will not stick yet.
+    checkpoint: Answer the readiness questions in writing. Every one you cannot answer sends you back to that stage rather than forward.
     resources:
-    - name: OverTheWire — Bandit
-      desc: 'The Linux wargame: 34 levels of shell, files, permissions and SSH.'
-      href: https://overthewire.org/wargames/bandit/
-      tag: Lab
-      group: labs
     - name: OverTheWire — Natas
       desc: 'The web wargame: server-side flaws, escalating level by level.'
       href: https://overthewire.org/wargames/natas/
@@ -134,62 +124,47 @@
       href: https://picoctf.org/
       tag: Lab
       group: labs
-    - name: TryHackMe — Pre Security
-      desc: 'The beginner path: how the web works, Linux and Windows basics, and your first traffic analysis.'
-      href: https://tryhackme.com/path/outline/presecurity
-      tag: Course
-      group: courses
-    - name: LiveOverflow
-      desc: Exploitation, binary bugs and how researchers actually think.
-      href: https://www.youtube.com/@LiveOverflow
-      tag: Video
-      group: blogs
-    - name: John Hammond
-      desc: CTF walkthroughs, malware analysis and beginner security tooling.
-      href: https://www.youtube.com/@_JohnHammond
-      tag: Video
-      group: blogs
-- slug: web
-  title: Web application pentesting
-  kicker: Most entry-level jobs
-  level: After foundations
-  blurb: The field with the most junior openings. Learn to break web applications methodically, then write it up so a developer can act on it.
+- slug: web-security
+  title: Web security
+  kicker: Offensive web
+  level: After essentials
+  blurb: The field with the most junior openings. Learn to break web applications in a fixed order, then write findings up so a developer can act on them.
   stages:
   - n: 1
-    title: HTTP, sessions and the browser
-    learn: Requests, headers, cookies, tokens, CORS and how single-page apps move data. Map an application before you attack it.
-    checkpoint: 'With Burp open, log into a test app and map every request it makes: which carry auth, which change state, and where the trust boundaries sit.'
+    title: Web application fundamentals
+    learn: 'HTTP requests and responses, headers, status codes, cookies and sessions, WebSockets, and the machinery in front of the app: proxy, CDN, cache, WAF and load balancer. Plus the HTML, CSS and JavaScript you need to read a front end.'
+    checkpoint: Put a proxy in front of a site you use, then write down every header and cookie you see and what each one is doing.
     resources:
     - name: PortSwigger Web Security Academy
       desc: The definitive free hands-on web security curriculum, written by the Burp team.
       href: https://portswigger.net/web-security
       tag: Course
       group: courses
-    - name: OWASP WSTG
-      desc: 'The testing guide: how to test every web control, step by step.'
-      href: https://owasp.org/www-project-web-security-testing-guide/
-      tag: Docs
-      group: docs
-    - name: Burp Suite Community
-      desc: Free intercepting proxy and repeater for manual web testing.
-      href: https://portswigger.net/burp/communitydownload
-      tag: Tool
-      group: tools
-  - n: 2
-    title: The OWASP Top 10, by hand
-    learn: 'Injection, broken access control, XSS, SSRF and auth flaws: what each one is, and why the same classes keep reappearing.'
-    checkpoint: Exploit SQL injection, reflected XSS and broken access control in DVWA and Juice Shop, then pass ten PortSwigger apprentice labs and note the payload that worked for each.
-    resources:
+    - name: javascript.info
+      desc: The modern JavaScript tutorial, free and unusually clear.
+      href: https://javascript.info/
+      tag: Course
+      group: courses
     - name: OWASP Top 10
       desc: The reference list of web risk categories and what each one means.
       href: https://owasp.org/www-project-top-ten/
       tag: Docs
       group: docs
-    - name: PortSwigger — all labs
-      desc: Every academy lab in one list, filterable by topic and difficulty.
-      href: https://portswigger.net/web-security/all-labs
-      tag: Lab
-      group: labs
+    - name: FahemSec — Web security roadmap
+      desc: A stage-by-stage web security roadmap, from fundamentals to practical labs.
+      href: https://fahemsec.com/roadmaps/web-security
+      tag: Docs
+      group: docs
+  - n: 2
+    title: Build an app to break
+    learn: Register, log in, reset a password, upload a file, search, and a database behind it. Building the thing once makes every later bug obvious instead of abstract.
+    checkpoint: Ship a small app with authentication, sessions, file upload and a SQL-backed search, then read its own request history through Burp.
+    resources:
+    - name: OWASP Cheat Sheets
+      desc: Concise, practical guidance for preventing each class of flaw.
+      href: https://cheatsheetseries.owasp.org/
+      tag: Docs
+      group: docs
     - name: OWASP Juice Shop
       desc: A deliberately insecure modern web app for practising real flaws.
       href: https://owasp.org/www-project-juice-shop/
@@ -200,59 +175,19 @@
       href: https://github.com/digininja/DVWA
       tag: Lab
       group: labs
-    - name: The Web Application Hacker's Handbook
-      desc: The classic deep text on how web applications fail and how to attack them.
-      href: https://www.wiley.com/en-us/The+Web+Application+Hacker%27s+Handbook%3A+Finding+and+Exploiting+Security+Flaws%2C+2nd+Edition-p-9781118026472
-      tag: Book
-      group: books
   - n: 3
-    title: Tooling and enumeration
-    learn: Proxies, fuzzers and scanners handle the boring parts. You still decide what is interesting and what is a real finding.
-    checkpoint: Fuzz a lab target's directories and parameters with ffuf, confirm three findings by hand, and write each one up with request, response and impact.
-    resources:
-    - name: Caido
-      desc: A modern, fast intercepting proxy built for heavy manual testing.
-      href: https://caido.io/
-      tag: Tool
-      group: tools
-    - name: OWASP ZAP
-      desc: Open-source proxy and automated scanner, scriptable end to end.
-      href: https://www.zaproxy.org/
-      tag: Tool
-      group: tools
-    - name: ffuf
-      desc: Fast web fuzzer for directories, parameters, vhosts and value discovery.
-      href: https://github.com/ffuf/ffuf
-      tag: Tool
-      group: tools
-    - name: Nuclei
-      desc: Template-driven scanner for known CVEs, misconfigurations and exposures.
-      href: https://github.com/projectdiscovery/nuclei
-      tag: Tool
-      group: tools
-    - name: sqlmap
-      desc: Automatic SQL injection detection and exploitation, for lab use.
-      href: https://github.com/sqlmapproject/sqlmap
-      tag: Tool
-      group: tools
-  - n: 4
-    title: Methodology and reporting
-    learn: A pentest is a document, not a shell. Scope, method, evidence, impact, severity and remediation, in that order.
-    checkpoint: 'Write a full report on Juice Shop: scope, approach, five findings with CVSS scores, evidence and fixes. Have someone read it and tell you what was unclear.'
+    title: Mapping the target
+    learn: 'Before hunting bugs: what the app is for, who uses it, every input, the stack, the headers, the cookies and the client-side storage. Build the map you will attack from.'
+    checkpoint: 'Map a practice app end to end: roles, endpoints, inputs, technology stack, and three places you already expect trouble.'
     resources:
     - name: OWASP WSTG
       desc: 'The testing guide: how to test every web control, step by step.'
       href: https://owasp.org/www-project-web-security-testing-guide/
       tag: Docs
       group: docs
-    - name: OWASP Cheat Sheets
-      desc: Concise, practical guidance for preventing each class of flaw.
-      href: https://cheatsheetseries.owasp.org/
-      tag: Docs
-      group: docs
-    - name: PayloadsAllTheThings
-      desc: Payload and bypass collection for common web and infrastructure flaws.
-      href: https://github.com/swisskyrepo/PayloadsAllTheThings
+    - name: Burp Suite Community
+      desc: Free intercepting proxy and repeater for manual web testing.
+      href: https://portswigger.net/burp/communitydownload
       tag: Tool
       group: tools
     - name: HackTricks
@@ -260,76 +195,121 @@
       href: https://book.hacktricks.wiki/
       tag: Blog
       group: blogs
-  - n: 5
-    title: Real targets and bug bounty
-    learn: Real applications are messier than labs. Bug bounty teaches scope discipline and how to write a report a triager will accept.
-    checkpoint: Clear a Hacker101 CTF flag set, then take a public programme's scope and write one practice submission for an issue you reproduced in a lab.
+  - n: 4
+    title: Client-side vulnerabilities
+    learn: Same-origin policy and CORS, XSS in its reflected, stored, DOM and blind forms, CSRF and the SameSite attribute, and how these chain together into account takeover.
+    checkpoint: Exploit one XSS and one CSRF in a lab, then pass five PortSwigger client-side labs and note the payload that worked each time.
     resources:
-    - name: PentesterLab
-      desc: Progressive web pentesting exercises with badges, from basics to code review.
-      href: https://pentesterlab.com/
+    - name: PortSwigger — all labs
+      desc: Every academy lab in one list, filterable by topic and difficulty.
+      href: https://portswigger.net/web-security/all-labs
       tag: Lab
       group: labs
-    - name: Hacker101
-      desc: HackerOne's free lessons and CTF for people starting in bug bounty.
-      href: https://www.hacker101.com/
-      tag: Lab
-      group: labs
-    - name: PortSwigger Research
-      desc: New web attack classes, tooling and conference work from the Burp team.
-      href: https://portswigger.net/research
-      tag: Blog
-      group: blogs
-    - name: Bug Bounty Bootcamp
-      desc: A practical path from recon to a valid, well-written report.
-      href: https://nostarch.com/bug-bounty-bootcamp
-      tag: Book
-      group: books
-    - name: Real-World Bug Hunting
-      desc: Case studies of real web vulnerabilities and what they paid.
-      href: https://nostarch.com/bughunting
-      tag: Book
-      group: books
-    - name: IppSec
-      desc: Retired-box walkthroughs that show the reasoning, not just the commands.
-      href: https://www.youtube.com/@ippsec
-      tag: Video
-      group: blogs
-    - name: Intigriti blog
-      desc: Bug bounty writeups and researcher technique from the Intigriti team.
-      href: https://www.intigriti.com/blog
-      tag: Blog
-      group: blogs
-- slug: netsec
-  title: Network and infrastructure security
-  kicker: Internal networks
-  level: After foundations
-  blurb: Servers, switches, firewalls and the traffic between them. Internal pentests, infrastructure hardening and most SOC telemetry all live here.
-  stages:
-  - n: 1
-    title: Packets in depth
-    learn: 'Read a capture without help: handshakes, retransmissions, DNS oddities and protocol abuse.'
-    checkpoint: Analyse three sample captures and identify one protocol misuse in each, with the exact display filter you used to find it.
-    resources:
-    - name: Wireshark sample captures
-      desc: Real capture files for practising protocol analysis offline.
-      href: https://wiki.wireshark.org/SampleCaptures
+    - name: OWASP Top 10
+      desc: The reference list of web risk categories and what each one means.
+      href: https://owasp.org/www-project-top-ten/
       tag: Docs
       group: docs
-    - name: Practical Packet Analysis
-      desc: Read captures properly and diagnose real network problems with Wireshark.
-      href: https://nostarch.com/packet2.htm
-      tag: Book
-      group: books
-    - name: Wireshark
-      desc: 'The packet analyser: capture, filter and dissect traffic on any interface.'
-      href: https://www.wireshark.org/
+    - name: PayloadsAllTheThings
+      desc: Payload and bypass collection for common web and infrastructure flaws.
+      href: https://github.com/swisskyrepo/PayloadsAllTheThings
       tag: Tool
       group: tools
+  - n: 5
+    title: Server-side vulnerabilities
+    learn: 'Command injection, SQL injection in all its forms, file inclusion, SSRF and deserialisation, plus the access-control failures that sit behind most real breaches. For each one answer: what is it, root cause, exploit, mitigation.'
+    checkpoint: For three server-side flaw classes, write the four-part answer with a working lab exploit and the fix.
+    resources:
+    - name: PortSwigger — all labs
+      desc: Every academy lab in one list, filterable by topic and difficulty.
+      href: https://portswigger.net/web-security/all-labs
+      tag: Lab
+      group: labs
+    - name: HackTricks
+      desc: The community methodology wiki for pentesting almost anything.
+      href: https://book.hacktricks.wiki/
+      tag: Blog
+      group: blogs
+    - name: PayloadsAllTheThings
+      desc: Payload and bypass collection for common web and infrastructure flaws.
+      href: https://github.com/swisskyrepo/PayloadsAllTheThings
+      tag: Tool
+      group: tools
+    - name: OWASP Top 10
+      desc: The reference list of web risk categories and what each one means.
+      href: https://owasp.org/www-project-top-ten/
+      tag: Docs
+      group: docs
+  - n: 6
+    title: Practical labs
+    learn: 'Reps on targets that were built to be broken: academy labs, CTFs and live programmes with scope rules. This is where the pattern recognition comes from.'
+    checkpoint: Clear ten labs across at least three flaw classes, then write up two of them properly with request and response evidence.
+    resources:
+    - name: PortSwigger — all labs
+      desc: Every academy lab in one list, filterable by topic and difficulty.
+      href: https://portswigger.net/web-security/all-labs
+      tag: Lab
+      group: labs
+    - name: Hack The Box — challenges
+      desc: Standalone challenges by category, separate from the machines.
+      href: https://app.hackthebox.com/challenges
+      tag: Lab
+      group: labs
+    - name: Root-Me challenges
+      desc: 'The English challenge index: web, cracking, crypto, network and more.'
+      href: https://www.root-me.org/en/Challenges/
+      tag: Lab
+      group: labs
+    - name: TryHackMe
+      desc: Guided, browser-based rooms from absolute beginner upward.
+      href: https://tryhackme.com/
+      tag: Lab
+      group: labs
+    - name: Intigriti monthly challenges
+      desc: Monthly XSS and web challenges with public writeups.
+      href: https://bugology.intigriti.io/intigriti-monthly-challenges/
+      tag: Lab
+      group: labs
+    - name: YesWeHack
+      desc: Bug bounty platform with public programmes and a learning track.
+      href: https://www.yeswehack.com/
+      tag: Lab
+      group: labs
+- slug: network-pentesting
+  title: Network pentesting
+  kicker: Internal networks
+  level: After essentials
+  blurb: Servers, switches and the traffic between them. Internal assessments, infrastructure hardening and most SOC telemetry live in this layer.
+  stages:
+  - n: 1
+    title: Pentesting basics
+    learn: The engagement cycle from scope to report, what ATT&CK and TTPs mean in practice, and the difference between running a scanner and assessing a network.
+    checkpoint: Write the phases of an engagement and what you hand over at the end of each one.
+    resources:
+    - name: TCM — Practical Ethical Hacking
+      desc: 'Beginner-to-intermediate pentesting course: recon, exploitation, Active Directory, reporting.'
+      href: https://academy.tcm-sec.com/p/practical-ethical-hacking-the-complete-course
+      tag: Course
+      group: courses
+    - name: MITRE ATT&CK
+      desc: The technique knowledge base that defenders and red teams both map to.
+      href: https://attack.mitre.org/
+      tag: Docs
+      group: docs
+    - name: HTB Academy — Network Foundations
+      desc: Layers, addressing and practical tooling, with hands-on exercises.
+      href: https://academy.hackthebox.com/course/preview/network-foundations
+      tag: Course
+      group: courses
+    - name: FahemSec — Network pentesting roadmap
+      desc: A stage-by-stage network pentesting roadmap, scanning to reporting.
+      href: https://fahemsec.com/roadmaps/network-pentesting
+      tag: Docs
+      group: docs
   - n: 2
-    title: Discovery and enumeration
-    learn: Host discovery, port scanning, service and version detection, and what each result actually tells you about the host.
-    checkpoint: Run a full TCP scan plus service detection against a lab box, then document every service, version and likely weakness in a one-page table.
+    title: Scanning
+    learn: Host discovery, ping and ARP sweeps, port scanning, service and version detection, and how to read Nmap output instead of just generating it.
+    checkpoint: Sweep a lab subnet and produce a host and service inventory built only from scan output.
     resources:
     - name: Nmap
       desc: Port scanning and service detection, the base of every network test.
@@ -346,75 +326,50 @@
       href: https://nmap.org/book/man.html
       tag: Docs
       group: docs
-    - name: HTB Academy — Network Foundations
-      desc: Layers, addressing and practical tooling, with hands-on exercises.
-      href: https://academy.hackthebox.com/course/preview/network-foundations
-      tag: Course
-      group: courses
   - n: 3
-    title: Attacking the network
-    learn: Segmentation failures, ARP and DNS attacks, VLAN hopping, and how one flat network turns a single foothold into everything.
-    checkpoint: Build a three-VLAN topology in GNS3 with ACLs between them, then run an ARP spoof inside one VLAN and show it failing across the ACL.
+    title: Enumeration
+    learn: Directory busting, SMB, SNMP, DNS and service-specific enumeration. Most of an assessment happens here, not in the exploitation phase.
+    checkpoint: Enumerate three different services on a lab box and list every finding next to the command that produced it.
     resources:
-    - name: GNS3
-      desc: Build virtual networks and run real device images in a lab.
-      href: https://www.gns3.com/
-      tag: Lab
-      group: labs
-    - name: Cisco CCNA programme
-      desc: 'Cisco''s CCNA track: switching, routing and network fundamentals with hands-on labs.'
-      href: https://www.netacad.com/courses/ccna
-      tag: Course
-      group: courses
-    - name: TCM — Practical Ethical Hacking
-      desc: 'Beginner-to-intermediate pentesting course: recon, exploitation, Active Directory, reporting.'
-      href: https://academy.tcm-sec.com/p/practical-ethical-hacking-the-complete-course
-      tag: Course
-      group: courses
-    - name: Responder
-      desc: Poison LLMNR and NBT-NS to capture NetNTLM hashes in a lab.
-      href: https://github.com/lgandx/Responder
+    - name: HackTricks
+      desc: The community methodology wiki for pentesting almost anything.
+      href: https://book.hacktricks.wiki/
+      tag: Blog
+      group: blogs
+    - name: NetExec
+      desc: Swiss-army tool for SMB, WinRM and LDAP enumeration and lateral movement.
+      href: https://github.com/Pennyw0rth/NetExec
       tag: Tool
       group: tools
-    - name: TryHackMe — Network Security
-      desc: Protocols, network attacks and defensive monitoring, taught in guided rooms.
-      href: https://tryhackme.com/path/outline/networksecurity
-      tag: Course
-      group: courses
+    - name: ffuf
+      desc: Fast web fuzzer for directories, parameters, vhosts and value discovery.
+      href: https://github.com/ffuf/ffuf
+      tag: Tool
+      group: tools
   - n: 4
-    title: Detection and hardening
-    learn: 'Benchmarks, IDS rules and log sources: what good looks like on a host or a network, and how to prove it.'
-    checkpoint: Deploy Suricata on a lab host, write three rules for traffic you generate yourself, and confirm each alert fires.
+    title: Exploitation
+    learn: Matching exploits to the service and version you found, reading exploit code before running it, payloads and reverse shells, and understanding the impact before you fire.
+    checkpoint: Get a shell on a lab box with a public exploit you read and modified yourself, and say exactly what you changed.
     resources:
-    - name: CIS Benchmarks
-      desc: The hardening baselines for every major OS, cloud and service.
-      href: https://www.cisecurity.org/cis-benchmarks
-      tag: Docs
-      group: docs
-    - name: Suricata documentation
-      desc: 'Suricata''s docs: rule syntax, deployment modes and output formats.'
-      href: https://docs.suricata.io/
-      tag: Docs
-      group: docs
-    - name: Zeek documentation
-      desc: Zeek scripting, log formats and protocol analysis.
-      href: https://docs.zeek.org/
-      tag: Docs
-      group: docs
-    - name: Security Onion documentation
-      desc: A full NSM and SIEM stack you can run at home, with docs to match.
-      href: https://docs.securityonion.net/
-      tag: Docs
-      group: docs
-    - name: Zeek
-      desc: A network security monitor that turns traffic into structured, queryable logs.
-      href: https://zeek.org/
+    - name: RevShells
+      desc: Generates reverse shell one-liners for every language and shell.
+      href: https://revshells.com/
+      tag: Tool
+      group: tools
+    - name: HackTricks
+      desc: The community methodology wiki for pentesting almost anything.
+      href: https://book.hacktricks.wiki/
+      tag: Blog
+      group: blogs
+    - name: PayloadsAllTheThings
+      desc: Payload and bypass collection for common web and infrastructure flaws.
+      href: https://github.com/swisskyrepo/PayloadsAllTheThings
       tag: Tool
       group: tools
   - n: 5
-    title: The internal engagement
-    learn: 'Scope, pivot, escalate, report: the workflow of an internal network assessment from kickoff to debrief.'
-    checkpoint: Complete an internal network lab end to end and produce a report with an attack-path diagram and remediation priorities.
+    title: Post-exploitation
+    learn: 'What to look at first after a shell: who you are, what groups you are in, writable paths, sudo rights, services, credentials lying around, and other users on the host.'
+    checkpoint: From a low-privileged shell, list every escalation lead you can find and rank them by likelihood.
     resources:
     - name: GTFOBins
       desc: How to abuse standard Unix binaries for privilege escalation.
@@ -426,76 +381,286 @@
       href: https://lolbas-project.github.io/
       tag: Tool
       group: tools
-    - name: Packet Pushers
-      desc: Deep networking and network-security discussion for practitioners.
-      href: https://packetpushers.net/
+    - name: HackTricks
+      desc: The community methodology wiki for pentesting almost anything.
+      href: https://book.hacktricks.wiki/
       tag: Blog
       group: blogs
-    - name: NetExec
-      desc: Swiss-army tool for SMB, WinRM and LDAP enumeration and lateral movement.
-      href: https://github.com/Pennyw0rth/NetExec
+  - n: 6
+    title: Linux privilege escalation
+    learn: Sudo misconfiguration, SUID and SGID binaries, cron jobs, capabilities, kernel bugs and PATH abuse.
+    checkpoint: Escalate to root on a Linux lab box two different ways, then write the fix for each.
+    resources:
+    - name: GTFOBins
+      desc: How to abuse standard Unix binaries for privilege escalation.
+      href: https://gtfobins.github.io/
       tag: Tool
       group: tools
-- slug: redteam
-  title: Active Directory and red teaming
-  kicker: Where the depth is
-  level: After networking
-  blurb: Almost every enterprise runs Active Directory and almost every serious intrusion goes through it. The deepest technical path on the site.
-  stages:
-  - n: 1
-    title: Windows and AD fundamentals
-    learn: Domains, forests, OUs, GPOs, Kerberos and NTLM. You cannot attack what you cannot describe.
-    checkpoint: Stand up a domain controller and two workstations (GOAD or by hand), then enumerate users, groups, computers and shares with built-in Windows tools only.
-    resources:
-    - name: HTB Academy — Active Directory Enumeration & Attacks
-      desc: Enumeration, Kerberos abuse and domain takeover, taught against a real lab.
-      href: https://academy.hackthebox.com/course/preview/active-directory-enumeration--attacks
+    - name: HackTricks
+      desc: The community methodology wiki for pentesting almost anything.
+      href: https://book.hacktricks.wiki/
+      tag: Blog
+      group: blogs
+    - name: TCM — Practical Ethical Hacking
+      desc: 'Beginner-to-intermediate pentesting course: recon, exploitation, Active Directory, reporting.'
+      href: https://academy.tcm-sec.com/p/practical-ethical-hacking-the-complete-course
       tag: Course
       group: courses
-    - name: The Hacker Recipes
-      desc: Concise, current AD and Exchange attack recipes.
-      href: https://www.thehacker.recipes/
+  - n: 7
+    title: Windows privilege escalation
+    learn: Service paths and permissions, DLL hijacking, registry-based service abuse, token impersonation and the potato family of techniques.
+    checkpoint: Escalate to SYSTEM on a Windows lab box and name the artefact each step leaves behind for a defender.
+    resources:
+    - name: LOLBAS
+      desc: Living-off-the-land Windows binaries that attackers and red teams reuse.
+      href: https://lolbas-project.github.io/
+      tag: Tool
+      group: tools
+    - name: Potatoes — Windows privesc
+      desc: The reference guide to the potato family of token impersonation attacks.
+      href: https://jlajara.gitlab.io/Potatoes_Windows_Privesc
+      tag: Docs
+      group: docs
+    - name: Windows privilege escalation arena
+      desc: A walkthrough series of Windows privesc machines, step by step.
+      href: https://hussienmisbah.github.io/posts/windows-machines/2022-04-26-windowsprivescarena/
       tag: Blog
       group: blogs
-    - name: HackTricks — AD methodology
-      desc: From enumeration to domain dominance, in one methodology page.
-      href: https://book.hacktricks.wiki/en/windows-hardening/active-directory-methodology/index.html
+    - name: HackTricks
+      desc: The community methodology wiki for pentesting almost anything.
+      href: https://book.hacktricks.wiki/
       tag: Blog
       group: blogs
+  - n: 8
+    title: Correlating and reporting
+    learn: Findings on one host usually unlock the next. Map trust relationships, document attack paths and write the report a client actually reads.
+    checkpoint: Write a five-page internal assessment report from a multi-host lab, with an attack-path diagram and prioritised fixes.
+    resources:
+    - name: ired.team
+      desc: Dense, practical red team notes for Windows and Active Directory.
+      href: https://www.ired.team/
+      tag: Blog
+      group: blogs
+    - name: Red Team Development and Operations
+      desc: How to build, scope and run a red team engagement.
+      href: https://redteam.guide/
+      tag: Book
+      group: books
+    - name: HackTricks
+      desc: The community methodology wiki for pentesting almost anything.
+      href: https://book.hacktricks.wiki/
+      tag: Blog
+      group: blogs
+  - n: 9
+    title: Practice platforms
+    learn: 'Where to keep practising: vulnerable VMs, guided ranges and curated lists of machines worth doing before an interview.'
+    checkpoint: Finish three machines on a platform of your choice and write up one of them with the full path.
+    resources:
+    - name: TryHackMe
+      desc: Guided, browser-based rooms from absolute beginner upward.
+      href: https://tryhackme.com/
+      tag: Lab
+      group: labs
+    - name: VulnHub
+      desc: Downloadable vulnerable VMs to run locally.
+      href: https://www.vulnhub.com/
+      tag: Lab
+      group: labs
+    - name: Hack The Box
+      desc: Machines, challenges and academy content, aimed past the beginner stage.
+      href: https://www.hackthebox.com/
+      tag: Lab
+      group: labs
+    - name: OffSec Proving Grounds
+      desc: OffSec's practice range, closest in style to their certification exams.
+      href: https://www.offsec.com/labs/
+      tag: Lab
+      group: labs
+    - name: TryHackMe learning path notes
+      desc: A written record of one person's route through the TryHackMe paths.
+      href: https://github.com/0xneobyte/TryHackMe-Learning-Path-From-Beginner-to-Expert
+      tag: Docs
+      group: docs
+    - name: TJ Null's OSCP practice list
+      desc: The community list of machines worth doing before an OSCP attempt.
+      href: https://docs.google.com/spreadsheets/u/1/d/1dwSMIAPIam0PuRBkCiDI88pU3yzrqqHkDtBngUHNCw8/htmlview
+      tag: Docs
+      group: docs
+- slug: active-directory
+  title: Active Directory pentesting
+  kicker: Windows identity
+  level: After network pentesting
+  blurb: 'Almost every enterprise runs Active Directory, and most serious intrusions go through it. The deepest technical path here: graph thinking, Kerberos, ACLs, certificates and Domain Admin.'
+  stages:
+  - n: 1
+    title: Directory services and identity
+    learn: What a directory service is for, the core objects (users, computers, groups, OUs, GPOs), and how Kerberos and NTLM authenticate people and machines.
+    checkpoint: Stand up a domain controller and two workstations, then list every object type you can see and what each one is for.
+    resources:
     - name: TryHackMe — Active Directory Basics
       desc: A guided room on domains, users, groups, GPOs and how Windows authentication works.
       href: https://tryhackme.com/room/winadbasics
       tag: Lab
       group: labs
+    - name: AD DS overview
+      desc: Microsoft's own explanation of what Active Directory Domain Services is.
+      href: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview
+      tag: Docs
+      group: docs
+    - name: HTB Academy — Active Directory Enumeration & Attacks
+      desc: Enumeration, Kerberos abuse and domain takeover, taught against a real lab.
+      href: https://academy.hackthebox.com/course/preview/active-directory-enumeration--attacks
+      tag: Course
+      group: courses
+    - name: FahemSec — Active Directory roadmap
+      desc: A thirteen-stage AD roadmap built around graph-based attack paths.
+      href: https://fahemsec.com/roadmaps/active-directory
+      tag: Docs
+      group: docs
   - n: 2
-    title: Enumeration and attack paths
-    learn: 'BloodHound edges, ACL abuse, delegation and certificate services: how small permissions chain into domain admin.'
-    checkpoint: Collect with BloodHound, then document a path from a normal user to Domain Admin, naming each edge and the command that abuses it.
+    title: Attack paths and graph thinking
+    learn: Relationships beat individual bugs. ACLs, group memberships and live sessions form a graph, and the job is finding the shortest path through it.
+    checkpoint: Describe a path from a helpdesk account to Domain Admin using only group memberships and ACLs, as a graph.
     resources:
-    - name: BloodHound
-      desc: Graph analysis of AD relationships to find and prove attack paths.
-      href: https://github.com/SpecterOps/BloodHound
+    - name: BloodHound (legacy repo)
+      desc: The original BloodHound repository referenced by most AD material.
+      href: https://github.com/BloodHoundAD/BloodHound
       tag: Tool
       group: tools
-    - name: PowerSploit / PowerView
-      desc: PowerShell enumeration of AD objects, ACLs and trusts.
-      href: https://github.com/PowerShellMafia/PowerSploit
+    - name: Certified Pre-Owned
+      desc: The paper that reshaped how the industry thinks about AD attack paths.
+      href: https://posts.specterops.io/certified-pre-owned-d95910965cd2
+      tag: Blog
+      group: blogs
+    - name: ADSecurity.org
+      desc: Sean Metcalf's long-running reference on Active Directory attacks and hardening.
+      href: https://adsecurity.org/
+      tag: Blog
+      group: blogs
+  - n: 3
+    title: Enumeration and collection
+    learn: What LDAP exposes to any authenticated user, and how to collect users, groups, computers, GPOs, trusts and password policies without touching anything you should not.
+    checkpoint: Enumerate a lab domain as an unprivileged user and produce a complete object inventory.
+    resources:
+    - name: PowerView
+      desc: PowerShell enumeration of Active Directory objects, ACLs and trusts.
+      href: https://github.com/PowerShellMafia/PowerSploit/tree/master/Recon
       tag: Tool
       group: tools
+    - name: NetExec
+      desc: Swiss-army tool for SMB, WinRM and LDAP enumeration and lateral movement.
+      href: https://github.com/Pennyw0rth/NetExec
+      tag: Tool
+      group: tools
+    - name: BloodHound documentation
+      desc: 'Official documentation: collectors, ingestion, queries and the API.'
+      href: https://bloodhound.readthedocs.io/
+      tag: Docs
+      group: docs
+  - n: 4
+    title: Kerberos and its abuse
+    learn: The KDC, AS-REQ and TGS-REQ flows, TGT and TGS tickets, service principal names and ticket lifetimes, then roasting and ticket reuse.
+    checkpoint: In a lab, get a TGT, request a service ticket, and explain which of the two you could reuse and why.
+    resources:
+    - name: Rubeus
+      desc: Kerberos abuse from ticket requests through roasting.
+      href: https://github.com/GhostPack/Rubeus
+      tag: Tool
+      group: tools
+    - name: Impacket
+      desc: Python implementations of Windows protocols for authenticated attacks.
+      href: https://github.com/fortra/impacket
+      tag: Tool
+      group: tools
+    - name: AD exploitation cheat sheet
+      desc: A dense command reference for every stage of an AD attack.
+      href: https://github.com/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet
+      tag: Docs
+      group: docs
+  - n: 5
+    title: NTLM and relay
+    learn: Why NTLM is still everywhere, how challenge-response works, where hashes leak, and how relay attacks land against SMB, LDAP and HTTP.
+    checkpoint: Capture a NetNTLM hash with Responder and relay it to a lab host, then write the mitigation that would have stopped you.
+    resources:
+    - name: Responder
+      desc: Poison LLMNR and NBT-NS to capture NetNTLM hashes in a lab.
+      href: https://github.com/lgandx/Responder
+      tag: Tool
+      group: tools
+    - name: Impacket
+      desc: Python implementations of Windows protocols for authenticated attacks.
+      href: https://github.com/fortra/impacket
+      tag: Tool
+      group: tools
+    - name: NetExec
+      desc: Swiss-army tool for SMB, WinRM and LDAP enumeration and lateral movement.
+      href: https://github.com/Pennyw0rth/NetExec
+      tag: Tool
+      group: tools
+  - n: 6
+    title: DACLs and ACL abuse
+    learn: 'Security descriptors, DACL versus SACL, and the access-control entries that hand you another object: GenericAll, WriteDACL, ForceChangePassword, AddMember.'
+    checkpoint: Find one abusable ACE in a lab, take over the object it protects, and show the exact command.
+    resources:
+    - name: PowerView
+      desc: PowerShell enumeration of Active Directory objects, ACLs and trusts.
+      href: https://github.com/PowerShellMafia/PowerSploit/tree/master/Recon
+      tag: Tool
+      group: tools
+    - name: The Hacker Recipes — AD movement
+      desc: Concise recipes for moving through a domain once you have a foothold.
+      href: https://www.thehacker.recipes/ad/movement
+      tag: Docs
+      group: docs
+    - name: BloodHound (legacy repo)
+      desc: The original BloodHound repository referenced by most AD material.
+      href: https://github.com/BloodHoundAD/BloodHound
+      tag: Tool
+      group: tools
+  - n: 7
+    title: Advanced ACL abuse and persistence
+    learn: Shadow credentials and msDS-KeyCredentialLink, resource-based constrained delegation, and the quieter persistence mechanisms that survive a password reset.
+    checkpoint: Add a shadow credential in a lab, authenticate with it, and write the detection that would catch it.
+    resources:
     - name: Certipy
       desc: Enumerate and abuse AD Certificate Services, ESC1 through ESC8.
       href: https://github.com/ly4k/Certipy
       tag: Tool
       group: tools
-    - name: GOAD — Game of Active Directory
-      desc: A ready-made vulnerable Active Directory lab with several forests.
-      href: https://github.com/Orange-Cyberdefense/GOAD
-      tag: Lab
-      group: labs
-  - n: 3
-    title: Credential access and lateral movement
-    learn: 'Hashes, tickets, delegation and remote execution: what each technique needs, and what it leaves behind.'
-    checkpoint: In your lab, dump credentials, pass-the-hash to a second host, and log every step with its ATT&CK technique id and the artefact a defender would see.
+    - name: The Hacker Recipes — AD movement
+      desc: Concise recipes for moving through a domain once you have a foothold.
+      href: https://www.thehacker.recipes/ad/movement
+      tag: Docs
+      group: docs
+    - name: BloodHound documentation
+      desc: 'Official documentation: collectors, ingestion, queries and the API.'
+      href: https://bloodhound.readthedocs.io/
+      tag: Docs
+      group: docs
+  - n: 8
+    title: AD Certificate Services
+    learn: Templates, enrolment, PKINIT and the ESC misconfigurations that let a normal user request a certificate for a domain admin.
+    checkpoint: Run Certipy against a lab CA, find an ESC path and get a certificate that authenticates as a higher-privileged account.
+    resources:
+    - name: Certipy
+      desc: Enumerate and abuse AD Certificate Services, ESC1 through ESC8.
+      href: https://github.com/ly4k/Certipy
+      tag: Tool
+      group: tools
+    - name: Certified Pre-Owned (PDF)
+      desc: The AD CS abuse paper in full, the source for most ESC techniques.
+      href: https://specterops.io/wp-content/uploads/sites/3/2022/06/Certified_Pre-Owned.pdf
+      tag: Docs
+      group: docs
+    - name: Certified Pre-Owned
+      desc: The paper that reshaped how the industry thinks about AD attack paths.
+      href: https://posts.specterops.io/certified-pre-owned-d95910965cd2
+      tag: Blog
+      group: blogs
+  - n: 9
+    title: Domain controller abuse and DCSync
+    learn: 'Why a domain controller is Tier-0, what replication rights allow, and the attacks that end an engagement: DCSync, Golden Ticket, DCShadow.'
+    checkpoint: DCSync a lab domain, then explain which right made it possible and how to remove it.
     resources:
     - name: Mimikatz
       desc: Credential extraction and Kerberos manipulation, for lab use.
@@ -507,136 +672,402 @@
       href: https://github.com/fortra/impacket
       tag: Tool
       group: tools
-    - name: Rubeus
-      desc: Kerberos abuse from ticket requests through roasting.
-      href: https://github.com/GhostPack/Rubeus
-      tag: Tool
-      group: tools
-    - name: NetExec
-      desc: Swiss-army tool for SMB, WinRM and LDAP enumeration and lateral movement.
-      href: https://github.com/Pennyw0rth/NetExec
-      tag: Tool
-      group: tools
-  - n: 4
-    title: Tradecraft, OPSEC and detection
-    learn: Red teaming is measured against defenders. Map your actions, understand your footprint, and know what should have alerted.
-    checkpoint: 'Map your lab chain to ATT&CK, then write an OPSEC review: what was noisy, what was silent, and which detection should have caught you.'
+    - name: ADSecurity.org
+      desc: Sean Metcalf's long-running reference on Active Directory attacks and hardening.
+      href: https://adsecurity.org/
+      tag: Blog
+      group: blogs
+  - n: 10
+    title: BloodHound-driven paths
+    learn: Collecting and ingesting data, Cypher queries, shortest-path analysis, and then actually executing what the graph shows you.
+    checkpoint: Produce a BloodHound path from your foothold to Domain Admin and execute it end to end in the lab.
     resources:
-    - name: MITRE ATT&CK
-      desc: The technique knowledge base that defenders and red teams both map to.
-      href: https://attack.mitre.org/
+    - name: BloodHound (legacy repo)
+      desc: The original BloodHound repository referenced by most AD material.
+      href: https://github.com/BloodHoundAD/BloodHound
+      tag: Tool
+      group: tools
+    - name: BloodHound Cypher cheat sheet
+      desc: The queries you actually reuse during AD assessments.
+      href: https://hausec.com/2019/09/09/bloodhound-cypher-cheatsheet/
       tag: Docs
       group: docs
-    - name: ired.team
-      desc: Dense, practical red team notes for Windows and Active Directory.
-      href: https://www.ired.team/
-      tag: Blog
-      group: blogs
-    - name: Certified Pre-Owned
-      desc: The paper that reshaped how the industry thinks about AD attack paths.
-      href: https://posts.specterops.io/certified-pre-owned-d95910965cd2
-      tag: Blog
-      group: blogs
-    - name: Red Team Development and Operations
-      desc: How to build, scope and run a red team engagement.
-      href: https://redteam.guide/
-      tag: Book
-      group: books
-  - n: 5
-    title: Running an engagement
-    learn: Objectives, rules of engagement, deconfliction and reporting, not just exploitation.
-    checkpoint: 'Run a full GOAD chain against stated objectives and produce a red team report: objectives, execution timeline, detections triggered and recommendations.'
+    - name: BloodHound documentation
+      desc: 'Official documentation: collectors, ingestion, queries and the API.'
+      href: https://bloodhound.readthedocs.io/
+      tag: Docs
+      group: docs
+  - n: 11
+    title: Full chains and reporting
+    learn: Chaining enumeration, Kerberos, NTLM, ACL and AD CS work into one scenario, then documenting it so the defenders can fix the graph rather than the symptom.
+    checkpoint: 'Write a full AD assessment report: assumptions, the path you took, detections triggered and remediation in priority order.'
     resources:
     - name: GOAD — Game of Active Directory
       desc: A ready-made vulnerable Active Directory lab with several forests.
       href: https://github.com/Orange-Cyberdefense/GOAD
       tag: Lab
       group: labs
-    - name: WADComs
-      desc: A cheat sheet of AD tools mapped to the technique you need right now.
-      href: https://wadcoms.github.io/
-      tag: Tool
-      group: tools
     - name: Red Team Development and Operations
       desc: How to build, scope and run a red team engagement.
       href: https://redteam.guide/
       tag: Book
       group: books
-    - name: The Hacker Recipes
-      desc: Concise, current AD and Exchange attack recipes.
-      href: https://www.thehacker.recipes/
-      tag: Blog
-      group: blogs
-    - name: TryHackMe — Red Teaming
-      desc: A guided offensive path covering recon, exploitation and the start of Active Directory.
-      href: https://tryhackme.com/path/outline/redteaming
+    - name: HTB Academy — Active Directory Enumeration & Attacks
+      desc: Enumeration, Kerberos abuse and domain takeover, taught against a real lab.
+      href: https://academy.hackthebox.com/course/preview/active-directory-enumeration--attacks
       tag: Course
       group: courses
-- slug: blue
-  title: Blue team, SOC and DFIR
-  kicker: The other half
-  level: After foundations
-  blurb: Detection, triage and forensics. Demand is steady, the work is investigative, and the skills move straight into incident response.
+  - n: 12
+    title: Tools and references
+    learn: 'The working toolset in one place: BloodHound, PowerView, Rubeus, Mimikatz, Impacket, Certipy, plus the references worth keeping open during an assessment.'
+    checkpoint: Install each tool in your lab and run its most common command once, so you are not reading documentation mid-engagement.
+    resources:
+    - name: BloodHound (legacy repo)
+      desc: The original BloodHound repository referenced by most AD material.
+      href: https://github.com/BloodHoundAD/BloodHound
+      tag: Tool
+      group: tools
+    - name: PowerView
+      desc: PowerShell enumeration of Active Directory objects, ACLs and trusts.
+      href: https://github.com/PowerShellMafia/PowerSploit/tree/master/Recon
+      tag: Tool
+      group: tools
+    - name: Rubeus
+      desc: Kerberos abuse from ticket requests through roasting.
+      href: https://github.com/GhostPack/Rubeus
+      tag: Tool
+      group: tools
+    - name: Mimikatz
+      desc: Credential extraction and Kerberos manipulation, for lab use.
+      href: https://github.com/gentilkiwi/mimikatz
+      tag: Tool
+      group: tools
+    - name: Impacket
+      desc: Python implementations of Windows protocols for authenticated attacks.
+      href: https://github.com/fortra/impacket
+      tag: Tool
+      group: tools
+    - name: Certipy
+      desc: Enumerate and abuse AD Certificate Services, ESC1 through ESC8.
+      href: https://github.com/ly4k/Certipy
+      tag: Tool
+      group: tools
+    - name: The Hacker Recipes — AD movement
+      desc: Concise recipes for moving through a domain once you have a foothold.
+      href: https://www.thehacker.recipes/ad/movement
+      tag: Docs
+      group: docs
+    - name: PayloadsAllTheThings — AD attack
+      desc: The AD section of the payload collection, as a methodology.
+      href: https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Methodology%20and%20Resources/Active%20Directory%20Attack.md
+      tag: Docs
+      group: docs
+    - name: ADSecurity.org
+      desc: Sean Metcalf's long-running reference on Active Directory attacks and hardening.
+      href: https://adsecurity.org/
+      tag: Blog
+      group: blogs
+    - name: BloodHound documentation
+      desc: 'Official documentation: collectors, ingestion, queries and the API.'
+      href: https://bloodhound.readthedocs.io/
+      tag: Docs
+      group: docs
+    - name: BloodHound Cypher cheat sheet
+      desc: The queries you actually reuse during AD assessments.
+      href: https://hausec.com/2019/09/09/bloodhound-cypher-cheatsheet/
+      tag: Docs
+      group: docs
+    - name: AD exploitation cheat sheet
+      desc: A dense command reference for every stage of an AD attack.
+      href: https://github.com/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet
+      tag: Docs
+      group: docs
+- slug: exploitation
+  title: Binary exploitation
+  kicker: Low-level
+  level: After essentials
+  blurb: 'Memory corruption from first principles: the stack, the heap, the kernel. Slow to learn, hard to fake, and still the deepest skill in offensive security.'
   stages:
   - n: 1
-    title: Detection fundamentals
-    learn: 'How telemetry becomes an alert: log sources, ATT&CK mapping and detection-as-code.'
-    checkpoint: Write five Sigma rules, then validate them by running the matching Atomic Red Team tests and capturing the events they should match.
+    title: Programming and assembly
+    learn: C and C++ memory, pointers, the process memory map, stack frames and calling conventions, then enough x86-64 to read a disassembly without guessing.
+    checkpoint: Write a C program with a buffer overflow, compile it with protections off, and explain the stack at the moment it crashes.
     resources:
-    - name: Sigma
-      desc: Vendor-neutral detection rules you can convert to any SIEM.
-      href: https://github.com/SigmaHQ/sigma
-      tag: Tool
-      group: tools
-    - name: Atomic Red Team
-      desc: Small tests that emulate ATT&CK techniques so you can validate detections.
-      href: https://github.com/redcanaryco/atomic-red-team
-      tag: Tool
-      group: tools
+    - name: pwn.college — program security
+      desc: 'The core memory corruption track: overflows, ROP and mitigations.'
+      href: https://pwn.college/program-security/program-security/
+      tag: Course
+      group: courses
+    - name: pwn.college
+      desc: ASU's free, lab-first exploitation curriculum.
+      href: https://pwn.college/
+      tag: Course
+      group: courses
+    - name: Life of Binaries
+      desc: OpenSecurityTraining's course on how executables are built and loaded.
+      href: https://opensecuritytraining.info/LifeOfBinaries.html
+      tag: Course
+      group: courses
+    - name: Arch1001 — x86-64 assembly
+      desc: OpenSecurityTraining2's assembly course, the best free one there is.
+      href: https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+Arch1001_x86-64_Asm+2021_v1/about
+      tag: Course
+      group: courses
+    - name: FahemSec — Binary exploitation roadmap
+      desc: A three-stage roadmap through memory corruption and kernel work.
+      href: https://fahemsec.com/roadmaps/exploitation
+      tag: Docs
+      group: docs
+  - n: 2
+    title: Userspace memory corruption
+    learn: Stack overflows, off-by-one and saved frame overwrites, then return-oriented programming, allocator misuse and file-structure exploitation.
+    checkpoint: Take a stack overflow to control of the instruction pointer, then do it again with NX enabled using a ROP chain.
+    resources:
+    - name: pwn.college — return-oriented programming
+      desc: ROP from first principles, with labs.
+      href: https://pwn.college/program-security/return-oriented-programming/
+      tag: Course
+      group: courses
+    - name: pwn.college — allocator misuse
+      desc: How allocator behaviour turns a small bug into a primitive.
+      href: https://pwn.college/program-security/dynamic-allocator-misuse/
+      tag: Course
+      group: courses
+    - name: pwn.college — allocator exploitation
+      desc: Heap and allocator exploitation, lab by lab.
+      href: https://pwn.college/cse494-s2023/dynamic-allocator-exploitation
+      tag: Course
+      group: courses
+    - name: pwn.college — file structure exploits
+      desc: Exploiting FILE structures, a classic modern heap technique.
+      href: https://pwn.college/cse598-se-s2025/file-struct-exploits
+      tag: Course
+      group: courses
+  - n: 3
+    title: Kernel vulnerabilities
+    learn: 'The kernel attack surface: arbitrary read and write primitives, use-after-free, double free, and how one kernel bug becomes root.'
+    checkpoint: Take a known kernel use-after-free in a lab VM from crash to root, documenting every primitive you used.
+    resources:
+    - name: pwn.college — kernel security
+      desc: Kernel exploitation lectures and labs.
+      href: https://pwn.college/cse466-f2022/kernel-security
+      tag: Course
+      group: courses
+    - name: pwn.college — kernel exploitation
+      desc: Turning kernel bugs into privilege escalation.
+      href: https://pwn.college/software-exploitation/kernel-exploitation/
+      tag: Course
+      group: courses
+- slug: incident-response
+  title: Incident response
+  kicker: Defensive
+  level: After essentials
+  blurb: 'Detection, triage and forensics, in the order an analyst actually works: understand the attacker, read the evidence, build the timeline, contain without destroying it.'
+  stages:
+  - n: 1
+    title: ATT&CK and attacker behaviour
+    learn: You cannot find what you do not understand. The attack lifecycle from initial access to exfiltration, and which log source shows each phase.
+    checkpoint: Map one technique from each ATT&CK tactic to the log source that would reveal it.
+    resources:
     - name: MITRE ATT&CK
       desc: The technique knowledge base that defenders and red teams both map to.
       href: https://attack.mitre.org/
       tag: Docs
       group: docs
-    - name: Detection Engineering Weekly
-      desc: Practical detection-as-code writing, week by week.
-      href: https://www.detectionengineering.net/
+    - name: The DFIR Report
+      desc: Detailed walkthroughs of real intrusions, with IOCs and timelines.
+      href: https://thedfirreport.com/
       tag: Blog
       group: blogs
-    - name: TryHackMe — Introduction to Cyber Defense
-      desc: 'Defensive fundamentals: SOC roles, frameworks and incident response basics.'
-      href: https://tryhackme.com/path/outline/introtoCyberDefense
-      tag: Course
-      group: courses
+    - name: Unit 42
+      desc: 'Palo Alto''s threat research: actor profiles and incident analysis.'
+      href: https://unit42.paloaltonetworks.com/
+      tag: Blog
+      group: blogs
+    - name: CrowdStrike blog
+      desc: Adversary research and intrusion reporting.
+      href: https://www.crowdstrike.com/blog/
+      tag: Blog
+      group: blogs
+    - name: Trend Micro research
+      desc: Threat research and campaign reporting.
+      href: https://www.trendmicro.com/vinfo/us/security/research-and-analysis
+      tag: Blog
+      group: blogs
+    - name: FahemSec — Incident response roadmap
+      desc: A long IR roadmap covering evidence, tooling and response process.
+      href: https://fahemsec.com/roadmaps/incident-response
+      tag: Docs
+      group: docs
   - n: 2
-    title: SIEM and log analysis
-    learn: Query languages, field normalisation, dashboards, and why most alerts are noise until you tune them.
-    checkpoint: Stand up a free Splunk or Elastic instance, ingest host logs, then build three detections and one dashboard and explain every field you used.
+    title: Windows event logs
+    learn: 'The events that matter: 4624 and 4625 logons, 4672 privilege use, service installation, process creation, and what Sysmon adds on top.'
+    checkpoint: From a sample EVTX, build a logon timeline and identify the one logon that does not belong.
     resources:
-    - name: Splunk free courses
-      desc: Searching, dashboards and detection engineering in a real SIEM.
-      href: https://www.splunk.com/en_us/training/free-courses/overview.html
-      tag: Course
-      group: courses
-    - name: Microsoft SC-200 path
-      desc: Sentinel, Defender and KQL for security operations work.
-      href: https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/
-      tag: Course
-      group: courses
+    - name: Sysmon
+      desc: 'Microsoft''s system monitor: the process, file and network events analysts rely on.'
+      href: https://github.com/Sysinternals/SysmonForLinux
+      tag: Tool
+      group: tools
+    - name: Eric Zimmerman's tools
+      desc: The Windows forensic suite analysts reach for daily.
+      href: https://ericzimmerman.github.io/
+      tag: Tool
+      group: tools
+    - name: Hayabusa
+      desc: Fast Windows event log analysis driven by Sigma rules.
+      href: https://github.com/Yamato-Security/hayabusa
+      tag: Tool
+      group: tools
+  - n: 3
+    title: EDR telemetry
+    learn: 'What an endpoint agent actually records: process trees with command lines, file writes with hashes, network connections, registry changes and the parent-child relationships that give an intrusion away.'
+    checkpoint: Describe, field by field, what an EDR would record for a PowerShell download-and-execute.
+    resources:
+    - name: Elastic Security
+      desc: The free tier SIEM and endpoint agent most home labs start with.
+      href: https://www.elastic.co/security
+      tag: Tool
+      group: tools
+    - name: Velociraptor
+      desc: Endpoint visibility and hunting at fleet scale.
+      href: https://docs.velociraptor.app/
+      tag: Docs
+      group: docs
+    - name: EDR telemetry
+      desc: A comparison of what each EDR product actually logs.
+      href: https://github.com/tsale/EDR-Telemetry
+      tag: Docs
+      group: docs
+  - n: 4
+    title: Network evidence
+    learn: 'DNS, proxy, firewall and flow logs: what lateral movement, exfiltration and command-and-control look like in each one.'
+    checkpoint: From a pcap and a proxy log, find one beaconing pattern and state the interval and the destination.
+    resources:
+    - name: Wireshark documentation
+      desc: The official guide and reference for capture and display filters.
+      href: https://www.wireshark.org/docs/
+      tag: Docs
+      group: docs
+    - name: Zeek documentation
+      desc: Zeek scripting, log formats and protocol analysis.
+      href: https://docs.zeek.org/
+      tag: Docs
+      group: docs
+    - name: Malware-Traffic-Analysis
+      desc: Real pcaps and exercises for practising network forensics.
+      href: https://www.malware-traffic-analysis.net/
+      tag: Blog
+      group: blogs
+  - n: 5
+    title: Windows host forensics
+    learn: 'Registry hives, Prefetch, Amcache, ShimCache, LNK files, jump lists and the MFT: what ran, when, and what was left behind.'
+    checkpoint: Prove what executed on a Windows image and when, using at least three independent artefact types.
+    resources:
+    - name: Eric Zimmerman's tools
+      desc: The Windows forensic suite analysts reach for daily.
+      href: https://ericzimmerman.github.io/
+      tag: Tool
+      group: tools
+    - name: 13Cubed resources
+      desc: DFIR training material and artefact references from 13Cubed.
+      href: https://www.13cubed.com/
+      tag: Docs
+      group: docs
+    - name: Autopsy
+      desc: Open-source disk forensics with timeline and keyword analysis.
+      href: https://www.autopsy.com/
+      tag: Tool
+      group: tools
+    - name: The Sleuth Kit
+      desc: The library and CLI behind most disk forensics work.
+      href: https://www.sleuthkit.org/
+      tag: Tool
+      group: tools
+  - n: 6
+    title: Linux and macOS artefacts
+    learn: auth.log and secure, systemd units and cron as persistence, shell history, and the macOS unified log.
+    checkpoint: From a Linux host image, reconstruct who logged in, when, and what they ran.
+    resources:
+    - name: Autopsy
+      desc: Open-source disk forensics with timeline and keyword analysis.
+      href: https://www.autopsy.com/
+      tag: Tool
+      group: tools
+    - name: The Sleuth Kit
+      desc: The library and CLI behind most disk forensics work.
+      href: https://www.sleuthkit.org/
+      tag: Tool
+      group: tools
+    - name: Volatility 3
+      desc: Memory forensics for processes, injections and artefacts.
+      href: https://github.com/volatilityfoundation/volatility3
+      tag: Tool
+      group: tools
+  - n: 7
+    title: Cloud and SaaS evidence
+    learn: Entra sign-in and audit logs, CloudTrail, GCP audit logs, and what SaaS audit trails give you that endpoint data cannot.
+    checkpoint: From an Entra or CloudTrail export, find a suspicious sign-in and name the fields that gave it away.
+    resources:
+    - name: Azure security documentation
+      desc: Microsoft's security documentation index for Azure.
+      href: https://learn.microsoft.com/en-us/azure/security/
+      tag: Docs
+      group: docs
+    - name: AWS CloudTrail
+      desc: 'The AWS API audit trail: what it records and how to query it.'
+      href: https://docs.aws.amazon.com/cloudtrail/
+      tag: Docs
+      group: docs
+    - name: GCP audit logs
+      desc: Google Cloud's audit log types and what each records.
+      href: https://cloud.google.com/logging/docs/audit
+      tag: Docs
+      group: docs
+  - n: 8
+    title: Order of volatility
+    learn: 'What to collect before it disappears: memory, connections, running processes, then disk, then remote logs. Getting this order wrong loses the case.'
+    checkpoint: Write a collection plan for a live compromised laptop, in priority order, with the tool for each step.
+    resources:
+    - name: Volatility 3
+      desc: Memory forensics for processes, injections and artefacts.
+      href: https://github.com/volatilityfoundation/volatility3
+      tag: Tool
+      group: tools
+    - name: Velociraptor
+      desc: Endpoint visibility and hunting at fleet scale.
+      href: https://docs.velociraptor.app/
+      tag: Docs
+      group: docs
+    - name: The Art of Memory Forensics
+      desc: The reference for Windows and Linux memory analysis.
+      href: https://www.wiley.com/en-us/The+Art+of+Memory+Forensics-p-9781118825099
+      tag: Book
+      group: books
+  - n: 9
+    title: Incident vocabulary
+    learn: Event, alert and incident; the common incident types; severity; and who does what on a response.
+    checkpoint: Classify five scenarios as event, alert or incident, and justify each call in one line.
+    resources:
+    - name: SANS posters
+      desc: One-page references for DFIR, logging and attack detection.
+      href: https://www.sans.org/posters/
+      tag: Docs
+      group: docs
+    - name: The DFIR Report
+      desc: Detailed walkthroughs of real intrusions, with IOCs and timelines.
+      href: https://thedfirreport.com/
+      tag: Blog
+      group: blogs
     - name: LetsDefend
       desc: A SOC simulator with real alert triage and investigation practice.
       href: https://letsdefend.io/
       tag: Lab
       group: labs
-    - name: TryHackMe — SOC Level 1
-      desc: 'A guided analyst path: SIEM, network and endpoint investigation, and phishing analysis.'
-      href: https://tryhackme.com/path/outline/soclevel1
-      tag: Course
-      group: courses
-  - n: 3
-    title: Triage and incident response
-    learn: 'The analyst loop: verify, scope, contain, document. Plus how real intrusions actually unfold, hour by hour.'
-    checkpoint: Work three LetsDefend alerts end to end and write a timeline plus verdict for each, including whether you would escalate and why.
+  - n: 10
+    title: Triage workflow
+    learn: True or false positive, affected users and hosts, the time window, and what has to happen in the first hour.
+    checkpoint: Triage a real alert end to end and write the one-paragraph verdict you would send to your lead.
     resources:
     - name: LetsDefend
       desc: A SOC simulator with real alert triage and investigation practice.
@@ -648,9 +1079,104 @@
       href: https://blueteamlabs.online/
       tag: Lab
       group: labs
+    - name: CyberDefenders
+      desc: DFIR and threat-hunting challenges built on real artefacts.
+      href: https://cyberdefenders.org/
+      tag: Lab
+      group: labs
+  - n: 11
+    title: The five investigation questions
+    learn: What happened, what did they do, what did they touch, how did they get in, and are they still here. Every artefact you collect answers one of them.
+    checkpoint: Answer those five questions for one practice incident, with the evidence behind each answer.
+    resources:
     - name: The DFIR Report
       desc: Detailed walkthroughs of real intrusions, with IOCs and timelines.
       href: https://thedfirreport.com/
+      tag: Blog
+      group: blogs
+    - name: CyberDefenders
+      desc: DFIR and threat-hunting challenges built on real artefacts.
+      href: https://cyberdefenders.org/
+      tag: Lab
+      group: labs
+    - name: Blue Team Labs Online
+      desc: Defensive challenges scored like a real analyst queue.
+      href: https://blueteamlabs.online/
+      tag: Lab
+      group: labs
+  - n: 12
+    title: Building timelines
+    learn: Pivoting backwards from a known event and forwards from an entry point, and normalising time across sources that do not agree.
+    checkpoint: Build a single UTC timeline from three log sources for one incident, with a source label on every line.
+    resources:
+    - name: Eric Zimmerman's tools
+      desc: The Windows forensic suite analysts reach for daily.
+      href: https://ericzimmerman.github.io/
+      tag: Tool
+      group: tools
+    - name: Chainsaw
+      desc: Fast, Sigma-powered hunting through Windows event logs.
+      href: https://github.com/WithSecureLabs/chainsaw
+      tag: Tool
+      group: tools
+    - name: Hayabusa
+      desc: Fast Windows event log analysis driven by Sigma rules.
+      href: https://github.com/Yamato-Security/hayabusa
+      tag: Tool
+      group: tools
+  - n: 13
+    title: The response lifecycle
+    learn: Preparation, detection, analysis, containment, eradication, recovery and lessons learned, and the playbook each stage needs before you need it.
+    checkpoint: Write a one-page playbook for ransomware on a file server, from detection to recovery.
+    resources:
+    - name: SANS reading room
+      desc: Thousands of free practitioner papers, including IR process material.
+      href: https://www.sans.org/white-papers/
+      tag: Docs
+      group: docs
+    - name: SANS posters
+      desc: One-page references for DFIR, logging and attack detection.
+      href: https://www.sans.org/posters/
+      tag: Docs
+      group: docs
+    - name: The DFIR Report
+      desc: Detailed walkthroughs of real intrusions, with IOCs and timelines.
+      href: https://thedfirreport.com/
+      tag: Blog
+      group: blogs
+  - n: 14
+    title: Containment decisions
+    learn: 'Speed against evidence: isolating a host, disabling an account, and the moment when containing tips the attacker off.'
+    checkpoint: For one scenario, write the containment decision and the trade-off you accepted.
+    resources:
+    - name: The DFIR Report
+      desc: Detailed walkthroughs of real intrusions, with IOCs and timelines.
+      href: https://thedfirreport.com/
+      tag: Blog
+      group: blogs
+    - name: SANS reading room
+      desc: Thousands of free practitioner papers, including IR process material.
+      href: https://www.sans.org/white-papers/
+      tag: Docs
+      group: docs
+    - name: Blue Team Labs Online
+      desc: Defensive challenges scored like a real analyst queue.
+      href: https://blueteamlabs.online/
+      tag: Lab
+      group: labs
+  - n: 15
+    title: Common pitfalls
+    learn: Tunnel vision on one host, premature containment, missing the second foothold, and trusting a single data source.
+    checkpoint: List five mistakes and the check in your own process that catches each one.
+    resources:
+    - name: The DFIR Report
+      desc: Detailed walkthroughs of real intrusions, with IOCs and timelines.
+      href: https://thedfirreport.com/
+      tag: Blog
+      group: blogs
+    - name: Detection Engineering Weekly
+      desc: Practical detection-as-code writing, week by week.
+      href: https://www.detectionengineering.net/
       tag: Blog
       group: blogs
     - name: SANS posters
@@ -658,29 +1184,99 @@
       href: https://www.sans.org/posters/
       tag: Docs
       group: docs
-  - n: 4
-    title: Endpoint and memory forensics
-    learn: 'The artefacts that survive: process trees, injected memory, MFT, registry, event logs and timelines.'
-    checkpoint: 'Analyse a memory image: extract the process tree, find one injected region, and write what the malware did and when.'
+  - n: 16
+    title: Collection at scale
+    learn: 'Velociraptor for live response: hunting across a fleet, collecting artefacts on demand, and keeping the collection defensible.'
+    checkpoint: Deploy Velociraptor to a lab host and collect a process listing plus one file, then explain the artefact you used.
+    resources:
+    - name: Velociraptor
+      desc: Endpoint visibility and hunting at fleet scale.
+      href: https://docs.velociraptor.app/
+      tag: Docs
+      group: docs
+    - name: Eric Zimmerman's tools
+      desc: The Windows forensic suite analysts reach for daily.
+      href: https://ericzimmerman.github.io/
+      tag: Tool
+      group: tools
+    - name: Chainsaw
+      desc: Fast, Sigma-powered hunting through Windows event logs.
+      href: https://github.com/WithSecureLabs/chainsaw
+      tag: Tool
+      group: tools
+  - n: 17
+    title: Log analysis platforms
+    learn: Elastic and Kibana, Splunk's free tier, and command-line parsing when a platform is not available.
+    checkpoint: Ingest a day of Windows logs into Elastic or Splunk and build three searches you would keep.
+    resources:
+    - name: Elastic documentation
+      desc: Elasticsearch, Kibana and the security app documentation.
+      href: https://www.elastic.co/guide/index.html
+      tag: Docs
+      group: docs
+    - name: Splunk Free
+      desc: The free Splunk tier, enough to learn the query language properly.
+      href: https://www.splunk.com/en_us/download.html
+      tag: Tool
+      group: tools
+    - name: Microsoft SC-200 path
+      desc: Sentinel, Defender and KQL for security operations work.
+      href: https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/
+      tag: Course
+      group: courses
+  - n: 18
+    title: Windows artefact tooling
+    learn: MFTECmd, PECmd, EvtxECmd, Registry Explorer, Timeline Explorer, Chainsaw and Hayabusa, and when to reach for which.
+    checkpoint: Parse an EVTX with Chainsaw and an MFT with MFTECmd, then merge both into one timeline.
+    resources:
+    - name: Eric Zimmerman's tools
+      desc: The Windows forensic suite analysts reach for daily.
+      href: https://ericzimmerman.github.io/
+      tag: Tool
+      group: tools
+    - name: Chainsaw
+      desc: Fast, Sigma-powered hunting through Windows event logs.
+      href: https://github.com/WithSecureLabs/chainsaw
+      tag: Tool
+      group: tools
+    - name: Hayabusa
+      desc: Fast Windows event log analysis driven by Sigma rules.
+      href: https://github.com/Yamato-Security/hayabusa
+      tag: Tool
+      group: tools
+  - n: 19
+    title: Network analysis tooling
+    learn: Wireshark for packets, Zeek for structured traffic logs, and the handoff between the two.
+    checkpoint: Analyse a capture in Wireshark, then confirm the same finding from Zeek logs.
+    resources:
+    - name: Wireshark documentation
+      desc: The official guide and reference for capture and display filters.
+      href: https://www.wireshark.org/docs/
+      tag: Docs
+      group: docs
+    - name: Zeek documentation
+      desc: Zeek scripting, log formats and protocol analysis.
+      href: https://docs.zeek.org/
+      tag: Docs
+      group: docs
+    - name: Wireshark sample captures
+      desc: Real capture files for practising protocol analysis offline.
+      href: https://wiki.wireshark.org/SampleCaptures
+      tag: Docs
+      group: docs
+  - n: 20
+    title: Memory analysis tooling
+    learn: 'Volatility 3 and MemProcFS: process listing, injected regions, network connections and registry hives held in memory.'
+    checkpoint: Find an injected process in a memory image and dump it for triage.
     resources:
     - name: Volatility 3
       desc: Memory forensics for processes, injections and artefacts.
       href: https://github.com/volatilityfoundation/volatility3
       tag: Tool
       group: tools
-    - name: Eric Zimmerman's tools
-      desc: The Windows forensic suite analysts reach for daily.
-      href: https://ericzimmerman.github.io/
-      tag: Tool
-      group: tools
-    - name: Autopsy
-      desc: Open-source disk forensics with timeline and keyword analysis.
-      href: https://www.autopsy.com/
-      tag: Tool
-      group: tools
-    - name: The Sleuth Kit
-      desc: The library and CLI behind most disk forensics work.
-      href: https://www.sleuthkit.org/
+    - name: MemProcFS
+      desc: Memory analysis through a mounted file system view of a dump.
+      href: https://github.com/ufrisk/MemProcFS
       tag: Tool
       group: tools
     - name: The Art of Memory Forensics
@@ -688,60 +1284,201 @@
       href: https://www.wiley.com/en-us/The+Art+of+Memory+Forensics-p-9781118825099
       tag: Book
       group: books
-    - name: 13Cubed
-      desc: Short, precise DFIR videos on artefacts and tooling.
-      href: https://www.youtube.com/@13Cubed
-      tag: Video
-      group: blogs
-  - n: 5
-    title: Threat hunting and reporting
-    learn: 'Hunting is a hypothesis, not a scan: logs, pcaps and endpoint data aimed at one stated question.'
-    checkpoint: 'Complete two CyberDefenders challenges and write a hunt report: hypothesis, data used, findings and the gaps in coverage you found.'
+  - n: 21
+    title: Practice and training
+    learn: 'Labs that mirror the job: blue team CTFs, DFIR challenges and the courses that are worth the money.'
+    checkpoint: Complete two DFIR challenges and write the report a hiring manager would want to read.
     resources:
-    - name: CyberDefenders
-      desc: DFIR and threat-hunting challenges built on real artefacts.
-      href: https://cyberdefenders.org/
+    - name: XINTRA
+      desc: Free DFIR and blue team labs with realistic scenarios.
+      href: https://www.xintra.org/
       tag: Lab
       group: labs
-    - name: Chainsaw
-      desc: Fast, Sigma-powered hunting through Windows event logs.
-      href: https://github.com/WithSecureLabs/chainsaw
-      tag: Tool
-      group: tools
-    - name: Velociraptor
-      desc: Endpoint visibility and hunting at fleet scale.
-      href: https://docs.velociraptor.app/
-      tag: Docs
-      group: docs
-    - name: Malware-Traffic-Analysis
-      desc: Real pcaps and exercises for practising network forensics.
-      href: https://www.malware-traffic-analysis.net/
+    - name: CyberDefenders — blue team CTFs
+      desc: DFIR and threat hunting challenges built on real artefacts.
+      href: https://cyberdefenders.org/blueteam-ctf-challenges/
+      tag: Lab
+      group: labs
+    - name: The DFIR Report
+      desc: Detailed walkthroughs of real intrusions, with IOCs and timelines.
+      href: https://thedfirreport.com/
       tag: Blog
       group: blogs
-    - name: Practical Malware Analysis
-      desc: Static and dynamic analysis of real samples, with labs.
-      href: https://nostarch.com/malware.htm
-      tag: Book
-      group: books
-- slug: cloud
-  title: Cloud security
-  kicker: Where the growth is
-  level: After networking
-  blurb: Identity is the new perimeter. Most cloud breaches are misconfiguration and over-permission, which makes this one of the most learnable paths.
+    - name: SANS FOR508
+      desc: The incident response and threat hunting course, the industry benchmark.
+      href: https://www.sans.org/cyber-security-courses/advanced-incident-response-threat-hunting-training/
+      tag: Course
+      group: courses
+    - name: LetsDefend
+      desc: A SOC simulator with real alert triage and investigation practice.
+      href: https://letsdefend.io/
+      tag: Lab
+      group: labs
+    - name: Blue Team Labs Online
+      desc: Defensive challenges scored like a real analyst queue.
+      href: https://blueteamlabs.online/
+      tag: Lab
+      group: labs
+- slug: android-security
+  title: Android security
+  kicker: Mobile
+  level: After essentials
+  blurb: Android apps ship a lot of logic and a lot of secrets. Static and dynamic analysis, then the bypasses that make a locked-down app give up its data.
   stages:
   - n: 1
-    title: Cloud model and shared responsibility
-    learn: Regions, accounts, VPCs, and what the provider secures versus what you still have to.
-    checkpoint: Deploy a small project in AWS or Azure and write down, service by service, which side of the shared-responsibility line each control sits on.
+    title: Android fundamentals
+    learn: The OS architecture, the security model, UID separation and sandboxing, permissions, and the app package format you will be pulling apart.
+    checkpoint: Pull an APK from a lab app, unpack it, and list its permissions and exported components.
+    resources:
+    - name: Hextree — Android security map
+      desc: A structured, exercise-driven map of Android security topics.
+      href: https://app.hextree.io/map/android
+      tag: Course
+      group: courses
+    - name: AndroGoat
+      desc: An Android app built with known vulnerabilities to find.
+      href: https://github.com/satishpatnayak/AndroGoat
+      tag: Lab
+      group: labs
+    - name: OWASP MASVS and MASTG
+      desc: The mobile security standard and testing guide in one place.
+      href: https://mas.owasp.org/
+      tag: Docs
+      group: docs
+    - name: FahemSec — Android security roadmap
+      desc: A stage-by-stage Android roadmap from fundamentals to runtime manipulation.
+      href: https://fahemsec.com/roadmaps/android-security
+      tag: Docs
+      group: docs
+  - n: 2
+    title: Static analysis
+    learn: 'Reading an app without running it: insecure logging, data stored in the clear, hardcoded secrets, exported components and task hijacking.'
+    checkpoint: Find three issues in a lab APK by reading only, and quote the line of code or manifest entry for each.
+    resources:
+    - name: InsecureShop
+      desc: An intentionally insecure Android shopping app for practice.
+      href: https://github.com/hax0rgb/InsecureShop
+      tag: Lab
+      group: labs
+    - name: Allsafe
+      desc: A small Android app with a long list of planted vulnerabilities.
+      href: https://github.com/t0thkr1s/allsafe-android
+      tag: Lab
+      group: labs
+    - name: OWASP MASVS and MASTG
+      desc: The mobile security standard and testing guide in one place.
+      href: https://mas.owasp.org/
+      tag: Docs
+      group: docs
+  - n: 3
+    title: Dynamic analysis
+    learn: 'Runtime behaviour: WebView security, deep links and app links, exported components being invoked, and hooking with Frida.'
+    checkpoint: Invoke an exported component from adb that the app never expected you to reach, and capture the result.
+    resources:
+    - name: Oversecured — WebView checklist
+      desc: The specific WebView flaws that keep appearing in Android apps.
+      href: https://blog.oversecured.com/Android-security-checklist-webview/
+      tag: Blog
+      group: blogs
+    - name: Frida documentation
+      desc: 'Dynamic instrumentation: hooking, scripting and the JavaScript API.'
+      href: https://frida.re/docs/home/
+      tag: Docs
+      group: docs
+    - name: Mobile Hacking Lab
+      desc: Free and paid mobile security labs with guided challenges.
+      href: https://www.mobilehackinglab.com/
+      tag: Lab
+      group: labs
+  - n: 4
+    title: Runtime manipulation
+    learn: Root detection and how it is bypassed, SSL pinning and how it is bypassed, Magisk and the tooling that makes either possible.
+    checkpoint: Bypass both root detection and certificate pinning on a lab app, and show the intercepted traffic.
+    resources:
+    - name: Frida documentation
+      desc: 'Dynamic instrumentation: hooking, scripting and the JavaScript API.'
+      href: https://frida.re/docs/home/
+      tag: Docs
+      group: docs
+    - name: Frida CodeShare
+      desc: Community Frida scripts you can adapt instead of writing from zero.
+      href: https://codeshare.frida.re/
+      tag: Tool
+      group: tools
+    - name: OWASP MASTG
+      desc: The mobile application security testing guide, as a living repo.
+      href: https://github.com/OWASP/owasp-mastg
+      tag: Docs
+      group: docs
+  - n: 5
+    title: Advanced topics
+    learn: 'Intent redirection, dirty stream, dynamic code loading, biometric bypass and cross-platform frameworks: the bugs that pay.'
+    checkpoint: Read one published Android vulnerability writeup and reproduce its root cause in a lab app.
+    resources:
+    - name: OWASP MASTG
+      desc: The mobile application security testing guide, as a living repo.
+      href: https://github.com/OWASP/owasp-mastg
+      tag: Docs
+      group: docs
+    - name: OWASP MASVS and MASTG
+      desc: The mobile security standard and testing guide in one place.
+      href: https://mas.owasp.org/
+      tag: Docs
+      group: docs
+    - name: OWASP Mobile Top 10
+      desc: The mobile risk categories, with examples and mitigations.
+      href: https://owasp.org/www-project-mobile-top-10/
+      tag: Docs
+      group: docs
+  - n: 6
+    title: Practice labs
+    learn: Deliberately vulnerable apps and guided labs, which is the fastest way to build the pattern recognition.
+    checkpoint: Finish three labs from different sources and write up the one that took you longest.
+    resources:
+    - name: InsecureShop
+      desc: An intentionally insecure Android shopping app for practice.
+      href: https://github.com/hax0rgb/InsecureShop
+      tag: Lab
+      group: labs
+    - name: Allsafe
+      desc: A small Android app with a long list of planted vulnerabilities.
+      href: https://github.com/t0thkr1s/allsafe-android
+      tag: Lab
+      group: labs
+    - name: Mobile Hacking Lab
+      desc: Free and paid mobile security labs with guided challenges.
+      href: https://www.mobilehackinglab.com/
+      tag: Lab
+      group: labs
+    - name: 8ksec — Android exploitation challenges
+      desc: Structured Android exploitation challenge set with a course wrapper.
+      href: https://academy.8ksec.io/course/android-application-exploitation-challenges
+      tag: Lab
+      group: labs
+    - name: InjuredAndroid
+      desc: A deliberately vulnerable Android app with fifteen staged flags.
+      href: https://github.com/B3nac/InjuredAndroid
+      tag: Lab
+      group: labs
+    - name: DIVA
+      desc: 'Damn Insecure and Vulnerable App: classic Android practice target.'
+      href: https://github.com/payatu/diva-android
+      tag: Lab
+      group: labs
+- slug: cloud-security
+  title: Cloud pentesting
+  kicker: Cloud
+  level: After network pentesting
+  blurb: Identity is the perimeter now. Most cloud breaches are misconfiguration and over-permission, which makes this one of the most learnable offensive paths.
+  stages:
+  - n: 1
+    title: Cloud principles
+    learn: The shared responsibility model, multi-tenancy, elasticity, regions and availability zones, and the service models that decide what you can even touch.
+    checkpoint: Deploy a small project in one provider and write down, service by service, which side of the responsibility line each control sits on.
     resources:
     - name: AWS Skill Builder
       desc: Free AWS fundamentals and security learning paths.
       href: https://skillbuilder.aws/
-      tag: Course
-      group: courses
-    - name: Microsoft AZ-500 path
-      desc: Identity, platform protection and security operations in Azure.
-      href: https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/
       tag: Course
       group: courses
     - name: Google Cloud security
@@ -749,24 +1486,44 @@
       href: https://cloud.google.com/security
       tag: Course
       group: courses
-    - name: Google Cloud Skills Boost — security path
-      desc: A security learning path with hands-on Google Cloud labs.
-      href: https://www.cloudskillsboost.google/paths/5
+    - name: Microsoft AZ-500 path
+      desc: Identity, platform protection and security operations in Azure.
+      href: https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/
       tag: Course
       group: courses
+    - name: FahemSec — Cloud pentesting roadmap
+      desc: A provider-by-provider cloud offensive roadmap for AWS, Azure and GCP.
+      href: https://fahemsec.com/roadmaps/cloud-security
+      tag: Docs
+      group: docs
   - n: 2
-    title: Identity and permissions
-    learn: IAM policy evaluation, roles, trust policies, and the privilege-escalation paths that look harmless on a permissions page.
-    checkpoint: In CloudGoat, find and exploit an IAM privilege-escalation path, then write the least-privilege policy that would have blocked it.
+    title: Technology layers
+    learn: 'Identity, compute, containers, serverless, storage and networking: what each one exposes to an attacker and what the default configuration gets wrong.'
+    checkpoint: Draw the layers of one cloud app you have built, and mark the trust boundary between each pair.
     resources:
     - name: AWS Well-Architected — Security Pillar
       desc: The design checklist for building and reviewing AWS security.
       href: https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html
       tag: Docs
       group: docs
+    - name: Kubernetes security concepts
+      desc: Pod security, secrets, network policy and cluster hardening basics.
+      href: https://kubernetes.io/docs/concepts/security/
+      tag: Docs
+      group: docs
     - name: Azure security benchmark
       desc: Control-by-control Azure guidance mapped to common frameworks.
       href: https://learn.microsoft.com/en-us/security/benchmark/azure/
+      tag: Docs
+      group: docs
+  - n: 3
+    title: AWS offensive security
+    learn: IAM users, roles, policies and STS, then the escalation paths that hide inside ordinary permissions and the metadata service that hands out credentials.
+    checkpoint: In a lab account, find one IAM privilege-escalation path and write the least-privilege policy that closes it.
+    resources:
+    - name: AWS IAM privilege escalation
+      desc: The catalogue of IAM permissions that chain into account takeover.
+      href: https://github.com/RhinoSecurityLabs/AWS-IAM-Privilege-Escalation
       tag: Docs
       group: docs
     - name: CloudGoat
@@ -779,249 +1536,1058 @@
       href: https://github.com/RhinoSecurityLabs/pacu
       tag: Tool
       group: tools
-  - n: 3
-    title: Cloud attack paths
-    learn: Metadata services, exposed storage, cross-account trusts, and how one leaked key becomes an account takeover.
-    checkpoint: Clear flaws.cloud levels 1-4 and explain, for each, the exact permission or setting that made it possible.
-    resources:
-    - name: flAWS
-      desc: Six AWS misconfiguration challenges you solve from the CLI.
-      href: https://flaws.cloud/
-      tag: Lab
-      group: labs
-    - name: HackTricks Cloud
-      desc: Cloud attack techniques across AWS, Azure and GCP.
-      href: https://cloud.hacktricks.wiki/
-      tag: Blog
-      group: blogs
-    - name: hackingthe.cloud
-      desc: Practical cloud attack and defence techniques, provider by provider.
-      href: https://hackingthe.cloud/
-      tag: Blog
-      group: blogs
-    - name: ScoutSuite
-      desc: Multi-cloud configuration auditing and reporting.
-      href: https://github.com/nccgroup/ScoutSuite
-      tag: Tool
-      group: tools
   - n: 4
-    title: Containers and Kubernetes
-    learn: Images, namespaces, RBAC, service accounts, and the escape paths that actually matter in production.
-    checkpoint: Run kube-bench on a cluster, fix three findings, then scan an image with Trivy and triage its output by real risk.
+    title: AWS tools and resources
+    learn: 'The AWS offensive toolset and the reference material worth keeping: Pacu, ScoutSuite, CloudGoat, the flaws challenges and the privilege-escalation lists.'
+    checkpoint: Run one scenario in CloudGoat end to end and document the path you took.
     resources:
-    - name: Kubernetes security concepts
-      desc: Pod security, secrets, network policy and cluster hardening basics.
-      href: https://kubernetes.io/docs/concepts/security/
+    - name: Awesome AWS security
+      desc: Curated AWS security tools, talks and reading.
+      href: https://github.com/jassics/awesome-aws-security
       tag: Docs
       group: docs
-    - name: kube-bench
-      desc: Checks a cluster against the CIS Kubernetes benchmark.
-      href: https://github.com/aquasecurity/kube-bench
-      tag: Tool
-      group: tools
-    - name: Kubernetes Goat
-      desc: An intentionally vulnerable cluster with guided attack scenarios.
-      href: https://github.com/madhuakula/kubernetes-goat
+    - name: AWS Cloud Red Team Specialist
+      desc: A paid AWS red team course from CyberWarfare Labs.
+      href: https://cyberwarfare.live/product/aws-cloud-red-team-specialist-carts/
+      tag: Course
+      group: courses
+    - name: flAWS
+      desc: Six AWS misconfiguration challenges you solve from the command line.
+      href: http://flaws.cloud/
       tag: Lab
       group: labs
-    - name: Trivy
-      desc: Scan images, filesystems and IaC for vulnerabilities and misconfiguration.
-      href: https://github.com/aquasecurity/trivy
-      tag: Tool
-      group: tools
+    - name: flaws2.cloud
+      desc: A second set of AWS attack and defence challenges, from attacker to defender.
+      href: http://flaws2.cloud/
+      tag: Lab
+      group: labs
+    - name: AWS IAM privilege escalation
+      desc: The catalogue of IAM permissions that chain into account takeover.
+      href: https://github.com/RhinoSecurityLabs/AWS-IAM-Privilege-Escalation
+      tag: Docs
+      group: docs
+    - name: CloudGoat
+      desc: Deployable vulnerable AWS scenarios for attack practice.
+      href: https://github.com/RhinoSecurityLabs/cloudgoat
+      tag: Lab
+      group: labs
+    - name: CFNGoat
+      desc: Vulnerable AWS infrastructure defined in CloudFormation.
+      href: https://github.com/bridgecrewio/cfngoat
+      tag: Lab
+      group: labs
+    - name: CDKGoat
+      desc: Vulnerable AWS infrastructure defined in CDK, for practice.
+      href: https://github.com/bridgecrewio/cdkgoat
+      tag: Lab
+      group: labs
+    - name: Serverless Goat
+      desc: A deliberately vulnerable serverless application to attack.
+      href: https://github.com/OWASP/Serverless-Goat
+      tag: Lab
+      group: labs
   - n: 5
-    title: Posture, audit and reporting
-    learn: Continuous assessment, evidence and prioritisation for the people who own the account.
-    checkpoint: Run Prowler against your own account, triage the top ten findings into severity order, and write the fix for each.
+    title: Azure offensive security
+    learn: Tenants, subscriptions, resource groups, conditional access and temporary access passes, then the token and consent abuse that follows.
+    checkpoint: In a lab tenant, escalate from a normal user to a role that can read a subscription, and name the permission that allowed it.
     resources:
-    - name: Prowler
-      desc: Multi-cloud security assessment with hundreds of checks.
-      href: https://github.com/prowler-cloud/prowler
-      tag: Tool
-      group: tools
+    - name: Azure security documentation
+      desc: Microsoft's security documentation index for Azure.
+      href: https://learn.microsoft.com/en-us/azure/security/
+      tag: Docs
+      group: docs
     - name: AzureGoat
       desc: Vulnerable Azure infrastructure for real attack practice.
       href: https://github.com/ine-labs/AzureGoat
       tag: Lab
       group: labs
+    - name: Azure security benchmark
+      desc: Control-by-control Azure guidance mapped to common frameworks.
+      href: https://learn.microsoft.com/en-us/security/benchmark/azure/
+      tag: Docs
+      group: docs
+  - n: 6
+    title: Azure tools and resources
+    learn: AADInternals, AzureHound, MicroBurst, TokenTactics and the rest, plus the curated lists that keep them current.
+    checkpoint: Enumerate a lab tenant with AzureHound and draw the paths it finds.
+    resources:
+    - name: Awesome Azure security
+      desc: Curated Azure security tooling and references.
+      href: https://github.com/kmcquade/awesome-azure-security
+      tag: Docs
+      group: docs
+    - name: AzureGoat
+      desc: Vulnerable Azure infrastructure for real attack practice.
+      href: https://github.com/ine-labs/AzureGoat
+      tag: Lab
+      group: labs
+    - name: Awesome Azure pentest
+      desc: Curated Azure offensive tooling and reading.
+      href: https://github.com/Kyuu-Ji/Awesome-Azure-Pentest
+      tag: Docs
+      group: docs
+    - name: Azure Red Team
+      desc: Notes and tooling for Azure offensive work.
+      href: https://github.com/rootsecdev/Azure-Red-Team
+      tag: Docs
+      group: docs
+  - n: 7
+    title: GCP offensive security
+    learn: Organisations, folders, projects and service accounts, and the default permissions that make a leaked key so dangerous.
+    checkpoint: In a lab project, use a leaked service-account key to reach one more resource than the key should allow.
+    resources:
+    - name: HackTricks Cloud — GCP
+      desc: GCP attack techniques, from enumeration to persistence.
+      href: https://cloud.hacktricks.wiki/en/pentesting-cloud/gcp-security/index.html
+      tag: Blog
+      group: blogs
     - name: GCPGoat
       desc: An intentionally vulnerable GCP setup for cloud pentesting.
       href: https://github.com/ine-labs/GCPGoat
       tag: Lab
       group: labs
-    - name: Cloud Security Alliance blog
-      desc: Research and guidance across cloud providers and frameworks.
-      href: https://cloudsecurityalliance.org/blog
+    - name: Google Cloud security
+      desc: Google's overview of IAM, encryption and built-in cloud controls.
+      href: https://cloud.google.com/security
+      tag: Course
+      group: courses
+  - n: 8
+    title: GCP tools and resources
+    learn: The GCP pentest checklist, the bucket and permission tools, and the reference guides.
+    checkpoint: Work through the GCP checklist against a lab project and record every finding.
+    resources:
+    - name: GCP pentest checklist
+      desc: A step-by-step checklist for GCP assessments.
+      href: https://github.com/CyberSecurityUP/GCP-Pentest-Checklist
+      tag: Docs
+      group: docs
+    - name: HackTricks Cloud — GCP
+      desc: GCP attack techniques, from enumeration to persistence.
+      href: https://cloud.hacktricks.wiki/en/pentesting-cloud/gcp-security/index.html
       tag: Blog
       group: blogs
-    - name: AWS Security Blog
-      desc: New AWS security features, guidance and incident lessons.
-      href: https://aws.amazon.com/blogs/security/
-      tag: Blog
-      group: blogs
-- slug: ai
-  title: AI and LLM security
-  kicker: Newest field, least crowded
-  level: After web or foundations
-  blurb: Prompt injection, agent abuse, model supply chain and the controls that actually hold. The literature is public and a portfolio of real findings carries real weight.
+    - name: GCPGoat
+      desc: An intentionally vulnerable GCP setup for cloud pentesting.
+      href: https://github.com/ine-labs/GCPGoat
+      tag: Lab
+      group: labs
+- slug: cryptography
+  title: Cryptography
+  kicker: Applied crypto
+  level: After essentials
+  blurb: The mathematics behind the primitives you use every day, and the ways implementations get them wrong. Best learned by breaking things in a lab.
   stages:
   - n: 1
-    title: How LLM applications actually work
-    learn: Tokens, context windows, tools, retrieval and system prompts. Understand the trust boundary before you try to break it.
-    checkpoint: 'Draw the trust boundaries of one LLM app you use: what counts as trusted input, what is untrusted, and where instructions and data get mixed.'
+    title: Modular arithmetic
+    learn: 'The groundwork: greatest common divisor, the extended GCD, modular arithmetic and inverses, and why every asymmetric scheme depends on them.'
+    checkpoint: Implement extended GCD and modular inverse in Python from scratch, then solve the first CryptoHack modular set.
     resources:
-    - name: Learn Prompting
-      desc: Prompt engineering fundamentals plus a dedicated AI security track.
-      href: https://learnprompting.org/
+    - name: CryptoHack — modular arithmetic
+      desc: GCD, modular inverses and the number theory every cipher rests on.
+      href: https://cryptohack.org/courses/modular/course_details/
       tag: Course
       group: courses
-    - name: AI for Everyone
-      desc: A non-technical grounding in what AI can and cannot do.
-      href: https://www.deeplearning.ai/courses/ai-for-everyone/
-      tag: Course
-      group: courses
-    - name: OWASP GenAI Security Project
-      desc: Guidance, threat models and testing resources for generative AI.
-      href: https://genai.owasp.org/
+    - name: Crypto 101
+      desc: A free, practical introduction to cryptography written for developers.
+      href: https://www.crypto101.io/
+      tag: Book
+      group: books
+    - name: FahemSec — Cryptography roadmap
+      desc: A roadmap through modular arithmetic, ciphers, RSA, DH and elliptic curves.
+      href: https://fahemsec.com/roadmaps/cryptography
       tag: Docs
       group: docs
   - n: 2
-    title: The threat landscape
-    learn: 'The shared taxonomies: OWASP''s LLM Top 10, MITRE ATLAS, NIST''s adversarial ML work, and what has actually gone wrong in the field.'
-    checkpoint: Map three real incidents from the AI Incident Database to specific LLM Top 10 entries, and say which control would have helped.
+    title: Symmetric ciphers
+    learn: AES structure, round keys, confusion and diffusion, block modes and IVs, and the failure modes that come from reusing them.
+    checkpoint: Break a challenge that reuses an AES key or a nonce, and explain the flaw in two lines.
     resources:
-    - name: OWASP Top 10 for LLM Applications
-      desc: The shared taxonomy of LLM risks, with mitigations for each.
-      href: https://genai.owasp.org/llm-top-10/
-      tag: Docs
-      group: docs
-    - name: MITRE ATLAS
-      desc: ATT&CK-style techniques for attacks on AI systems.
-      href: https://atlas.mitre.org/
-      tag: Docs
-      group: docs
-    - name: NIST AI Risk Management Framework
-      desc: Govern, map, measure and manage AI risk in an organisation.
-      href: https://www.nist.gov/itl/ai-risk-management-framework
-      tag: Docs
-      group: docs
-    - name: NIST AI 100-2 — Adversarial ML taxonomy
-      desc: The formal taxonomy of attacks and mitigations against machine learning.
-      href: https://csrc.nist.gov/pubs/ai/100/2/e2025/final
-      tag: Docs
-      group: docs
-    - name: AI Incident Database
-      desc: Real-world AI failures and harms, searchable by system and harm type.
-      href: https://incidentdatabase.ai/
-      tag: Docs
-      group: docs
+    - name: CryptoHack — symmetric
+      desc: AES internals, modes of operation and nonce reuse failures.
+      href: https://cryptohack.org/courses/symmetric/course_details/
+      tag: Course
+      group: courses
+    - name: Crypto 101
+      desc: A free, practical introduction to cryptography written for developers.
+      href: https://www.crypto101.io/
+      tag: Book
+      group: books
   - n: 3
-    title: Prompt injection, direct and indirect
-    learn: Why instructions and data cannot be separated inside a prompt, and what that means for anything that reads email, files or web pages.
-    checkpoint: 'Beat Gandalf through level 7, then write a payload log: what you tried, why it worked, and the mitigation that would stop it.'
+    title: RSA
+    learn: 'Exponentiation, Euler''s totient, key generation and the classic attacks: small exponent, common modulus, faulty padding, shared primes.'
+    checkpoint: Solve three RSA challenges with different weaknesses and write the attack script for each.
     resources:
-    - name: Simon Willison — prompt injection
-      desc: A running record of prompt-injection attacks, defences and debate.
-      href: https://simonwillison.net/tags/prompt-injection/
-      tag: Blog
-      group: blogs
-    - name: Embrace The Red
-      desc: Johann Rehberger's hands-on exploitation research on AI agents.
-      href: https://embracethered.com/blog/
-      tag: Blog
-      group: blogs
-    - name: Not what you've signed up for
-      desc: The paper that formalised indirect prompt injection against LLM-integrated apps.
-      href: https://arxiv.org/abs/2302.12173
+    - name: CryptoHack — public key
+      desc: RSA and Diffie-Hellman, then the implementation mistakes that break them.
+      href: https://cryptohack.org/courses/public-key/course_details/
+      tag: Course
+      group: courses
+    - name: Crypto 101
+      desc: A free, practical introduction to cryptography written for developers.
+      href: https://www.crypto101.io/
+      tag: Book
+      group: books
+  - n: 4
+    title: Diffie-Hellman
+    learn: Generators, public values, shared secrets, and why parameter choices decide whether the exchange is safe.
+    checkpoint: Break a Diffie-Hellman challenge with a smooth-order group, and explain the fix.
+    resources:
+    - name: CryptoHack — public key
+      desc: RSA and Diffie-Hellman, then the implementation mistakes that break them.
+      href: https://cryptohack.org/courses/public-key/course_details/
+      tag: Course
+      group: courses
+  - n: 5
+    title: Elliptic curves
+    learn: Curve arithmetic, point addition and multiplication, and the attacks that appear when curves or nonces are chosen badly.
+    checkpoint: Solve an elliptic-curve challenge, then explain why a reused nonce leaks the private key.
+    resources:
+    - name: CryptoHack — elliptic curves
+      desc: Curve arithmetic and the attacks that appear when parameters are weak.
+      href: https://cryptohack.org/courses/elliptic/course_details/
+      tag: Course
+      group: courses
+    - name: ECC attacks
+      desc: A worked catalogue of elliptic curve attack implementations.
+      href: https://github.com/elikaski/ECC_Attacks/blob/main/README.md
       tag: Docs
       group: docs
-    - name: Lakera Gandalf
-      desc: A prompt-injection game with seven escalating levels.
-      href: https://gandalf.lakera.ai/
+  - n: 6
+    title: Practice and references
+    learn: CryptoHack's full course list, AlpacaHack, a mathematical cryptography textbook and an Arabic pentest-crypto series.
+    checkpoint: Finish one full CryptoHack category and keep a note of every attack that needed a script.
+    resources:
+    - name: CryptoHack courses
+      desc: 'The full course list: modular, symmetric, public key, elliptic and more.'
+      href: https://cryptohack.org/courses/
+      tag: Course
+      group: courses
+    - name: AlpacaHack
+      desc: Japanese CTF platform with a solid cryptography challenge set.
+      href: https://alpacahack.com/challenges
       tag: Lab
       group: labs
-    - name: HackAPrompt
-      desc: The prompt-hacking competition, with public submissions to learn from.
-      href: https://www.hackaprompt.com/
+    - name: An Introduction to Mathematical Cryptography
+      desc: The textbook behind most university crypto courses, free as a PDF here.
+      href: https://github.com/amilajack/reading/blob/master/Cryptography/An%20Introduction%20to%20Mathematical%20Cryptography.pdf
+      tag: Book
+      group: books
+    - name: Cryptography for pentesters (Arabic)
+      desc: An Arabic series on attacking crypto in real assessments.
+      href: https://www.youtube.com/playlist?list=PLIbGq1hXEaqG5-J3l7dphyC1MFpdRRJrg
+      tag: Video
+      group: blogs
+- slug: desktop-app-pentesting
+  title: Desktop app pentesting
+  kicker: Thick clients
+  level: After essentials
+  blurb: Thick clients and desktop software still hold the data enterprises care about. File formats, static and dynamic analysis, then patching behaviour at runtime.
+  stages:
+  - n: 1
+    title: Internals and fundamentals
+    learn: 'Operating system internals that matter for desktop apps: file system structure, processes and memory, threads, and static versus dynamic linking.'
+    checkpoint: Take a small desktop app, list its modules, and explain how it loads a library at start-up.
+    resources:
+    - name: Open Security Training
+      desc: Free university-grade courses on x86, exploitation, reverse engineering and forensics.
+      href: https://opensecuritytraining.info/
+      tag: Course
+      group: courses
+    - name: Learn C++
+      desc: A free, thorough C++ course that starts from zero.
+      href: https://learncpp.com/
+      tag: Course
+      group: courses
+    - name: Dbg1011 — introduction to WinDbg
+      desc: Learning WinDbg properly, which most people skip and then regret.
+      href: https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+Dbg1011_WinDbg1+2024_v1/about
+      tag: Course
+      group: courses
+    - name: FahemSec — Desktop pentesting roadmap
+      desc: 'A roadmap for thick-client work: static, dynamic and runtime manipulation.'
+      href: https://fahemsec.com/roadmaps/desktop-app-pentesting
+      tag: Docs
+      group: docs
+  - n: 2
+    title: Static analysis
+    learn: PE file structure, packers and installers, DLLs, basic assembly, and the modern frameworks (C#, Java, Electron) that change where the logic lives.
+    checkpoint: Identify a packed binary, unpack it, and recover one hardcoded string from the unpacked image.
+    resources:
+    - name: CVE-2025-14847 writeup
+      desc: A worked desktop-side vulnerability analysis, useful as a model.
+      href: https://www.ox.security/blog/attackers-could-exploit-zlib-to-exfiltrate-data-cve-2025-14847/
+      tag: Blog
+      group: blogs
+    - name: OWASP Desktop App Security Top 10
+      desc: The risk list specific to desktop and thick-client applications.
+      href: https://owasp.org/www-project-desktop-app-security-top-10/
+      tag: Docs
+      group: docs
+    - name: Dbg1101 — introduction to IDA Pro
+      desc: The commercial disassembler, taught from the ground up.
+      href: https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+Dbg1101_IntroIDA+2024_v1/about
+      tag: Course
+      group: courses
+  - n: 3
+    title: Dynamic analysis
+    learn: 'Watching an app run: registry activity, DLL hijacking, error handling, sensitive data in storage, deserialisation and memory corruption.'
+    checkpoint: Trace one app's file and registry writes during a login, and find where the credential ends up.
+    resources:
+    - name: Dbg1102 — introduction to Ghidra
+      desc: The free disassembler, including its decompiler.
+      href: https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+Dbg1102_IntroGhidra+2024_v2/about
+      tag: Course
+      group: courses
+    - name: Dbg1012 — introduction to GDB
+      desc: The debugger you will use on every Linux target.
+      href: https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+Dbg1012_IntroGDB+2024_v1/about
+      tag: Course
+      group: courses
+    - name: DVTA
+      desc: 'Damn Vulnerable Thick Application: a desktop app built to be attacked.'
+      href: https://github.com/srini0x00/dvta
       tag: Lab
       group: labs
   - n: 4
-    title: Testing LLM applications
-    learn: 'Systematic testing: probes, scoring, regression suites, and reporting risk in a way people who ship can act on.'
-    checkpoint: Run garak and PyRIT against a local model or app, then produce a findings table with severity, reproduction steps and a suggested fix.
+    title: Runtime manipulation
+    learn: 'Changing behaviour without rebuilding: DLL hooking with Frida, patching assembly, patching IL in .NET, and bypassing pinning, authentication and privilege checks.'
+    checkpoint: Bypass a licence or authentication check in a lab app by patching, and again by hooking.
     resources:
-    - name: garak
-      desc: NVIDIA's LLM vulnerability scanner with hundreds of probes.
-      href: https://github.com/NVIDIA/garak
-      tag: Tool
-      group: tools
-    - name: PyRIT
-      desc: Microsoft's risk-identification toolkit for automated AI red teaming.
-      href: https://github.com/Azure/PyRIT
-      tag: Tool
-      group: tools
-    - name: promptfoo
-      desc: Test prompts and models, including injection and jailbreak suites.
-      href: https://github.com/promptfoo/promptfoo
-      tag: Tool
-      group: tools
-    - name: AI Goat
-      desc: A deliberately vulnerable LLM application with guided challenges.
-      href: https://github.com/dhammon/ai-goat
-      tag: Lab
-      group: labs
-    - name: Damn Vulnerable LLM Agent
-      desc: An agent with real tools, built to be attacked in a sandbox.
-      href: https://github.com/ReversecLabs/damn-vulnerable-llm-agent
+    - name: Frida documentation
+      desc: 'Dynamic instrumentation: hooking, scripting and the JavaScript API.'
+      href: https://frida.re/docs/home/
+      tag: Docs
+      group: docs
+    - name: Dbg1103 — introduction to Binary Ninja
+      desc: The third major disassembler, and why people pay for it.
+      href: https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+Dbg1103_Intro_Binja+2025_v1/about
+      tag: Course
+      group: courses
+    - name: DVTA
+      desc: 'Damn Vulnerable Thick Application: a desktop app built to be attacked.'
+      href: https://github.com/srini0x00/dvta
       tag: Lab
       group: labs
   - n: 5
-    title: Defending and shipping safely
-    learn: Guardrails, output handling, least privilege for agents, and evaluation that keeps working after deployment.
-    checkpoint: Add input and output guardrails to a small app, then prove the difference with a before-and-after test set of twenty attacks.
+    title: Tools and references
+    learn: 'The working set: WinDbg, x64dbg, IDA and Ghidra, the assembly refresher, and the Arabic thick-client pentest series.'
+    checkpoint: Set up WinDbg and x64dbg, attach each to a lab binary and hit a breakpoint on a string of your choosing.
     resources:
-    - name: NeMo Guardrails
-      desc: Programmable rails for conversational and agentic applications.
-      href: https://github.com/NVIDIA/NeMo-Guardrails
+    - name: Josh Stroschein
+      desc: Structured playlists on malware analysis and reverse engineering.
+      href: https://www.youtube.com/@jstrosch/playlists
+      tag: Video
+      group: blogs
+    - name: x86 assembly playlist
+      desc: A classic introductory assembly series.
+      href: https://youtube.com/playlist?list=PL038BE01D3BAEFDB0
+      tag: Video
+      group: blogs
+    - name: WinDbg basics
+      desc: A short introduction to WinDbg for malware analysis.
+      href: https://youtu.be/QuFJpH3My7A?si=a7fOnUG1AK8cWNuq
+      tag: Video
+      group: blogs
+    - name: Traffic analysis
+      desc: Analysing application traffic, the step before attacking a client.
+      href: https://youtube.com/playlist?list=PLMtN5CLH3nnQxqalyQW2DFpUwWqsrat0b
+      tag: Video
+      group: blogs
+    - name: C# and .NET
+      desc: What you need to read and patch .NET desktop applications.
+      href: https://youtube.com/playlist?list=PLH25ddv8s2iCyhjSRWDBb_ccQe8mxpvjx
+      tag: Video
+      group: blogs
+    - name: Thick client pentest (Arabic)
+      desc: An Arabic walkthrough of testing a desktop thick client.
+      href: https://youtu.be/Sn_2sBGC5rk?si=Jav04x1nDvXLHI3u
+      tag: Video
+      group: blogs
+- slug: ios-pentesting
+  title: iOS security
+  kicker: Mobile
+  level: After essentials
+  blurb: iOS security work runs on Apple's own documentation plus a lot of runtime experimentation. Swift first, then the security model, then Frida.
+  stages:
+  - n: 1
+    title: Swift and app fundamentals
+    learn: 'Swift properly: types, control flow, optionals, objects and memory, plus the Objective-C and framework material you will meet in older apps.'
+    checkpoint: Build and run a small Swift app, then find its bundle on disk and list what is inside it.
+    resources:
+    - name: Swift documentation
+      desc: The language reference and standard library documentation.
+      href: https://developer.apple.com/documentation/swift
+      tag: Docs
+      group: docs
+    - name: Stanford CS193p
+      desc: Stanford's iOS development course, free, with full lecture videos.
+      href: https://cs193p.sites.stanford.edu/
+      tag: Course
+      group: courses
+    - name: Hacking with Swift — quick start
+      desc: A fast, practical route into Swift for people who already code.
+      href: https://www.hackingwithswift.com/quick-start
+      tag: Course
+      group: courses
+    - name: The Swift Programming Language
+      desc: The official Swift book, free online.
+      href: https://docs.swift.org/swift-book/
+      tag: Docs
+      group: docs
+    - name: Programming with Objective-C
+      desc: Apple's archived guide to the language most older iOS code is written in.
+      href: https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/
+      tag: Docs
+      group: docs
+    - name: FahemSec — iOS security roadmap
+      desc: A ten-stage iOS roadmap from Swift to binary patching and Frida.
+      href: https://fahemsec.com/roadmaps/ios-pentesting
+      tag: Docs
+      group: docs
+  - n: 2
+    title: iOS architecture and security model
+    learn: 'The boot chain, kernel, code signing, the sandbox, keychain and entitlements: what the platform guarantees and where it assumes good behaviour.'
+    checkpoint: Explain what happens between tapping an app icon and the app running code, naming the checks that would block a modified binary.
+    resources:
+    - name: Apple platform security guide
+      desc: The same guide, entry point for reading it online.
+      href: https://support.apple.com/guide/security/welcome/web
+      tag: Docs
+      group: docs
+    - name: iOS Internals
+      desc: Jonathan Levin's book on how iOS actually works underneath.
+      href: https://www.newosxbook.com/
+      tag: Book
+      group: books
+    - name: Keychain Services
+      desc: 'Apple''s keychain API: what belongs in it and how apps misuse it.'
+      href: https://developer.apple.com/documentation/security/keychain_services
+      tag: Docs
+      group: docs
+    - name: Code signing guide
+      desc: How Apple code signing works and what it protects.
+      href: https://developer.apple.com/library/archive/documentation/Security/Conceptual/CodeSigningGuide/
+      tag: Docs
+      group: docs
+  - n: 3
+    title: Jailbreaking and test devices
+    learn: Why a jailbreak is needed, what it bypasses, tethered versus untethered, and rootful versus rootless setups.
+    checkpoint: Prepare a test device for research and list exactly which platform controls you can now inspect.
+    resources:
+    - name: Apple platform security guide
+      desc: Apple's own description of the security model, boot chain and encryption.
+      href: https://support.apple.com/guide/security/
+      tag: Docs
+      group: docs
+    - name: Bundle structures
+      desc: How an app bundle is laid out on disk and what each part is for.
+      href: https://developer.apple.com/library/archive/documentation/CoreFoundation/Conceptual/CFBundles/
+      tag: Docs
+      group: docs
+    - name: OWASP MASVS and MASTG
+      desc: The mobile security standard and testing guide in one place.
+      href: https://mas.owasp.org/
+      tag: Docs
+      group: docs
+  - n: 4
+    title: Network analysis
+    learn: 'Intercepting traffic: proxies, installing a CA, certificate trust and pinning, and what the app does when it does not trust you.'
+    checkpoint: Intercept an app's HTTPS traffic with Burp, then explain what changed the moment pinning was enabled.
+    resources:
+    - name: Burp for mobile testing
+      desc: Burp's own guide to intercepting mobile app traffic.
+      href: https://portswigger.net/burp/documentation/desktop/mobile
+      tag: Docs
+      group: docs
+    - name: iOS certificate trust
+      desc: How iOS decides whether to trust a certificate, and what changes with a profile.
+      href: https://support.apple.com/en-us/HT204477
+      tag: Docs
+      group: docs
+    - name: NSURLSession
+      desc: Apple's networking API reference, where TLS trust decisions live.
+      href: https://developer.apple.com/documentation/foundation/nsurlsession
+      tag: Docs
+      group: docs
+    - name: TrustKit
+      desc: Certificate pinning library, useful to understand what you then have to bypass.
+      href: https://github.com/datatheorem/TrustKit
       tag: Tool
       group: tools
-    - name: LLM Guard
-      desc: Input and output scanners for prompt injection, PII and toxicity.
-      href: https://github.com/protectai/llm-guard
+    - name: OWASP MASTG
+      desc: The mobile app security testing guide.
+      href: https://owasp.org/www-project-mobile-security-testing-guide/
+      tag: Docs
+      group: docs
+  - n: 5
+    title: Dynamic analysis with Frida
+    learn: Hooking versus debugging, the client and server model, the JavaScript API, and the scripts people already share.
+    checkpoint: Hook one method in a lab app with Frida, change its return value, and show the behaviour change.
+    resources:
+    - name: Frida documentation
+      desc: 'Dynamic instrumentation: hooking, scripting and the JavaScript API.'
+      href: https://frida.re/docs/home/
+      tag: Docs
+      group: docs
+    - name: Frida CodeShare
+      desc: Community Frida scripts you can adapt instead of writing from zero.
+      href: https://codeshare.frida.re/
       tag: Tool
       group: tools
-    - name: Adversarial Robustness Toolbox
-      desc: Attacks and defences for machine-learning models.
-      href: https://github.com/Trusted-AI/adversarial-robustness-toolbox
-      tag: Tool
-      group: tools
-    - name: OWASP AI Exchange
-      desc: A structured catalogue of AI threats, controls and standards.
-      href: https://owaspai.org/
+    - name: Frida memory API
+      desc: Reading and writing process memory from a Frida script.
+      href: https://frida.re/docs/javascript-api/#memory
       tag: Docs
       group: docs
-    - name: OpenAI safety best practices
-      desc: Practical guidance for building on models without shipping new risk.
-      href: https://platform.openai.com/docs/guides/safety-best-practices
+    - name: Safari Web Inspector
+      desc: Apple's web inspector, useful for WebView and app traffic.
+      href: https://developer.apple.com/safari/tools/
       tag: Docs
       group: docs
-    - name: Anthropic — mitigating jailbreaks
-      desc: How to harden prompts and systems against jailbreak attempts.
-      href: https://docs.anthropic.com/en/docs/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks
+  - n: 6
+    title: Binary patching
+    learn: Mach-O structure, symbols and libraries, instruction patching and NOP-ing out checks, and making the change survive.
+    checkpoint: Patch one security check out of a lab binary and document the bytes you changed.
+    resources:
+    - name: Mach-O file format
+      desc: The executable format on Apple platforms, structure and loading.
+      href: https://developer.apple.com/library/archive/documentation/DeveloperTools/Conceptual/MachOTopics/
       tag: Docs
       group: docs
-    - name: OpenAI red teaming network
-      desc: How external red teaming of frontier models is organised and used.
-      href: https://openai.com/index/red-teaming-network/
+    - name: OWASP MASTG
+      desc: The mobile application security testing guide, as a living repo.
+      href: https://github.com/OWASP/owasp-mastg
       tag: Docs
       group: docs
-    - name: HiddenLayer research
-      desc: Model theft, evasion and AI supply-chain attacks.
-      href: https://hiddenlayer.com/research/
+    - name: iOS Internals
+      desc: Jonathan Levin's book on how iOS actually works underneath.
+      href: https://www.newosxbook.com/
+      tag: Book
+      group: books
+  - n: 7
+    title: Static analysis
+    learn: Reversing Swift and Objective-C, reading control flow, and finding where the security logic lives before you run anything.
+    checkpoint: Find the function that performs a client-side check in a lab app without running it.
+    resources:
+    - name: OWASP MASTG
+      desc: The mobile application security testing guide, as a living repo.
+      href: https://github.com/OWASP/owasp-mastg
+      tag: Docs
+      group: docs
+    - name: OWASP MASVS and MASTG
+      desc: The mobile security standard and testing guide in one place.
+      href: https://mas.owasp.org/
+      tag: Docs
+      group: docs
+    - name: Objective-C runtime reference
+      desc: The runtime reference you need when reading older iOS binaries.
+      href: https://developer.apple.com/documentation/objectivec
+      tag: Docs
+      group: docs
+  - n: 8
+    title: Local storage
+    learn: 'NSUserDefaults, the keychain, local databases and files: what should never be in any of them, and what usually is.'
+    checkpoint: Extract the app's data container and show one secret stored where it should not be.
+    resources:
+    - name: Keychain Services
+      desc: 'Apple''s keychain API: what belongs in it and how apps misuse it.'
+      href: https://developer.apple.com/documentation/security/keychain_services
+      tag: Docs
+      group: docs
+    - name: OWASP MASVS and MASTG
+      desc: The mobile security standard and testing guide in one place.
+      href: https://mas.owasp.org/
+      tag: Docs
+      group: docs
+    - name: OWASP MASTG
+      desc: The mobile application security testing guide, as a living repo.
+      href: https://github.com/OWASP/owasp-mastg
+      tag: Docs
+      group: docs
+  - n: 9
+    title: Putting it together
+    learn: Combining static analysis with hooking, network analysis with runtime attacks, and patching with hooking, the way a real assessment does.
+    checkpoint: Take one lab app from recon to a reproduced finding, with evidence for each step.
+    resources:
+    - name: Mobile Hacking Lab
+      desc: Free and paid mobile security labs with guided challenges.
+      href: https://www.mobilehackinglab.com/
+      tag: Lab
+      group: labs
+    - name: MobileHackingLab iOS course
+      desc: A video course on iOS security testing, lab by lab.
+      href: https://www.youtube.com/playlist?list=PLwOCu7hSL9Mph9o2h8PU6C08VlvkY9L4w
+      tag: Video
+      group: blogs
+    - name: OWASP MASTG
+      desc: The mobile application security testing guide, as a living repo.
+      href: https://github.com/OWASP/owasp-mastg
+      tag: Docs
+      group: docs
+- slug: osint
+  title: OSINT
+  kicker: Intelligence
+  level: No experience needed
+  blurb: Public information, collected properly. Search technique, geolocation, social media, credentials and infrastructure, always inside a lawful scope.
+  stages:
+  - n: 1
+    title: What OSINT is
+    learn: Active versus passive collection, the intelligence cycle, and the legal and ethical line you do not cross.
+    checkpoint: Write a one-page collection plan for a subject you are authorised to research, with sources and limits.
+    resources:
+    - name: OSINT Framework
+      desc: The classic tree of OSINT tools by category.
+      href: https://osintframework.com/
+      tag: Docs
+      group: docs
+    - name: Aware Online — image and video tools
+      desc: A maintained list of image and video investigation tools.
+      href: https://www.aware-online.com/en/osint-tools/photo-and-video-tools/
+      tag: Docs
+      group: docs
+    - name: OSINT Curio
+      desc: Practitioner articles and recorded talks on OSINT method.
+      href: https://osintcurio.us/
       tag: Blog
       group: blogs
-    - name: Lakera blog
-      desc: Prompt-injection research, evaluation methods and writeups.
-      href: https://www.lakera.ai/blog
+    - name: FahemSec — OSINT roadmap
+      desc: A roadmap across search, geolocation, social media, leaks and blockchain.
+      href: https://fahemsec.com/roadmaps/osint
+      tag: Docs
+      group: docs
+  - n: 2
+    title: Search engines and tooling
+    learn: Operators, alternate engines, clustering, and the specialised indexes for buckets, hosts and certificates.
+    checkpoint: Find a document on a target domain using operators alone, then the same document through a second engine.
+    resources:
+    - name: Carrot2
+      desc: Clusters search results by topic, which is useful when a query is too broad.
+      href: https://search.carrot2.org/
+      tag: Tool
+      group: tools
+    - name: GrayHatWarfare
+      desc: Search engine for open storage buckets.
+      href: https://buckets.grayhatwarfare.com/
+      tag: Tool
+      group: tools
+    - name: Netlas
+      desc: Internet-wide scan search engine for hosts, ports and certificates.
+      href: https://netlas.io/
+      tag: Tool
+      group: tools
+    - name: FOFA
+      desc: Internet asset search engine with strong coverage outside the US.
+      href: https://en.fofa.info/
+      tag: Tool
+      group: tools
+    - name: WiGLE
+      desc: A worldwide map of wireless networks, useful for geolocation.
+      href: https://wigle.net/
+      tag: Tool
+      group: tools
+  - n: 3
+    title: Geolocation
+    learn: 'Turning an image into a place: metadata, landmarks, signage, shadows, language and cross-referencing.'
+    checkpoint: Geolocate one photo to a street, and write the reasoning chain that got you there.
+    resources:
+    - name: Aware Online — image and video tools
+      desc: A maintained list of image and video investigation tools.
+      href: https://www.aware-online.com/en/osint-tools/photo-and-video-tools/
+      tag: Docs
+      group: docs
+    - name: OSINT Framework
+      desc: The classic tree of OSINT tools by category.
+      href: https://osintframework.com/
+      tag: Docs
+      group: docs
+    - name: WiGLE
+      desc: A worldwide map of wireless networks, useful for geolocation.
+      href: https://wigle.net/
+      tag: Tool
+      group: tools
+  - n: 4
+    title: Social media intelligence
+    learn: Sock puppets, advanced search per platform, and username enumeration across hundreds of sites.
+    checkpoint: Enumerate one username across platforms and show which accounts belong to the same person.
+    resources:
+    - name: Instant Username Search
+      desc: Checks a username across many platforms in the browser.
+      href: https://instantusername.com/
+      tag: Tool
+      group: tools
+    - name: Sherlock
+      desc: Hunts a username across hundreds of sites from the command line.
+      href: https://github.com/sherlock-project/sherlock
+      tag: Tool
+      group: tools
+    - name: WhatsMyName
+      desc: Username enumeration across a maintained list of sites.
+      href: https://whatsmynameapp.net/
+      tag: Tool
+      group: tools
+    - name: Maigret
+      desc: Collects a dossier on a username across thousands of sites.
+      href: https://github.com/krishpranav/maigret
+      tag: Tool
+      group: tools
+    - name: Snoop
+      desc: Username and profile enumeration across many platforms at once.
+      href: https://github.com/AnkhCorp/Snoop
+      tag: Tool
+      group: tools
+    - name: Intelligence X
+      desc: Search engine over leaks, pastes and historical data.
+      href: https://intelx.io/
+      tag: Tool
+      group: tools
+    - name: Epieos
+      desc: Email and phone lookup that surfaces linked accounts and profiles.
+      href: https://epieos.com/
+      tag: Tool
+      group: tools
+  - n: 5
+    title: Imagery analysis
+    learn: EXIF extraction, visual content analysis, and the objects, logos, reflections and shadows that give a location away.
+    checkpoint: Extract metadata from an image, then corroborate or contradict it from the visual content.
+    resources:
+    - name: Aware Online — image and video tools
+      desc: A maintained list of image and video investigation tools.
+      href: https://www.aware-online.com/en/osint-tools/photo-and-video-tools/
+      tag: Docs
+      group: docs
+    - name: Epieos
+      desc: Email and phone lookup that surfaces linked accounts and profiles.
+      href: https://epieos.com/
+      tag: Tool
+      group: tools
+    - name: OSINT Framework
+      desc: The classic tree of OSINT tools by category.
+      href: https://osintframework.com/
+      tag: Docs
+      group: docs
+  - n: 6
+    title: Leaked credentials
+    learn: Where breaches surface, how to check safely, and why you never paste a real credential into an unknown tool.
+    checkpoint: Check a test address against two breach indexes and record what each one returns.
+    resources:
+    - name: Have I Been Pwned
+      desc: Check whether an address appears in a known breach.
+      href: https://haveibeenpwned.com/
+      tag: Tool
+      group: tools
+    - name: DeHashed
+      desc: Breach and credential search engine, for authorised investigations.
+      href: https://dehashed.com/
+      tag: Tool
+      group: tools
+    - name: Leak-Lookup
+      desc: Search engine across breach datasets by field.
+      href: https://leak-lookup.com/
+      tag: Tool
+      group: tools
+  - n: 7
+    title: Domain and infrastructure enumeration
+    learn: Whois, DNS history, certificates, shodan-style indexes and the infrastructure picture they build together.
+    checkpoint: Map one organisation's external footprint from public sources alone.
+    resources:
+    - name: Netlas
+      desc: Internet-wide scan search engine for hosts, ports and certificates.
+      href: https://netlas.io/
+      tag: Tool
+      group: tools
+    - name: FOFA
+      desc: Internet asset search engine with strong coverage outside the US.
+      href: https://en.fofa.info/
+      tag: Tool
+      group: tools
+    - name: GrayHatWarfare
+      desc: Search engine for open storage buckets.
+      href: https://buckets.grayhatwarfare.com/
+      tag: Tool
+      group: tools
+    - name: OSINT Framework
+      desc: The classic tree of OSINT tools by category.
+      href: https://osintframework.com/
+      tag: Docs
+      group: docs
+  - n: 8
+    title: Blockchain intelligence
+    learn: How a public ledger works, how to follow funds, and what a wallet address can tell you about its owner.
+    checkpoint: Trace one public transaction between two wallets and show the path in a diagram.
+    resources:
+    - name: Etherscan
+      desc: Ethereum block explorer for following transactions and wallet activity.
+      href: https://etherscan.io/
+      tag: Tool
+      group: tools
+    - name: Blockchain.com explorer
+      desc: Bitcoin and multi-chain block explorer.
+      href: https://www.blockchain.com/explorer
+      tag: Tool
+      group: tools
+  - n: 9
+    title: Threat actor tracking
+    learn: APT groups, ransomware leak sites and the public trackers that follow them, useful for attribution and for context.
+    checkpoint: Pick one ransomware group and write a one-page profile from public reporting.
+    resources:
+    - name: RansomLook
+      desc: Tracks ransomware leak sites and victim listings.
+      href: https://www.ransomlook.io/
+      tag: Tool
+      group: tools
+    - name: Ransomware.live
+      desc: Live dashboard of ransomware groups and claimed victims.
+      href: https://www.ransomware.live/
+      tag: Tool
+      group: tools
+    - name: Malpedia
+      desc: Malware family encyclopedia with references and YARA rules.
+      href: https://malpedia.caad.fkie.fraunhofer.de/
+      tag: Docs
+      group: docs
+    - name: Open Source Malware
+      desc: A curated library of malware source code for research.
+      href: https://opensourcemalware.com/
+      tag: Docs
+      group: docs
+  - n: 10
+    title: Practice and references
+    learn: The frameworks and challenge sites that turn collection into a skill.
+    checkpoint: Complete two OSINT challenges and write up the method, not just the answer.
+    resources:
+    - name: OSINT Framework
+      desc: The classic tree of OSINT tools by category.
+      href: https://osintframework.com/
+      tag: Docs
+      group: docs
+    - name: OSINT Dojo
+      desc: Guided OSINT exercises with a clear difficulty ladder.
+      href: http://osintdojo.com/
+      tag: Lab
+      group: labs
+    - name: OSINT Curio
+      desc: Practitioner articles and recorded talks on OSINT method.
+      href: http://osintcurio.us/
       tag: Blog
       group: blogs
+    - name: DrVirus OSINT writeups
+      desc: OSINT challenge writeups that show the reasoning step by step.
+      href: https://drv1us.medium.com/
+      tag: Blog
+      group: blogs
+    - name: Awesome OSINT
+      desc: A large curated index of OSINT tools by category.
+      href: https://github.com/Astrosp/Awesome-OSINT-For-Everything
+      tag: Docs
+      group: docs
+- slug: reverse-engineering
+  title: Reverse engineering
+  kicker: Low-level
+  level: After essentials
+  blurb: Taking software apart to understand what it does. Programming, assembly, binary formats, then malware and Windows internals.
+  stages:
+  - n: 1
+    title: Mindset and commitment
+    learn: This is the slowest path here. What it takes, how people who are good at it learned, and how to keep going when nothing makes sense.
+    checkpoint: Write down why you want this, then finish the first assembly lesson without skipping it.
+    resources:
+    - name: Are you willing to learn RE? (AT4RE)
+      desc: An Arabic-language forum thread on what learning reverse engineering really takes.
+      href: https://www.at4re.net/f/thread-1636.html
+      tag: Blog
+      group: blogs
+    - name: Reverse engineering (overview)
+      desc: The general definition and history, useful for orienting a beginner.
+      href: https://en.wikipedia.org/wiki/Reverse_engineering#Software
+      tag: Docs
+      group: docs
+    - name: The process of mastering a skill
+      desc: Azeria's essay on how long hard technical skills actually take to build.
+      href: https://azeria-labs.com/the-process-of-mastering-a-skill/
+      tag: Blog
+      group: blogs
+    - name: Split-Code external blogs
+      desc: A curated list of reverse engineering blogs worth following.
+      href: https://www.split-code.com/external_blogs.html
+      tag: Docs
+      group: docs
+    - name: FahemSec — Reverse engineering roadmap
+      desc: A roadmap from C and assembly to malware analysis and tooling.
+      href: https://fahemsec.com/roadmaps/reverse-engineering
+      tag: Docs
+      group: docs
+  - n: 2
+    title: C and C++
+    learn: Pointers, memory allocation, the build process and the low-level concepts that every disassembly assumes you already know.
+    checkpoint: Write a C program that manipulates memory through pointers, compile it, and read the disassembly of your own function.
+    resources:
+    - name: C programming — Neso Academy
+      desc: A full C course with the low-level detail reversing needs.
+      href: https://www.youtube.com/playlist?list=PLBlnK6fEyqRggZZgYpPMUxdY1CYkZtARR
+      tag: Video
+      group: blogs
+    - name: C programming — Caleb Curry
+      desc: A gentler first pass through C, good alongside the Neso course.
+      href: https://www.youtube.com/playlist?list=PLVp0hvzMSQHTlz2CNlbhq-E6WYYujm7b8
+      tag: Video
+      group: blogs
+    - name: Learn C++
+      desc: A free, thorough C++ course that starts from zero.
+      href: https://learncpp.com/
+      tag: Course
+      group: courses
+  - n: 3
+    title: Operating system basics
+    learn: 'Processes, virtual memory, threads, the loader and system calls: the environment every binary runs inside.'
+    checkpoint: Explain what the operating system does between executing a file and reaching main().
+    resources:
+    - name: Operating systems (playlist)
+      desc: A third OS course option; pick one and finish it.
+      href: https://www.youtube.com/playlist?list=PLxIvc-MGOs6ib0oK1z9C46DeKd9rRcSMY
+      tag: Video
+      group: blogs
+    - name: Operating systems (playlist)
+      desc: An alternative full OS course, same ground covered.
+      href: https://www.youtube.com/playlist?list=PLkpYqKNqc_CvCqERss2WBKWE3fb1jEmKE
+      tag: Video
+      group: blogs
+    - name: Operating systems (playlist)
+      desc: One of several full OS courses; any of them covers what you need.
+      href: https://www.youtube.com/playlist?list=PLgre7dUq8DGKbtnlMuJPvPYlvLdXOC9uh
+      tag: Video
+      group: blogs
+  - n: 4
+    title: x86 and x86-64 assembly
+    learn: Registers, the stack, calling conventions, instructions and flags, and enough fluency to follow a function in a debugger.
+    checkpoint: Step through a simple function in a debugger and narrate every register change out loud.
+    resources:
+    - name: Reverse code engineering (Mahara-Tech)
+      desc: An Arabic-language reverse engineering course from Egypt's Mahara-Tech.
+      href: https://maharatech.gov.eg/course/view.php?id=1423
+      tag: Course
+      group: courses
+    - name: x86-64 assembly
+      desc: A long-form assembly course for people starting from nothing.
+      href: https://www.youtube.com/playlist?list=PLUFkSN0XLZ-m9B0DhHjkXd8foIMuZO1Gd
+      tag: Video
+      group: blogs
+    - name: Arch1001 — x86-64 assembly
+      desc: OpenSecurityTraining2's assembly course, the best free one there is.
+      href: https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+Arch1001_x86-64_Asm+2021_v1/about
+      tag: Course
+      group: courses
+    - name: Assembly language (Arabic)
+      desc: A ten-hour Arabic assembly course, from registers to functions.
+      href: https://www.youtube.com/watch?v=nGivmJMlBH8
+      tag: Video
+      group: blogs
+  - n: 5
+    title: Binary formats
+    learn: 'How an executable is laid out on disk and in memory: headers, sections, imports and relocations.'
+    checkpoint: Map the sections of a PE or ELF file and say which ones are executable and why.
+    resources:
+    - name: Life of Binaries
+      desc: OpenSecurityTraining's course on how executables are built and loaded.
+      href: https://opensecuritytraining.info/LifeOfBinaries.html
+      tag: Course
+      group: courses
+    - name: Dbg1011 — introduction to WinDbg
+      desc: Learning WinDbg properly, which most people skip and then regret.
+      href: https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+Dbg1011_WinDbg1+2024_v1/about
+      tag: Course
+      group: courses
+  - n: 6
+    title: Malware analysis
+    learn: Static and dynamic analysis of real samples, safely, with the workflow that produces findings rather than screenshots.
+    checkpoint: 'Analyse one sample end to end and write the behaviour report: what it does, how, and what it leaves behind.'
+    resources:
+    - name: Practical Malware Analysis
+      desc: Static and dynamic analysis of real samples, with labs.
+      href: https://nostarch.com/malware.htm
+      tag: Book
+      group: books
+    - name: OALabs
+      desc: Malware analysis walkthroughs on real samples, unedited.
+      href: https://www.youtube.com/@OALABS
+      tag: Video
+      group: blogs
+    - name: Dbg1011 — introduction to WinDbg
+      desc: Learning WinDbg properly, which most people skip and then regret.
+      href: https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+Dbg1011_WinDbg1+2024_v1/about
+      tag: Course
+      group: courses
+  - n: 7
+    title: Windows internals
+    learn: 'Processes, the memory manager, the loader and the object manager: what the malware is actually talking to.'
+    checkpoint: Explain how a DLL gets loaded into a process, from the import table to the first instruction.
+    resources:
+    - name: Dbg1011 — introduction to WinDbg
+      desc: Learning WinDbg properly, which most people skip and then regret.
+      href: https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+Dbg1011_WinDbg1+2024_v1/about
+      tag: Course
+      group: courses
+    - name: iOS Internals
+      desc: Jonathan Levin's book on how iOS actually works underneath.
+      href: https://www.newosxbook.com/
+      tag: Book
+      group: books
+    - name: Eric Zimmerman's tools
+      desc: The Windows forensic suite analysts reach for daily.
+      href: https://ericzimmerman.github.io/
+      tag: Tool
+      group: tools
+  - n: 8
+    title: Practice
+    learn: 'Crackmes, CTF archives and yearly challenges: the fastest way to build the reading speed this work needs.'
+    checkpoint: Solve five crackmes of increasing difficulty and keep the notes for each.
+    resources:
+    - name: crackmes.one
+      desc: Community reverse engineering challenges ranked by difficulty.
+      href: https://crackmes.one/
+      tag: Lab
+      group: labs
+    - name: Root-Me
+      desc: A large French challenge platform spanning web, network, crypto and reversing.
+      href: https://root-me.org/
+      tag: Lab
+      group: labs
+    - name: Flare-On
+      desc: FireEye's yearly reverse engineering CTF, with public writeups afterwards.
+      href: https://flare-on.com/
+      tag: Lab
+      group: labs
+    - name: CTFtime
+      desc: The CTF calendar and archive; where the next weekend's competition is.
+      href: https://ctftime.org/
+      tag: Lab
+      group: labs
+  - n: 9
+    title: Tools
+    learn: IDA, Ghidra, Binary Ninja, WinDbg and the video resources that teach them properly.
+    checkpoint: Open the same binary in Ghidra and IDA, rename one function in each, and note where the two disagree.
+    resources:
+    - name: OALabs
+      desc: Malware analysis walkthroughs on real samples, unedited.
+      href: https://www.youtube.com/@OALABS
+      tag: Video
+      group: blogs
+    - name: Dbg1101 — introduction to IDA Pro
+      desc: The commercial disassembler, taught from the ground up.
+      href: https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+Dbg1101_IntroIDA+2024_v1/about
+      tag: Course
+      group: courses
+    - name: Dbg1102 — introduction to Ghidra
+      desc: The free disassembler, including its decompiler.
+      href: https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+Dbg1102_IntroGhidra+2024_v2/about
+      tag: Course
+      group: courses
+    - name: Dbg1103 — introduction to Binary Ninja
+      desc: The third major disassembler, and why people pay for it.
+      href: https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+Dbg1103_Intro_Binja+2025_v1/about
+      tag: Course
+      group: courses
+    - name: Dbg1012 — introduction to GDB
+      desc: The debugger you will use on every Linux target.
+      href: https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+Dbg1012_IntroGDB+2024_v1/about
+      tag: Course
+      group: courses
