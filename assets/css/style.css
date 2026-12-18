@@ -315,7 +315,9 @@ html[data-mode="light"] .article .body pre{background:#f3f0fa}
 }
 @media(max-width:1024px){
   .nav{display:none}
+  .mast-nav{display:none}
   .menu-toggle{display:grid}
+  .masthead-inner{align-items:center}
 }
 @media(max-width:760px){
   .header-tools .search-trigger span{display:none}
