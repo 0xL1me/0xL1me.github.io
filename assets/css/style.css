@@ -735,8 +735,3 @@ html[data-mode="light"] .tl-node{color:var(--accent);background:var(--surface)}
 /* stage resource cards: stack the card so the library link sits on the bottom edge */
 .tl-res>li{display:flex;flex-direction:column}
 .tl-res .tl-lib{align-self:flex-end;margin-left:0;margin-top:auto;padding-top:12px}
-
-/* about toolkit + certificate links */
-.row .chips{margin-top:2px}
-.row-cert{display:block;margin-top:7px;font:var(--term-mono-sm) var(--mono);color:var(--muted);border-bottom:1px solid transparent}
-.row-cert:hover{color:var(--accent);border-bottom-color:var(--accent-line)}
