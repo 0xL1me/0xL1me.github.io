@@ -26,7 +26,7 @@ jobs:
       - name: Fetch Medium feed into _data/medium.json
         run: |
           python3 - <<'PY'
-          import datetime, html, json, re, urllib.request
+          import datetime, html, json, os, re, urllib.request
 
           FEED = "https://medium.com/feed/@0xl1me"
           req = urllib.request.Request(
@@ -63,11 +63,23 @@ jobs:
               summary = text if len(text) <= 220 else text[:220].rsplit(" ", 1)[0].rstrip(",.;:") + "..."
               posts.append({"title": title, "url": url, "date": date, "image": img, "summary": summary})
 
+          path = "_data/medium.json"
+          previous = None
+          if os.path.exists(path):
+              try:
+                  with open(path, encoding="utf-8") as fh:
+                      previous = json.load(fh).get("posts")
+              except Exception:
+                  previous = None
+          if previous == posts:
+              print("no change in {} posts".format(len(posts)))
+              raise SystemExit(0)
+
           payload = {
               "updated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
               "posts": posts,
           }
-          with open("_data/medium.json", "w", encoding="utf-8") as fh:
+          with open(path, "w", encoding="utf-8") as fh:
               json.dump(payload, fh, indent=2, ensure_ascii=False)
               fh.write("\n")
           print("wrote {} posts".format(len(posts)))
