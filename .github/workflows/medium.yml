@@ -1,0 +1,86 @@
+name: Sync Medium posts
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/medium.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: medium-sync
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Fetch Medium feed into _data/medium.json
+        run: |
+          python3 - <<'PY'
+          import datetime, html, json, re, urllib.request
+
+          FEED = "https://medium.com/feed/@0xl1me"
+          req = urllib.request.Request(
+              FEED,
+              headers={"User-Agent": "Mozilla/5.0 (compatible; 0xl1me-blog-sync/1.0)"},
+          )
+          xml = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
+          items = re.findall(r"<item>(.*?)</item>", xml, re.S)
+
+          def field(block, tag):
+              m = re.search(r"<{0}>(.*?)</{0}>".format(tag), block, re.S)
+              if not m:
+                  return ""
+              return html.unescape(m.group(1).replace("<![CDATA[", "").replace("]]>", "")).strip()
+
+          posts = []
+          for item in items[:12]:
+              title = field(item, "title")
+              url = field(item, "link").split("?")[0]
+              raw_date = field(item, "pubDate")
+              try:
+                  date = datetime.datetime.strptime(raw_date, "%a, %d %b %Y %H:%M:%S %Z").date().isoformat()
+              except ValueError:
+                  date = ""
+              body = field(item, "content:encoded")
+              img = ""
+              m = re.search(r'<img[^>]+src="([^"]+)"', body)
+              if m:
+                  img = m.group(1)
+              text = html.unescape(re.sub(r"<[^>]+>", " ", body))
+              text = re.sub(r"\s+", " ", text).strip()
+              if text.lower().startswith("bismillah."):
+                  text = text[len("bismillah."):].strip()
+              summary = text if len(text) <= 220 else text[:220].rsplit(" ", 1)[0].rstrip(",.;:") + "..."
+              posts.append({"title": title, "url": url, "date": date, "image": img, "summary": summary})
+
+          payload = {
+              "updated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+              "posts": posts,
+          }
+          with open("_data/medium.json", "w", encoding="utf-8") as fh:
+              json.dump(payload, fh, indent=2, ensure_ascii=False)
+              fh.write("\n")
+          print("wrote {} posts".format(len(posts)))
+          PY
+
+      - name: Commit if the feed changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- _data/medium.json; then
+            echo "No change in _data/medium.json"
+          else
+            git add _data/medium.json
+            git commit -m "chore: sync Medium posts"
+            git push
+          fi
