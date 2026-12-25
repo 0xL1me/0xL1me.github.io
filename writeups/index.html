@@ -13,9 +13,11 @@ description: "Notes and writeups on penetration testing, red teaming and AI secu
 </section>
 
 <section class="shell band">
-  {% if site.posts.size == 0 %}
+  {% if site.posts.size == 0 and site.data.medium.posts.size == 0 %}
   <p style="color:var(--muted)">No writeups yet.</p>
   {% else %}
+
+  {% if site.posts.size > 0 %}
   <div class="listing">
     {% for post in site.posts %}
     <a class="listing-row" href="{{ post.url }}">
@@ -28,5 +30,24 @@ description: "Notes and writeups on penetration testing, red teaming and AI secu
     </a>
     {% endfor %}
   </div>
+  {% endif %}
+
+  {% if site.data.medium.posts.size > 0 %}
+  <p class="medium-head">Also on Medium <a href="https://medium.com/@0xl1me" target="_blank" rel="noopener">all posts ↗</a></p>
+  <div class="grid-2 medium-grid">
+    {% for p in site.data.medium.posts limit:6 %}
+    <a class="card medium-card" href="{{ p.url }}" target="_blank" rel="noopener">
+      {% if p.image %}<img class="medium-cover" src="{{ p.image }}" alt="" loading="lazy" referrerpolicy="no-referrer">{% endif %}
+      <div class="card-body">
+        <div class="card-label">{{ p.date | date: "%b %-d, %Y" }} · Medium</div>
+        <h3 class="card-title">{{ p.title | escape }}</h3>
+        <p class="card-desc">{{ p.summary | escape | truncate: 150 }}</p>
+        <span class="card-meta">Read on Medium ↗</span>
+      </div>
+    </a>
+    {% endfor %}
+  </div>
+  {% endif %}
+
   {% endif %}
 </section>
