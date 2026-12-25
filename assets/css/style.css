@@ -735,3 +735,13 @@ html[data-mode="light"] .tl-node{color:var(--accent);background:var(--surface)}
 /* stage resource cards: stack the card so the library link sits on the bottom edge */
 .tl-res>li{display:flex;flex-direction:column}
 .tl-res .tl-lib{align-self:flex-end;margin-left:0;margin-top:auto;padding-top:12px}
+
+/* Medium cards inside the writeups section */
+.medium-head{display:flex;flex-wrap:wrap;gap:12px;align-items:baseline;margin:26px 0 0;font:600 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.medium-head a{font:12px var(--mono);letter-spacing:0;text-transform:none;color:var(--accent);border-bottom:1px solid var(--accent-line);padding-bottom:1px}
+.medium-head a:hover{color:var(--accent-2);border-bottom-color:var(--accent-2)}
+.medium-grid{margin-top:16px}
+.medium-card{color:inherit;text-decoration:none}
+.medium-card:hover .card-title{color:var(--accent)}
+.medium-card .card-meta{color:var(--accent)}
+.medium-cover{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--surface-2);border-bottom:1px solid var(--border)}
