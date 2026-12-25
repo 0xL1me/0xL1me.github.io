@@ -1,0 +1,12 @@
+{
+  "updated": "2026-12-25T17:06:28Z",
+  "posts": [
+    {
+      "title": "Password Reset Flaw: Verification Code Exposed in the UI",
+      "url": "https://0xl1me.medium.com/password-reset-flaw-verification-code-exposed-in-the-ui-090522699f7f",
+      "date": "2026-12-08",
+      "image": "https://cdn-images-1.medium.com/max/1024/1*Yn1GDuoMwcWrPNPvMBwsCA.png",
+      "summary": "During a recent security assessment of a web platform, I found a flaw in the password reset flow that leads to full account takeover. Here’s a quick look at what I found. Discovery I started by testing the Forgot..."
+    }
+  ]
+}
